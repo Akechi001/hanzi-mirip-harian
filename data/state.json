@@ -1,6 +1,21 @@
 {
-  "last_completed_day": 0,
-  "last_sent_date": null,
-  "yesterday_summary": null,
-  "history": []
+  "last_completed_day": 1,
+  "last_sent_date": "2026-12-04",
+  "yesterday_summary": {
+    "day": 1,
+    "title": "人 vs 入 vs 八",
+    "chars": [
+      "人",
+      "入",
+      "八"
+    ],
+    "golden_rule": "Cek bagian atasnya dulu! Kalau TERPISAH = 八 (8). Kalau MENYATU, lihat puncak mana yang lebih tinggi: puncak KIRI = 人 (orang), puncak KANAN = 入 (masuk)."
+  },
+  "history": [
+    {
+      "day": 1,
+      "title": "人 vs 入 vs 八",
+      "sent_at": "2026-12-04T20:45:17"
+    }
+  ]
 }
