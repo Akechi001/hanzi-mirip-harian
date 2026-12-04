@@ -1,0 +1,107 @@
+{
+  "day": 1,
+  "date": "2026-12-04",
+  "level": "HSK 1",
+  "title": "人 vs 入 vs 八",
+  "subtitle": "Arah Sandaran & Celah Atas",
+  "hook": "Tiga huruf paling dasar di Bahasa Mandarin ini cuma terdiri dari 2 goresan miring—tapi salah miring atau salah renggang, artinya berubah total dari 'orang', 'masuk', sampai 'angka delapan'!",
+  "review": {
+    "is_warmup": true,
+    "context_note": "Edisi Perdana! Sebelum mulai, pemanasan mata dulu dengan arah goresan dasar Mandarin:",
+    "question": "Dalam penulisan Hanzi, goresan miring kiri (丿 piě) dan miring kanan (捺 nà) sering membentuk siluet tubuh. Menurutmu, huruf mana yang melambangkan 'MANUSIA' yang berdiri tegak saling menopang?",
+    "options": [
+      {
+        "char": "人",
+        "hint": "Kiri di atas menopang kanan",
+        "is_correct": true,
+        "feedback": "Tepat sekali! 人 (rén) menggambarkan sepasang kaki manusia melangkah: goresan kiri dimulai lebih tinggi dan ditopang goresan kanan di tengahnya."
+      },
+      {
+        "char": "入",
+        "hint": "Kanan di atas menunduk ke kiri",
+        "is_correct": false,
+        "feedback": "Hampir! Itu 入 (rù = masuk). Perhatikan puncak kanannya lebih tinggi seolah akar tanaman atau orang yang menunduk masuk ke pintu."
+      },
+      {
+        "char": "八",
+        "hint": "Terpisah ada celah di atas",
+        "is_correct": false,
+        "feedback": "Kurang tepat! Itu 八 (bā = delapan). Kedua goresannya tidak bersentuhan sama sekali (terbelah/terpisah)."
+      }
+    ]
+  },
+  "characters": [
+    {
+      "char": "人",
+      "pinyin": "rén",
+      "meaning": "Orang / Manusia",
+      "key_feature": "Menempel • Puncak KIRI lebih tinggi",
+      "stroke_diff": "Goresan kiri (丿) turun dulu dari puncak, lalu goresan kanan (捺) menyandar di tengah perut goresan kiri.",
+      "mnemonic": "Bayangkan orang melangkah dari samping: kepala condong sedikit ke KIRI depan, kaki kanan menahan di belakang.",
+      "examples": [
+        { "word": "中国人", "pinyin": "Zhōngguórén", "meaning": "orang Tiongkok" },
+        { "word": "大家 / 人们", "pinyin": "rénmen", "meaning": "orang-orang" }
+      ],
+      "accent": "#2563eb"
+    },
+    {
+      "char": "入",
+      "pinyin": "rù",
+      "meaning": "Masuk",
+      "key_feature": "Menempel • Puncak KANAN lebih tinggi",
+      "stroke_diff": "Kebalikan 人: goresan KANAN naik lebih tinggi dan menudungi goresan kiri dari atas.",
+      "mnemonic": "Bayangkan anak panah menukik ke bawah atau orang menundukkan kepala ke kiri saat MASUK pintu rendah (入口 rùkǒu = pintu masuk).",
+      "examples": [
+        { "word": "入口", "pinyin": "rùkǒu", "meaning": "pintu masuk" },
+        { "word": "收入", "pinyin": "shōurù", "meaning": "pemasukan / pendapatan" }
+      ],
+      "accent": "#d97706"
+    },
+    {
+      "char": "八",
+      "pinyin": "bā",
+      "meaning": "Delapan (8)",
+      "key_feature": "TIDAK Menempel • Ada celah di atas",
+      "stroke_diff": "Goresan kiri pendek dan goresan kanan panjang terpisah oleh ruang kosong di puncaknya.",
+      "mnemonic": "Angka 8 adalah angka genap yang bisa DIBELAH dua sama rata—makanya kedua garisnya terbelah tidak bersentuhan!",
+      "examples": [
+        { "word": "八月", "pinyin": "bāyuè", "meaning": "bulan Agustus" },
+        { "word": "八点", "pinyin": "bā diǎn", "meaning": "jam delapan" }
+      ],
+      "accent": "#059669"
+    }
+  ],
+  "golden_rule": "Cek bagian atasnya dulu! Kalau TERPISAH = 八 (8). Kalau MENYATU, lihat puncak mana yang lebih tinggi: puncak KIRI = 人 (orang), puncak KANAN = 入 (masuk).",
+  "usage_quiz": [
+    {
+      "id": 1,
+      "sentence_prefix": "请问，地铁站的",
+      "sentence_suffix": "口在哪里？",
+      "pinyin": "Qǐngwèn, dìtiězhàn de ___kǒu zài nǎlǐ?",
+      "translation": "Permisi, pintu MASUK stasiun MRT ada di mana?",
+      "choices": ["人", "入", "八"],
+      "answer": "入",
+      "explanation": "入口 (rùkǒu) = pintu masuk (入 masuk + 口 mulut/pintu). Jangan tertukar dengan 人口 (rénkǒu) yang artinya jumlah penduduk/populasi!"
+    },
+    {
+      "id": 2,
+      "sentence_prefix": "这个城市有五百万",
+      "sentence_suffix": "口。",
+      "pinyin": "Zhège chéngshì yǒu wǔbǎiwàn ___kǒu.",
+      "translation": "Kota ini memiliki POPULASI (penduduk) lima juta jiwa.",
+      "choices": ["人", "入", "八"],
+      "answer": "人",
+      "explanation": "人口 (rénkǒu) secara harfiah 'orang + mulut yang diberi makan' = populasi penduduk! Beda satu lengkungan atas saja dengan 入口 (pintu masuk)."
+    },
+    {
+      "id": 3,
+      "sentence_prefix": "我们每天早上",
+      "sentence_suffix": "点开始上课。",
+      "pinyin": "Wǒmen měitiān zǎoshang ___ diǎn kāishǐ shàngkè.",
+      "translation": "Kami setiap pagi mulai kelas jam DELAPAN.",
+      "choices": ["人", "入", "八"],
+      "answer": "八",
+      "explanation": "八点 (bā diǎn) = jam 8. Ingat kedua garisnya terpisah punya celah di atas!"
+    }
+  ]
+}

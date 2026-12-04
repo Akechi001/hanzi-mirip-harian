@@ -1,0 +1,12 @@
+{
+  "latest_day": 1,
+  "lessons": [
+    {
+      "day": 1,
+      "title": "人 vs 入 vs 八",
+      "subtitle": "Arah Sandaran & Celah Atas",
+      "level": "HSK 1",
+      "file": "lessons/day-01.json"
+    }
+  ]
+}

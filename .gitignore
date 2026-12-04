@@ -1,0 +1,8 @@
+# Kredensial lokal (JANGAN di-commit ke GitHub)
+.env
+
+# File sementara & hasil render lokal sementara
+output/
+__pycache__/
+*.pyc
+.DS_Store

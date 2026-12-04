@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Latihan Interaktif Hanzi Mirip Harian • 形近字</title>
+  <meta name="description" content="Belajar membedakan Hanzi yang bentuknya berdekatan setiap hari dengan kuis review, slider overlay goresan, kanvas tulis, dan tes kalimat." />
+  <style>
+    :root {
+      --bg: #faf7f2;
+      --card: #ffffff;
+      --ink: #1c1917;
+      --muted: #6b6661;
+      --border: #e7e0d6;
+      --primary: #2563eb;
+      --primary-soft: #eff6ff;
+      --accent: #d97706;
+      --success: #059669;
+      --success-soft: #ecfdf5;
+      --error: #dc2626;
+      --error-soft: #fef2f2;
+      --radius: 18px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.5;
+      padding-bottom: 48px;
+    }
+    .hanzi-font {
+      font-family: "Songti SC", "STSong", "Kaiti SC", "Noto Serif CJK SC", "Hiragino Sans GB", "PingFang SC", serif;
+    }
+    .container {
+      max-width: 560px;
+      margin: 0 auto;
+      padding: 16px;
+    }
+    /* Top Bar */
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 800;
+      font-size: 15px;
+    }
+    .seal {
+      background: #b91c1c;
+      color: #fff;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 3px 7px;
+      border-radius: 6px;
+      letter-spacing: 0.5px;
+    }
+    .day-select {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      padding: 6px 10px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink);
+      max-width: 210px;
+    }
+    /* Hero Banner */
+    .hero {
+      background: linear-gradient(135deg, #1c1917 0%, #292524 100%);
+      color: #faf7f2;
+      border-radius: var(--radius);
+      padding: 20px;
+      margin-bottom: 16px;
+      box-shadow: 0 8px 24px rgba(28, 25, 23, 0.12);
+    }
+    .hero-badges {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 8px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .badge-gold { background: #fbbf24; color: #1c1917; padding: 2px 10px; border-radius: 999px; }
+    .badge-outline { border: 1px solid rgba(255,255,255,0.28); padding: 2px 10px; border-radius: 999px; color: #e7e5e4; }
+    .hero h1 { font-size: 30px; line-height: 1.2; margin-bottom: 4px; }
+    .hero-sub { font-size: 14px; color: #d6d3d1; font-weight: 600; margin-bottom: 10px; }
+    .hero-hook { font-size: 13px; color: #e7e5e4; opacity: 0.92; border-top: 1px solid rgba(255,255,255,0.14); padding-top: 10px; }
+
+    /* Sticky Step Nav */
+    .step-nav {
+      position: sticky;
+      top: 8px;
+      z-index: 20;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+      background: rgba(250, 247, 242, 0.92);
+      backdrop-filter: blur(8px);
+      padding: 6px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      margin-bottom: 16px;
+    }
+    .step-btn {
+      border: none;
+      background: transparent;
+      padding: 8px 4px;
+      border-radius: 10px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted);
+      cursor: pointer;
+      transition: all 0.15s;
+      text-align: center;
+    }
+    .step-btn.active {
+      background: var(--ink);
+      color: #fff;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+    }
+
+    /* Section Card */
+    .section-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      margin-bottom: 16px;
+      box-shadow: 0 4px 14px rgba(28, 25, 23, 0.04);
+    }
+    .sec-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+    }
+    .sec-title { font-size: 16px; font-weight: 800; }
+    .sec-step { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.8px; color: var(--primary); }
+    .sec-desc { font-size: 13.5px; color: var(--muted); margin-bottom: 14px; }
+
+    /* Review Options */
+    .quiz-options {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(95px, 1fr));
+      gap: 10px;
+    }
+    .opt-btn {
+      background: #fffdf9;
+      border: 2px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 8px;
+      text-align: center;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .opt-btn:active { transform: scale(0.98); }
+    .opt-btn.correct { border-color: var(--success); background: var(--success-soft); }
+    .opt-btn.wrong { border-color: var(--error); background: var(--error-soft); }
+    .opt-char { font-size: 40px; line-height: 1.1; display: block; margin-bottom: 4px; color: var(--ink); }
+    .opt-hint { font-size: 11.5px; color: var(--muted); display: block; line-height: 1.3; }
+
+    .feedback-box {
+      margin-top: 12px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      font-size: 13px;
+      display: none;
+    }
+    .feedback-box.show { display: block; }
+    .feedback-box.ok { background: var(--success-soft); border: 1px solid #a7f3d0; color: #065f46; }
+    .feedback-box.err { background: var(--error-soft); border: 1px solid #fecaca; color: #991b1b; }
+
+    /* Character Breakdown Cards */
+    .char-list { display: flex; flex-direction: column; gap: 12px; }
+    .char-item {
+      border: 1.5px solid var(--border);
+      border-radius: 15px;
+      padding: 14px;
+      background: #fffdf9;
+    }
+    .char-item-top {
+      display: flex;
+      gap: 14px;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+    .mizige-mini {
+      position: relative;
+      width: 78px;
+      height: 78px;
+      border: 2px solid #d6d3d1;
+      border-radius: 12px;
+      background: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .mizige-mini svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .mizige-mini span { position: relative; z-index: 2; font-size: 50px; line-height: 1; }
+    .char-meta { flex: 1; }
+    .char-pin-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .char-pinyin { font-size: 18px; font-weight: 800; }
+    .tts-btn {
+      border: 1px solid var(--border);
+      background: #fff;
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      color: var(--ink);
+    }
+    .tts-btn:active { background: var(--border); }
+    .char-meaning { font-size: 16px; font-weight: 800; margin-top: 2px; }
+    .char-feat {
+      display: inline-block;
+      margin-top: 4px;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 6px;
+      background: #f5f2eb;
+    }
+    .char-detail { font-size: 13px; color: #44403c; margin-top: 6px; }
+    .ex-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+    .ex-chip {
+      border: 1px solid var(--border);
+      background: #fff;
+      border-radius: 8px;
+      padding: 5px 9px;
+      font-size: 12.5px;
+      cursor: pointer;
+    }
+
+    /* Overlay Widget */
+    .overlay-box {
+      margin-top: 16px;
+      padding: 15px;
+      border-radius: 15px;
+      background: #f5f2eb;
+      border: 1px solid var(--border);
+    }
+    .pair-selectors {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 12px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .pair-selectors select {
+      padding: 4px 8px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      font-weight: 700;
+      background: #fff;
+    }
+    .overlay-stage-wrap {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    .overlay-stage {
+      position: relative;
+      width: 126px;
+      height: 126px;
+      background: #fff;
+      border: 2px dashed #c7bfb3;
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .ov-glyph {
+      position: absolute;
+      font-size: 92px;
+      line-height: 1;
+      pointer-events: none;
+      transition: opacity 0.08s linear;
+    }
+    .slider-controls { flex: 1; }
+    .slider-controls input[type="range"] { width: 100%; margin: 8px 0; accent-color: var(--primary); }
+
+    /* Golden Rule */
+    .golden-banner {
+      margin-top: 14px;
+      background: #1c1917;
+      color: #faf7f2;
+      padding: 14px 16px;
+      border-radius: 14px;
+      font-size: 13.5px;
+    }
+    .golden-banner strong { color: #fbbf24; display: block; font-size: 11.5px; letter-spacing: 0.8px; text-transform: uppercase; margin-bottom: 3px; }
+
+    /* Stroke Practice Canvas */
+    .pad-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+    .char-tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+    .char-tab {
+      border: 1.5px solid var(--border);
+      background: #fff;
+      border-radius: 9px;
+      padding: 5px 12px;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .char-tab.active { border-color: var(--primary); background: var(--primary-soft); color: var(--primary); }
+    .pad-actions { display: flex; gap: 6px; }
+    .small-btn {
+      border: 1px solid var(--border);
+      background: #fff;
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .canvas-wrap {
+      position: relative;
+      width: 260px;
+      height: 260px;
+      margin: 0 auto;
+      background: #fffdf9;
+      border: 2px solid var(--border);
+      border-radius: 18px;
+      overflow: hidden;
+      touch-action: none;
+    }
+    .canvas-watermark {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 190px;
+      color: rgba(28, 25, 23, 0.11);
+      pointer-events: none;
+      user-select: none;
+      line-height: 1;
+    }
+    #stroke-canvas {
+      position: relative;
+      z-index: 2;
+      width: 260px;
+      height: 260px;
+      touch-action: none;
+      cursor: crosshair;
+    }
+
+    /* Usage Sentences */
+    .usage-item {
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+      margin-bottom: 12px;
+      background: #fffdf9;
+    }
+    .usage-sentence { font-size: 20px; font-weight: 700; margin-bottom: 4px; }
+    .blank-box {
+      display: inline-block;
+      min-width: 34px;
+      text-align: center;
+      padding: 0 6px;
+      margin: 0 3px;
+      border-bottom: 2.5px solid var(--primary);
+      color: var(--primary);
+    }
+    .usage-pinyin { font-size: 12.5px; color: var(--muted); font-style: italic; }
+    .usage-trans { font-size: 13px; color: #44403c; margin: 4px 0 10px; }
+    .choice-row { display: flex; gap: 8px; }
+    .choice-btn {
+      flex: 1;
+      padding: 9px;
+      font-size: 20px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border);
+      background: #fff;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .choice-btn.correct { background: var(--success-soft); border-color: var(--success); color: #065f46; font-weight: 800; }
+    .choice-btn.wrong { background: var(--error-soft); border-color: var(--error); color: #991b1b; }
+
+    /* Score & Share Box */
+    .score-card {
+      background: linear-gradient(135deg, #eff6ff 0%, #f5f3ff 100%);
+      border: 1.5px solid #bfdbfe;
+      border-radius: var(--radius);
+      padding: 18px;
+      text-align: center;
+    }
+    .score-num { font-size: 26px; font-weight: 800; color: var(--primary); margin: 4px 0 10px; }
+    .share-btn {
+      width: 100%;
+      background: #16a34a;
+      color: #fff;
+      border: none;
+      border-radius: 12px;
+      padding: 13px 16px;
+      font-size: 14px;
+      font-weight: 800;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(22, 163, 74, 0.25);
+    }
+    .share-btn:active { transform: scale(0.99); }
+    .copy-toast { font-size: 12.5px; color: #15803d; font-weight: 700; margin-top: 8px; display: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <div class="brand">
+        <span class="seal">形近字</span>
+        <span>Hanzi Mirip Harian</span>
+      </div>
+      <select id="day-picker" class="day-select" onchange="onSelectDay(this.value)">
+        <option>Memuat edisi...</option>
+      </select>
+    </div>
+
+    <div id="hero-box" class="hero">
+      <div class="hero-badges">
+        <span id="hero-day" class="badge-gold">HARI #01</span>
+        <span id="hero-level" class="badge-outline">HSK 1</span>
+      </div>
+      <h1 id="hero-title" class="hanzi-font">Memuat...</h1>
+      <div id="hero-subtitle" class="hero-sub"></div>
+      <div id="hero-hook" class="hero-hook"></div>
+    </div>
+
+    <div class="step-nav">
+      <button class="step-btn active" onclick="scrollToSec('sec-review', this)">1. Review</button>
+      <button class="step-btn" onclick="scrollToSec('sec-materi', this)">2. Materi</button>
+      <button class="step-btn" onclick="scrollToSec('sec-tulis', this)">3. Tulis</button>
+      <button class="step-btn" onclick="scrollToSec('sec-tes', this)">4. Tes</button>
+    </div>
+
+    <!-- 1. REVIEW KEMARIN -->
+    <section id="sec-review" class="section-card">
+      <div class="sec-header">
+        <div>
+          <div class="sec-step" id="review-badge">Langkah 1 • Review Kemarin</div>
+          <div class="sec-title">Uji Ingatan Sebelum Lanjut</div>
+        </div>
+      </div>
+      <p id="review-context" class="sec-desc"></p>
+      <p id="review-question" style="font-size: 14px; font-weight: 700; margin-bottom: 12px;"></p>
+      <div id="review-options" class="quiz-options"></div>
+      <div id="review-feedback" class="feedback-box"></div>
+    </section>
+
+    <!-- 2. MATERI & OVERLAY SLIDER -->
+    <section id="sec-materi" class="section-card">
+      <div class="sec-header">
+        <div>
+          <div class="sec-step">Langkah 2 • Bedah Goresan & Suara</div>
+          <div class="sec-title">Kenali Titik Pembedanya</div>
+        </div>
+      </div>
+      <p class="sec-desc">Ketuk tombol <strong>🔊</strong> atau contoh kata untuk mendengar pelafalan Mandarin.</p>
+      <div id="char-list" class="char-list"></div>
+
+      <!-- Widget Overlay Slider -->
+      <div class="overlay-box">
+        <div style="font-size: 13px; font-weight: 800; text-align: center; margin-bottom: 8px;">
+          🔍 Widget Mode Tumpuk (Geser Transparansi)
+        </div>
+        <div class="pair-selectors">
+          <select id="ov-sel-a" onchange="syncOverlayPair()"></select>
+          <span>ditumpuk dengan</span>
+          <select id="ov-sel-b" onchange="syncOverlayPair()"></select>
+        </div>
+        <div class="overlay-stage-wrap">
+          <div class="overlay-stage">
+            <span id="ov-char-a" class="ov-glyph hanzi-font" style="color: #2563eb; opacity: 0.8;"></span>
+            <span id="ov-char-b" class="ov-glyph hanzi-font" style="color: #d97706; opacity: 0.45;"></span>
+          </div>
+          <div class="slider-controls">
+            <div style="display:flex; justify-content:space-between; font-size:12px; font-weight:800;">
+              <span id="ov-lbl-a" style="color:#2563eb;"></span>
+              <span id="ov-lbl-b" style="color:#d97706;"></span>
+            </div>
+            <input id="ov-slider" type="range" min="0" max="100" value="50" oninput="onSlideOverlay(this.value)" />
+            <div style="font-size: 12px; color: var(--muted);">
+              Geser ke kiri/kanan untuk melihat persis goresan mana yang bergeser atau terpisah!
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="golden-banner">
+        <strong>🎯 Kunci Pembeda Utama</strong>
+        <span id="golden-rule-text"></span>
+      </div>
+    </section>
+
+    <!-- 3. WIDGET KANVAS LATIHAN GORESAN -->
+    <section id="sec-tulis" class="section-card">
+      <div class="sec-header">
+        <div>
+          <div class="sec-step">Langkah 3 • Rasakan Goresannya</div>
+          <div class="sec-title">Kanvas Coretan Jari (MiZiGe)</div>
+        </div>
+      </div>
+      <p class="sec-desc">Tebalkan bayangan huruf dengan jarimu agar tanganmu ikut hafal letak perbedaannya.</p>
+      <div class="pad-toolbar">
+        <div id="pad-tabs" class="char-tabs"></div>
+        <div class="pad-actions">
+          <button class="small-btn" onclick="toggleWatermark()" id="btn-wm">Bayangan: ON</button>
+          <button class="small-btn" onclick="clearPad()">🗑️ Hapus</button>
+        </div>
+      </div>
+      <div class="canvas-wrap">
+        <svg style="position:absolute; inset:0; width:100%; height:100%; pointer-events:none;" viewBox="0 0 100 100">
+          <line x1="50" y1="0" x2="50" y2="100" stroke="#d6d3d1" stroke-dasharray="3,3" stroke-width="0.8"/>
+          <line x1="0" y1="50" x2="100" y2="50" stroke="#d6d3d1" stroke-dasharray="3,3" stroke-width="0.8"/>
+          <line x1="0" y1="0" x2="100" y2="100" stroke="#e7e0d6" stroke-dasharray="3,3" stroke-width="0.6"/>
+          <line x1="100" y1="0" x2="0" y2="100" stroke="#e7e0d6" stroke-dasharray="3,3" stroke-width="0.6"/>
+        </svg>
+        <div id="pad-watermark" class="canvas-watermark hanzi-font"></div>
+        <canvas id="stroke-canvas" width="520" height="520"></canvas>
+      </div>
+    </section>
+
+    <!-- 4. TES PEMAKAIAN KALIMAT -->
+    <section id="sec-tes" class="section-card">
+      <div class="sec-header">
+        <div>
+          <div class="sec-step">Langkah 4 • Tes Pemakaian Konteks</div>
+          <div class="sec-title">Pilih Hanzi yang Tepat di Kalimat</div>
+        </div>
+        <button class="small-btn" onclick="togglePinyin()" id="btn-pinyin">Pinyin: ON</button>
+      </div>
+      <p class="sec-desc">Jangan sampai tertukar saat dipakai dalam kalimat nyata!</p>
+      <div id="usage-list"></div>
+
+      <div class="score-card">
+        <div style="font-size: 12px; font-weight: 800; text-transform: uppercase; color: var(--muted);">Skor Latihan Hari Ini</div>
+        <div id="score-readout" class="score-num">0 / 4 Terjawab</div>
+        <button class="share-btn" onclick="copyScoreForWA()">📋 Salin Skor untuk Dikirim ke Grup WA</button>
+        <div id="copy-toast" class="copy-toast">✅ Berhasil disalin! Tinggal tempel (paste) di Grup WA.</div>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    let currentLesson = null;
+    let showPinyin = true;
+    let showWatermark = true;
+    let scoreState = { reviewCorrect: null, usageCorrect: {} };
+
+    function speakZh(text) {
+      if (!('speechSynthesis' in window)) return;
+      window.speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(text);
+      u.lang = 'zh-CN';
+      u.rate = 0.82;
+      window.speechSynthesis.speak(u);
+    }
+
+    function scrollToSec(id, btn) {
+      document.querySelectorAll('.step-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById(id).scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    async function init() {
+      const params = new URLSearchParams(window.location.search);
+      let targetDay = parseInt(params.get('day') || '0', 10);
+
+      try {
+        const mRes = await fetch('lessons/manifest.json?t=' + Date.now());
+        const manifest = await mRes.json();
+        const picker = document.getElementById('day-picker');
+        picker.innerHTML = '';
+        manifest.lessons.slice().reverse().forEach(item => {
+          const opt = document.createElement('option');
+          opt.value = item.day;
+          opt.textContent = `Hari #${String(item.day).padStart(2, '0')}: ${item.title}`;
+          picker.appendChild(opt);
+        });
+        if (!targetDay || !manifest.lessons.some(l => l.day === targetDay)) {
+          targetDay = manifest.latest_day;
+        }
+        picker.value = targetDay;
+      } catch (e) {
+        if (!targetDay) targetDay = 1;
+      }
+
+      await loadLesson(targetDay);
+      initCanvas();
+    }
+
+    async function onSelectDay(dayVal) {
+      const d = parseInt(dayVal, 10);
+      const url = new URL(window.location.href);
+      url.searchParams.set('day', d);
+      window.history.replaceState({}, '', url);
+      await loadLesson(d);
+    }
+
+    async function loadLesson(day) {
+      const padded = String(day).padStart(2, '0');
+      const res = await fetch(`lessons/day-${padded}.json?t=` + Date.now());
+      currentLesson = await res.json();
+      scoreState = { reviewCorrect: null, usageCorrect: {} };
+      renderLesson();
+    }
+
+    function renderLesson() {
+      const L = currentLesson;
+      document.getElementById('hero-day').textContent = `HARI #${String(L.day).padStart(2, '0')}`;
+      document.getElementById('hero-level').textContent = L.level || 'HSK';
+      document.getElementById('hero-title').textContent = L.title;
+      document.getElementById('hero-subtitle').textContent = L.subtitle || '';
+      document.getElementById('hero-hook').textContent = L.hook || '';
+
+      // 1. Review
+      const rev = L.review;
+      document.getElementById('review-badge').textContent = rev.is_warmup
+        ? 'Langkah 1 • Pemanasan Edisi Perdana'
+        : 'Langkah 1 • Review Materi Kemarin';
+      document.getElementById('review-context').textContent = rev.context_note || '';
+      document.getElementById('review-question').textContent = rev.question;
+
+      const revOpts = document.getElementById('review-options');
+      const revFb = document.getElementById('review-feedback');
+      revFb.className = 'feedback-box';
+      revOpts.innerHTML = '';
+      rev.options.forEach((opt, idx) => {
+        const btn = document.createElement('button');
+        btn.className = 'opt-btn';
+        btn.innerHTML = `<span class="opt-char hanzi-font">${opt.char}</span><span class="opt-hint">${opt.hint || ''}</span>`;
+        btn.onclick = () => {
+          speakZh(opt.char);
+          if (scoreState.reviewCorrect === null) {
+            scoreState.reviewCorrect = !!opt.is_correct;
+          }
+          revOpts.querySelectorAll('.opt-btn').forEach(b => b.classList.remove('correct', 'wrong'));
+          btn.classList.add(opt.is_correct ? 'correct' : 'wrong');
+          revFb.className = 'feedback-box show ' + (opt.is_correct ? 'ok' : 'err');
+          revFb.innerHTML = (opt.is_correct ? '✅ ' : '❌ ') + opt.feedback;
+          updateScoreBoard();
+        };
+        revOpts.appendChild(btn);
+      });
+
+      // 2. Characters
+      const charList = document.getElementById('char-list');
+      charList.innerHTML = '';
+      L.characters.forEach(c => {
+        const accent = c.accent || '#2563eb';
+        const div = document.createElement('div');
+        div.className = 'char-item';
+        div.style.borderLeft = `5px solid ${accent}`;
+        const exHtml = (c.examples || []).map(ex =>
+          `<button class="ex-chip" onclick="speakZh('${ex.word}')">🔊 <strong class="hanzi-font">${ex.word}</strong> (${ex.pinyin}) = ${ex.meaning}</button>`
+        ).join('');
+        div.innerHTML = `
+          <div class="char-item-top">
+            <div class="mizige-mini">
+              <svg viewBox="0 0 100 100">
+                <line x1="50" y1="0" x2="50" y2="100" stroke="${accent}" stroke-opacity="0.25" stroke-dasharray="3,3"/>
+                <line x1="0" y1="50" x2="100" y2="50" stroke="${accent}" stroke-opacity="0.25" stroke-dasharray="3,3"/>
+              </svg>
+              <span class="hanzi-font">${c.char}</span>
+            </div>
+            <div class="char-meta">
+              <div class="char-pin-row">
+                <span class="char-pinyin" style="color:${accent}">${c.pinyin}</span>
+                <button class="tts-btn" onclick="speakZh('${c.char}')">🔊 Dengar</button>
+              </div>
+              <div class="char-meaning">${c.meaning}</div>
+              <div class="char-feat">${c.key_feature}</div>
+            </div>
+          </div>
+          <div class="char-detail"><strong>🔍 Beda Goresan:</strong> ${c.stroke_diff}</div>
+          <div class="char-detail"><strong>💡 Trik Ingat:</strong> ${c.mnemonic}</div>
+          <div class="ex-chips">${exHtml}</div>
+        `;
+        charList.appendChild(div);
+      });
+
+      // Overlay selectors
+      const selA = document.getElementById('ov-sel-a');
+      const selB = document.getElementById('ov-sel-b');
+      selA.innerHTML = '';
+      selB.innerHTML = '';
+      L.characters.forEach((c, i) => {
+        selA.add(new Option(`${c.char} (${c.pinyin})`, i));
+        selB.add(new Option(`${c.char} (${c.pinyin})`, i));
+      });
+      selA.value = 0;
+      selB.value = L.characters.length > 1 ? 1 : 0;
+      syncOverlayPair();
+
+      document.getElementById('golden-rule-text').textContent = L.golden_rule || '';
+
+      // 3. Practice Pad Tabs
+      const padTabs = document.getElementById('pad-tabs');
+      padTabs.innerHTML = '';
+      L.characters.forEach((c, i) => {
+        const b = document.createElement('button');
+        b.className = 'char-tab hanzi-font' + (i === 0 ? ' active' : '');
+        b.textContent = `${c.char} (${c.pinyin})`;
+        b.onclick = () => {
+          padTabs.querySelectorAll('.char-tab').forEach(x => x.classList.remove('active'));
+          b.classList.add('active');
+          document.getElementById('pad-watermark').textContent = showWatermark ? c.char : '';
+          clearPad();
+        };
+        padTabs.appendChild(b);
+      });
+      document.getElementById('pad-watermark').textContent = showWatermark ? L.characters[0].char : '';
+      clearPad();
+
+      // 4. Usage Quiz
+      const uList = document.getElementById('usage-list');
+      uList.innerHTML = '';
+      L.usage_quiz.forEach((q, qIdx) => {
+        const card = document.createElement('div');
+        card.className = 'usage-item';
+        card.innerHTML = `
+          <div class="usage-sentence hanzi-font">
+            ${q.sentence_prefix}<span id="slot-${qIdx}" class="blank-box">？</span>${q.sentence_suffix}
+          </div>
+          <div class="usage-pinyin pinyin-line">${q.pinyin}</div>
+          <div class="usage-trans">"${q.translation}"</div>
+          <div class="choice-row" id="choices-${qIdx}"></div>
+          <div id="ufb-${qIdx}" class="feedback-box"></div>
+        `;
+        uList.appendChild(card);
+
+        const cRow = card.querySelector(`#choices-${qIdx}`);
+        q.choices.forEach(ch => {
+          const cb = document.createElement('button');
+          cb.className = 'choice-btn hanzi-font';
+          cb.textContent = ch;
+          cb.onclick = () => {
+            const isRight = ch === q.answer;
+            if (!(qIdx in scoreState.usageCorrect)) {
+              scoreState.usageCorrect[qIdx] = isRight;
+            }
+            document.getElementById(`slot-${qIdx}`).textContent = ch;
+            speakZh(q.sentence_prefix + ch + q.sentence_suffix);
+            cRow.querySelectorAll('.choice-btn').forEach(x => x.classList.remove('correct', 'wrong'));
+            cb.classList.add(isRight ? 'correct' : 'wrong');
+            const fb = document.getElementById(`ufb-${qIdx}`);
+            fb.className = 'feedback-box show ' + (isRight ? 'ok' : 'err');
+            fb.innerHTML = (isRight ? '✅ <strong>Benar!</strong> ' : `❌ <strong>Kurang tepat</strong> (jawaban: <strong>${q.answer}</strong>). `) + q.explanation;
+            updateScoreBoard();
+          };
+          cRow.appendChild(cb);
+        });
+      });
+
+      updateScoreBoard();
+    }
+
+    function syncOverlayPair() {
+      const L = currentLesson;
+      const a = L.characters[parseInt(document.getElementById('ov-sel-a').value, 10)];
+      const b = L.characters[parseInt(document.getElementById('ov-sel-b').value, 10)];
+      document.getElementById('ov-char-a').textContent = a.char;
+      document.getElementById('ov-char-b').textContent = b.char;
+      document.getElementById('ov-lbl-a').textContent = `${a.char} (${a.pinyin})`;
+      document.getElementById('ov-lbl-b').textContent = `${b.char} (${b.pinyin})`;
+      onSlideOverlay(document.getElementById('ov-slider').value);
+    }
+
+    function onSlideOverlay(val) {
+      const r = Number(val) / 100;
+      document.getElementById('ov-char-a').style.opacity = (1 - r * 0.85).toFixed(2);
+      document.getElementById('ov-char-b').style.opacity = (0.15 + r * 0.85).toFixed(2);
+    }
+
+    function togglePinyin() {
+      showPinyin = !showPinyin;
+      document.getElementById('btn-pinyin').textContent = 'Pinyin: ' + (showPinyin ? 'ON' : 'OFF');
+      document.querySelectorAll('.pinyin-line').forEach(el => {
+        el.style.display = showPinyin ? 'block' : 'none';
+      });
+    }
+
+    function toggleWatermark() {
+      showWatermark = !showWatermark;
+      document.getElementById('btn-wm').textContent = 'Bayangan: ' + (showWatermark ? 'ON' : 'OFF');
+      const activeIdx = Array.from(document.querySelectorAll('#pad-tabs .char-tab')).findIndex(b => b.classList.contains('active'));
+      const ch = currentLesson.characters[Math.max(0, activeIdx)].char;
+      document.getElementById('pad-watermark').textContent = showWatermark ? ch : '';
+    }
+
+    // Touch & Mouse Stroke Pad
+    let canvasCtx = null;
+    let drawing = false;
+
+    function initCanvas() {
+      const canvas = document.getElementById('stroke-canvas');
+      canvasCtx = canvas.getContext('2d');
+      canvasCtx.lineCap = 'round';
+      canvasCtx.lineJoin = 'round';
+      canvasCtx.lineWidth = 14;
+      canvasCtx.strokeStyle = '#1c1917';
+
+      function getPos(e) {
+        const rect = canvas.getBoundingClientRect();
+        const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+        const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+        return {
+          x: ((clientX - rect.left) / rect.width) * canvas.width,
+          y: ((clientY - rect.top) / rect.height) * canvas.height
+        };
+      }
+
+      const start = (e) => {
+        e.preventDefault();
+        drawing = true;
+        const p = getPos(e);
+        canvasCtx.beginPath();
+        canvasCtx.moveTo(p.x, p.y);
+      };
+      const move = (e) => {
+        if (!drawing) return;
+        e.preventDefault();
+        const p = getPos(e);
+        canvasCtx.lineTo(p.x, p.y);
+        canvasCtx.stroke();
+      };
+      const end = () => { drawing = false; };
+
+      canvas.addEventListener('mousedown', start);
+      canvas.addEventListener('mousemove', move);
+      window.addEventListener('mouseup', end);
+      canvas.addEventListener('touchstart', start, { passive: false });
+      canvas.addEventListener('touchmove', move, { passive: false });
+      window.addEventListener('touchend', end);
+    }
+
+    function clearPad() {
+      if (!canvasCtx) return;
+      canvasCtx.clearRect(0, 0, 520, 520);
+    }
+
+    function updateScoreBoard() {
+      if (!currentLesson) return;
+      const total = 1 + currentLesson.usage_quiz.length;
+      const answered = (scoreState.reviewCorrect !== null ? 1 : 0) + Object.keys(scoreState.usageCorrect).length;
+      const right = (scoreState.reviewCorrect ? 1 : 0) + Object.values(scoreState.usageCorrect).filter(Boolean).length;
+      document.getElementById('score-readout').textContent =
+        answered < total
+          ? `Skor Sementara: ${right} / ${total} (${answered} dijawab)`
+          : `Skor Akhir: ${right} / ${total} Benar! 🎉`;
+    }
+
+    function copyScoreForWA() {
+      const L = currentLesson;
+      const total = 1 + L.usage_quiz.length;
+      const right = (scoreState.reviewCorrect ? 1 : 0) + Object.values(scoreState.usageCorrect).filter(Boolean).length;
+      const text = `🎯 *Latihan Hanzi Mirip Hari #${String(L.day).padStart(2, '0')} (${L.title})*\n✅ Skor percobaan pertama saya: *${right}/${total}*\n🔗 Ikut coba widget-nya: ${window.location.href}`;
+      navigator.clipboard.writeText(text).then(() => {
+        const t = document.getElementById('copy-toast');
+        t.style.display = 'block';
+        setTimeout(() => { t.style.display = 'none'; }, 3500);
+      });
+    }
+
+    init();
+  </script>
+</body>
+</html>
