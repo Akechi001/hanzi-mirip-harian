@@ -3,30 +3,30 @@
   "date": "2026-12-05",
   "level": "HSK 1",
   "title": "大 vs 太 vs 犬",
-  "subtitle": "Posisi Satu Titik Pengubah Makna",
-  "hook": "Ketiga huruf ini memakai rangka dasar yang persis sama, tapi geser atau hilangkan satu titik kecil saja, artinya langsung berubah dari 'besar', 'terlalu', sampai 'anjing'!",
+  "subtitle": "Dari Kaisar, Matahari, sampai Shiba Inu — Gara-Gara Satu Titik",
+  "hook": "Semua orang bisa lihat bedanya cuma di posisi 1 titik. Tapi tahukah kamu kenapa titiknya ditaruh di bawah untuk 'terlalu' dan di kanan atas untuk 'anjing'? Cerita asalnya dari 3.000 tahun lalu bikin kamu mustahil lupa!",
   "review": {
     "is_warmup": false,
-    "context_note": "Review Hari #1 (人 vs 入 vs 八): Masih ingat beda arah puncak dan celah atasnya?",
-    "question": "Di stasiun tertulis '入口' (pintu masuk), bukan '人口' (populasi). Huruf mana yang berarti 'MASUK'?",
+    "context_note": "Review Hari #01 (人 vs 入 vs 八): Jangan sampai tertukar di papan petunjuk stasiun!",
+    "question": "Di stasiun MRT Tiongkok kamu mencari papan 'pintu masuk' (rùkǒu: ___口). Huruf mana yang benar untuk mengisi bagian kosong?",
     "options": [
       {
-        "char": "入",
-        "hint": "Menempel • Puncak KANAN lebih tinggi",
-        "is_correct": true,
-        "feedback": "Tepat sekali! 入 (rù = masuk) punya puncak kanan yang lebih tinggi dan menudungi goresan kiri, seperti orang menunduk masuk ke pintu."
+        "char": "人",
+        "hint": "Puncak kiri lebih tinggi",
+        "is_correct": false,
+        "feedback": "Hampir! Kalau pakai 人 jadi 人口 (rénkǒu) yang artinya jumlah penduduk/populasi, bukan pintu masuk!"
       },
       {
-        "char": "人",
-        "hint": "Menempel • Puncak KIRI lebih tinggi",
-        "is_correct": false,
-        "feedback": "Hampir! Itu 人 (rén = orang). Jika digabung dengan 口 menjadi 人口 (rénkǒu), artinya jumlah penduduk/populasi, bukan pintu masuk!"
+        "char": "入",
+        "hint": "Puncak kanan lebih tinggi",
+        "is_correct": true,
+        "feedback": "Tepat sekali! 入口 (rùkǒu) = pintu masuk. Goresan kanan 入 menudungi kiri seperti orang menunduk masuk ke pintu."
       },
       {
         "char": "八",
-        "hint": "Terpisah • Ada celah di atas",
+        "hint": "Terpisah ada celah atas",
         "is_correct": false,
-        "feedback": "Kurang tepat! Itu 八 (bā = delapan). Kedua goresannya terpisah oleh celah kosong di puncak dan tidak bersentuhan."
+        "feedback": "Kurang tepat! 八 (bā) itu angka delapan—kedua garisnya terpisah punya celah di atas."
       }
     ]
   },
@@ -34,12 +34,12 @@
     {
       "char": "大",
       "pinyin": "dà",
-      "meaning": "Besar",
-      "key_feature": "Polos Tanpa Titik • Tangan Terbentang",
-      "stroke_diff": "Terdiri dari 3 goresan polos: garis mendatar (一) memotong huruf 人 (orang), tanpa tambahan titik apa pun.",
-      "mnemonic": "Bayangkan orang (人) merentangkan kedua tangannya selebar mungkin untuk menunjukkan ukuran yang BESAR!",
+      "meaning": "Besar / Dewasa",
+      "key_feature": "Polos Tanpa Titik • Manusia Rentang Tangan",
+      "stroke_diff": "3 goresan polos: garis mendatar (一) memotong 人 (orang) tanpa tambahan titik.",
+      "mnemonic": "Bayangkan orang berdiri merentangkan kedua tangan selebar-lebarnya untuk bilang 'sebesar ini!'",
       "examples": [
-        { "word": "大家", "pinyin": "dàjiā", "meaning": "semua orang" },
+        { "word": "大人", "pinyin": "dàrén", "meaning": "orang dewasa / Yang Mulia (drama kolosal)" },
         { "word": "大学", "pinyin": "dàxué", "meaning": "universitas" }
       ],
       "accent": "#2563eb"
@@ -47,61 +47,70 @@
     {
       "char": "太",
       "pinyin": "tài",
-      "meaning": "Terlalu / Sangat",
-      "key_feature": "1 Titik di BAWAH • Tetesan Penuh",
-      "stroke_diff": "Rangka persis seperti 大, ditambah satu titik kecil (丶) tepat di celah bawah antara kedua kakinya.",
-      "mnemonic": "Gelas sudah penuh lalu luber satu tetes di BAWAH—itulah arti 'TERLALU' banyak (太好了 = terlalu mantap)!",
+      "meaning": "Terlalu / Paling Agung",
+      "key_feature": "1 Titik di BAWAH • Penanda 'Lebih dari Besar'",
+      "stroke_diff": "Rangka 大 ditambah 1 titik (丶) tepat di celah bawah kaki.",
+      "mnemonic": "Gelas sudah penuh lalu menetes 1 tetes di bawah = sudah kelewat penuh / TERLALU!",
       "examples": [
-        { "word": "太阳", "pinyin": "tàiyáng", "meaning": "matahari" },
-        { "word": "太好了", "pinyin": "tàihǎole", "meaning": "bagus sekali / mantap" }
+        { "word": "太阳", "pinyin": "tàiyáng", "meaning": "matahari ('Yang' paling agung)" },
+        { "word": "太太", "pinyin": "tàitai", "meaning": "nyonya / istri" }
       ],
       "accent": "#d97706"
     },
     {
       "char": "犬",
       "pinyin": "quǎn",
-      "meaning": "Anjing",
-      "key_feature": "1 Titik di KANAN ATAS • Telinga Anjing",
-      "stroke_diff": "Rangka persis seperti 大, tetapi satu titiknya (丶) naik ke bahu KANAN ATAS di atas ujung garis mendatar.",
-      "mnemonic": "Bayangkan anjing berdiri dengan satu telinga atau ekor tegak di KANAN ATAS! Sering dipakai pada istilah resmi seperti 警犬 (anjing polisi).",
+      "meaning": "Anjing (Resmi / Ras)",
+      "key_feature": "1 Titik di KANAN ATAS • Telinga & Ekor Terangkat",
+      "stroke_diff": "Rangka 大 tetapi 1 titiknya (丶) naik ke bahu kanan atas.",
+      "mnemonic": "Gambar anjing dilihat dari samping dengan telinga/ekor tegak di kanan atas!",
       "examples": [
         { "word": "警犬", "pinyin": "jǐngquǎn", "meaning": "anjing polisi" },
-        { "word": "导盲犬", "pinyin": "dǎomángquǎn", "meaning": "anjing pemandu" }
+        { "word": "柴犬", "pinyin": "chái quǎn", "meaning": "anjing Shiba Inu" }
       ],
       "accent": "#059669"
     }
   ],
-  "golden_rule": "Lihat titiknya! Polos tanpa titik = 大 (besar). Titik turun di BAWAH = 太 (terlalu). Titik naik di KANAN ATAS = 犬 (anjing).",
+  "deep_dive": {
+    "etymology": [
+      "• *大 (dà)* di tulisan tulang ramalan kuno (*Jiaguwen*) adalah gambar *manusia dewasa* yang merentangkan tangan. Makanya *大人 (dàrén)* artinya orang dewasa—dan di drama kolosal China dipakai memanggil pejabat (*'Yang Mulia!'*).",
+      "• *太 (tài)* dulunya sebenarnya ditulis sama persis dengan 大 untuk menyebut sesuatu yang *paling agung/ekstrem*. Supaya tidak tertukar, juru tulis kuno memberi *1 titik penanda di bawah*. Itu sebabnya matahari disebut *太阳 (tàiyáng)* = energi Yang tertinggi, dan istri/nyonya disebut *太太 (tàitai)* (gelar kehormatan tertinggi dalam keluarga!).",
+      "• *犬 (quǎn)* adalah gambar purba *seekor anjing dari samping*—titik di kanan atas itu dulunya kepala/telinga yang mengarah ke atas, lalu disederhanakan mengikuti bentuk 大."
+    ],
+    "real_life_trap": "Jangan bilang '我喜欢犬' pas ngobrol santai—terdengar sangat kaku seperti buku biologi! Di percakapan harian, orang Tiongkok memakai *狗 (gǒu)* untuk anjing. *犬* dipakai untuk istilah profesional/ras: *警犬* (anjing polisi), *导盲犬* (anjing pemandu), dan *柴犬* (Shiba Inu). Hati-hati juga bedakan *大热 (dàrè = sedang viral/booming)* vs *太热 (tàirè = terlalu panas)*!",
+    "radical_unlock": "Hafal *犬* hari ini, kamu langsung dapat bonus paham puluhan huruf hewan lain! Saat jadi radikal di sebelah kiri, *犬* berubah bentuk menjadi *犭* — lihat saja: *狗* (anjing), *猫* (kucing), *猪* (babi), *狼* (serigala), *猴* (monyet) — semuanya membawa radikal *犭*!"
+  },
+  "golden_rule": "Ingat sejarahnya: manusia dewasa polos = 大 (besar), diberi titik penanda 'ekstrem/agung' di bawah = 太 (terlalu), telinga anjing tegak di kanan atas = 犬 (anjing/radikal 犭).",
   "usage_quiz": [
     {
       "id": 1,
       "sentence_prefix": "今天天气",
       "sentence_suffix": "热了，我们去买冰水吧！",
       "pinyin": "Jīntiān tiānqì ___ rè le, wǒmen qù mǎi bīngshuǐ ba!",
-      "translation": "Cuaca hari ini TERLALU panas, ayo kita beli air es!",
+      "translation": "Cuaca hari ini kelewat panas, yuk kita beli air es!",
       "choices": ["大", "太", "犬"],
       "answer": "太",
-      "explanation": "太...了 (tài...le) adalah pola wajib untuk menyatakan 'terlalu ...'. Titik di bawah pada 太 menandakan rasa panasnya sudah meluap-luap."
+      "explanation": "Pola 太...了 (tài...le) menyatakan 'terlalu ...'. Jangan tertukar dengan 大热 (dàrè) yang sering dipakai untuk arti 'lagi viral / sangat populer'!"
     },
     {
       "id": 2,
-      "sentence_prefix": "那个新公园非常",
-      "sentence_suffix": "，有很多树。",
-      "pinyin": "Nàge xīn gōngyuán fēicháng ___, yǒu hěn duō shù.",
-      "translation": "Taman baru itu sangat BESAR, ada banyak pohon.",
+      "sentence_prefix": "这只柴",
+      "sentence_suffix": "的表情太可爱了！",
+      "pinyin": "Zhè zhī chái___ de biǎoqíng tài kě'ài le!",
+      "translation": "Ekspresi Shiba Inu ini lucu banget!",
       "choices": ["大", "太", "犬"],
-      "answer": "大",
-      "explanation": "大 (dà) berarti besar, huruf polos tanpa titik seperti orang merentangkan tangan selebar-lebarnya."
+      "answer": "犬",
+      "explanation": "柴犬 (chái quǎn) adalah nama ras anjing Shiba Inu—nama ras anjing selalu memakai 犬 (titik kanan atas), bukan 狗!"
     },
     {
       "id": 3,
-      "sentence_prefix": "警察带着一只聪明的警",
-      "sentence_suffix": "在机场工作。",
-      "pinyin": "Jǐngchá dàizhe yì zhī cōngmíng de jǐng___ zài jīchǎng gōngzuò.",
-      "translation": "Polisi membawa seekor ANJING polisi yang pintar bekerja di bandara.",
+      "sentence_prefix": "小时候，我总想快点变成",
+      "sentence_suffix": "人。",
+      "pinyin": "Xiǎoshíhou, wǒ zǒng xiǎng kuài diǎn biànchéng ___rén.",
+      "translation": "Waktu kecil, aku selalu ingin cepat-cepat jadi orang dewasa.",
       "choices": ["大", "太", "犬"],
-      "answer": "犬",
-      "explanation": "警犬 (jǐngquǎn) = anjing polisi. Huruf 犬 memiliki satu titik di kanan atas seperti telinga anjing yang berdiri tegak."
+      "answer": "大",
+      "explanation": "大人 (dàrén) = orang dewasa (juga sapaan 'Yang Mulia' di drama kolosal). Polos tanpa titik!"
     }
   ]
 }
