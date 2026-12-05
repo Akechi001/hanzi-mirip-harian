@@ -1,0 +1,107 @@
+{
+  "day": 2,
+  "date": "2026-12-05",
+  "level": "HSK 1",
+  "title": "大 vs 太 vs 犬",
+  "subtitle": "Posisi Satu Titik Pengubah Makna",
+  "hook": "Ketiga huruf ini memakai rangka dasar yang persis sama, tapi geser atau hilangkan satu titik kecil saja, artinya langsung berubah dari 'besar', 'terlalu', sampai 'anjing'!",
+  "review": {
+    "is_warmup": false,
+    "context_note": "Review Hari #1 (人 vs 入 vs 八): Masih ingat beda arah puncak dan celah atasnya?",
+    "question": "Di stasiun tertulis '入口' (pintu masuk), bukan '人口' (populasi). Huruf mana yang berarti 'MASUK'?",
+    "options": [
+      {
+        "char": "入",
+        "hint": "Menempel • Puncak KANAN lebih tinggi",
+        "is_correct": true,
+        "feedback": "Tepat sekali! 入 (rù = masuk) punya puncak kanan yang lebih tinggi dan menudungi goresan kiri, seperti orang menunduk masuk ke pintu."
+      },
+      {
+        "char": "人",
+        "hint": "Menempel • Puncak KIRI lebih tinggi",
+        "is_correct": false,
+        "feedback": "Hampir! Itu 人 (rén = orang). Jika digabung dengan 口 menjadi 人口 (rénkǒu), artinya jumlah penduduk/populasi, bukan pintu masuk!"
+      },
+      {
+        "char": "八",
+        "hint": "Terpisah • Ada celah di atas",
+        "is_correct": false,
+        "feedback": "Kurang tepat! Itu 八 (bā = delapan). Kedua goresannya terpisah oleh celah kosong di puncak dan tidak bersentuhan."
+      }
+    ]
+  },
+  "characters": [
+    {
+      "char": "大",
+      "pinyin": "dà",
+      "meaning": "Besar",
+      "key_feature": "Polos Tanpa Titik • Tangan Terbentang",
+      "stroke_diff": "Terdiri dari 3 goresan polos: garis mendatar (一) memotong huruf 人 (orang), tanpa tambahan titik apa pun.",
+      "mnemonic": "Bayangkan orang (人) merentangkan kedua tangannya selebar mungkin untuk menunjukkan ukuran yang BESAR!",
+      "examples": [
+        { "word": "大家", "pinyin": "dàjiā", "meaning": "semua orang" },
+        { "word": "大学", "pinyin": "dàxué", "meaning": "universitas" }
+      ],
+      "accent": "#2563eb"
+    },
+    {
+      "char": "太",
+      "pinyin": "tài",
+      "meaning": "Terlalu / Sangat",
+      "key_feature": "1 Titik di BAWAH • Tetesan Penuh",
+      "stroke_diff": "Rangka persis seperti 大, ditambah satu titik kecil (丶) tepat di celah bawah antara kedua kakinya.",
+      "mnemonic": "Gelas sudah penuh lalu luber satu tetes di BAWAH—itulah arti 'TERLALU' banyak (太好了 = terlalu mantap)!",
+      "examples": [
+        { "word": "太阳", "pinyin": "tàiyáng", "meaning": "matahari" },
+        { "word": "太好了", "pinyin": "tàihǎole", "meaning": "bagus sekali / mantap" }
+      ],
+      "accent": "#d97706"
+    },
+    {
+      "char": "犬",
+      "pinyin": "quǎn",
+      "meaning": "Anjing",
+      "key_feature": "1 Titik di KANAN ATAS • Telinga Anjing",
+      "stroke_diff": "Rangka persis seperti 大, tetapi satu titiknya (丶) naik ke bahu KANAN ATAS di atas ujung garis mendatar.",
+      "mnemonic": "Bayangkan anjing berdiri dengan satu telinga atau ekor tegak di KANAN ATAS! Sering dipakai pada istilah resmi seperti 警犬 (anjing polisi).",
+      "examples": [
+        { "word": "警犬", "pinyin": "jǐngquǎn", "meaning": "anjing polisi" },
+        { "word": "导盲犬", "pinyin": "dǎomángquǎn", "meaning": "anjing pemandu" }
+      ],
+      "accent": "#059669"
+    }
+  ],
+  "golden_rule": "Lihat titiknya! Polos tanpa titik = 大 (besar). Titik turun di BAWAH = 太 (terlalu). Titik naik di KANAN ATAS = 犬 (anjing).",
+  "usage_quiz": [
+    {
+      "id": 1,
+      "sentence_prefix": "今天天气",
+      "sentence_suffix": "热了，我们去买冰水吧！",
+      "pinyin": "Jīntiān tiānqì ___ rè le, wǒmen qù mǎi bīngshuǐ ba!",
+      "translation": "Cuaca hari ini TERLALU panas, ayo kita beli air es!",
+      "choices": ["大", "太", "犬"],
+      "answer": "太",
+      "explanation": "太...了 (tài...le) adalah pola wajib untuk menyatakan 'terlalu ...'. Titik di bawah pada 太 menandakan rasa panasnya sudah meluap-luap."
+    },
+    {
+      "id": 2,
+      "sentence_prefix": "那个新公园非常",
+      "sentence_suffix": "，有很多树。",
+      "pinyin": "Nàge xīn gōngyuán fēicháng ___, yǒu hěn duō shù.",
+      "translation": "Taman baru itu sangat BESAR, ada banyak pohon.",
+      "choices": ["大", "太", "犬"],
+      "answer": "大",
+      "explanation": "大 (dà) berarti besar, huruf polos tanpa titik seperti orang merentangkan tangan selebar-lebarnya."
+    },
+    {
+      "id": 3,
+      "sentence_prefix": "警察带着一只聪明的警",
+      "sentence_suffix": "在机场工作。",
+      "pinyin": "Jǐngchá dàizhe yì zhī cōngmíng de jǐng___ zài jīchǎng gōngzuò.",
+      "translation": "Polisi membawa seekor ANJING polisi yang pintar bekerja di bandara.",
+      "choices": ["大", "太", "犬"],
+      "answer": "犬",
+      "explanation": "警犬 (jǐngquǎn) = anjing polisi. Huruf 犬 memiliki satu titik di kanan atas seperti telinga anjing yang berdiri tegak."
+    }
+  ]
+}

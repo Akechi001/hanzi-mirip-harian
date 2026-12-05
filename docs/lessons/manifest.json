@@ -1,5 +1,5 @@
 {
-  "latest_day": 1,
+  "latest_day": 2,
   "lessons": [
     {
       "day": 1,
@@ -7,6 +7,13 @@
       "subtitle": "Arah Sandaran & Celah Atas",
       "level": "HSK 1",
       "file": "lessons/day-01.json"
+    },
+    {
+      "day": 2,
+      "title": "大 vs 太 vs 犬",
+      "subtitle": "Posisi Satu Titik Pengubah Makna",
+      "level": "HSK 1",
+      "file": "lessons/day-02.json"
     }
   ]
 }
