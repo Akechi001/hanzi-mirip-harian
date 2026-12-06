@@ -1,0 +1,130 @@
+{
+  "day": 3,
+  "date": "2026-12-06",
+  "level": "HSK 1",
+  "title": "日 vs 目 vs 白 vs 百",
+  "subtitle": "Kotak Matahari, Mata Manusia, Seberkas Cahaya, dan Seratus",
+  "hook": "Sekilas keempatnya cuma kotak dengan garis! Padahal yang satu dulu lingkaran matahari, yang satu gambar mata diputar 90°, dan satu lagi ternyata 'hadiah bunyi' buat angka seratus. Jangan sampai salah baca menu atau harga!",
+  "review": {
+    "is_warmup": false,
+    "context_note": "Review Hari #02 (大 vs 太 vs 犬): Ingat posisi titiknya!",
+    "question": "Di bandara kamu melihat rambu unit pelacak barang bernama '警___' (jǐng___: anjing polisi). Huruf mana yang benar untuk mengisi bagian kosong?",
+    "options": [
+      {
+        "char": "大",
+        "hint": "Polos tanpa titik",
+        "is_correct": false,
+        "feedback": "Kurang tepat! 大 (dà) artinya besar/dewasa dan polos tanpa titik."
+      },
+      {
+        "char": "太",
+        "hint": "1 titik di bawah",
+        "is_correct": false,
+        "feedback": "Hampir! 太 (tài) titiknya di bawah dan berarti 'terlalu / paling agung'."
+      },
+      {
+        "char": "犬",
+        "hint": "1 titik di kanan atas",
+        "is_correct": true,
+        "feedback": "Tepat sekali! 警犬 (jǐngquǎn) = anjing polisi. Titik di kanan atas adalah telinga & ekor anjing yang tegak!"
+      }
+    ]
+  },
+  "characters": [
+    {
+      "char": "日",
+      "pinyin": "rì",
+      "meaning": "Matahari / Hari",
+      "key_feature": "1 Garis Tengah • Kotak Matahari",
+      "stroke_diff": "4 goresan: kotak persegi dengan 1 garis mendatar (一) di tengah yang membelah jadi dua ruang.",
+      "mnemonic": "Jendela kotak dengan 1 palang tengah tempat cahaya matahari pagi masuk!",
+      "examples": [
+        { "word": "日本", "pinyin": "Rìběn", "meaning": "Jepang ('negeri asal matahari')" },
+        { "word": "生日", "pinyin": "shēngrì", "meaning": "hari ulang tahun ('hari lahir')" }
+      ],
+      "accent": "#d97706"
+    },
+    {
+      "char": "目",
+      "pinyin": "mù",
+      "meaning": "Mata / Daftar",
+      "key_feature": "2 Garis Tengah • Kotak Lebih Ramping",
+      "stroke_diff": "5 goresan: kotak lebih tinggi dan ramping, berisi 2 garis mendatar (二) membentuk tiga ruang.",
+      "mnemonic": "Bola mata manusia yang diputar berdiri tegak: kelopak atas, iris di tengah, kelopak bawah—ada 2 garis sekat!",
+      "examples": [
+        { "word": "目前", "pinyin": "mùqián", "meaning": "saat ini ('di depan mata')" },
+        { "word": "目的", "pinyin": "mùdì", "meaning": "tujuan ('sasaran yang ditatap')" }
+      ],
+      "accent": "#2563eb"
+    },
+    {
+      "char": "白",
+      "pinyin": "bái",
+      "meaning": "Putih / Terang / Sia-sia",
+      "key_feature": "Topi Miring 丿 + Kotak 日",
+      "stroke_diff": "5 goresan: persis kotak 日 (1 garis tengah), ditambah 1 goresan miring pendek (丿) di sudut kiri atas.",
+      "mnemonic": "Kotak matahari 日 yang memancarkan 1 berkas sinar putih ke atas—secerah cahaya pagi!",
+      "examples": [
+        { "word": "白天", "pinyin": "báitiān", "meaning": "siang hari" },
+        { "word": "明白", "pinyin": "míngbai", "meaning": "mengerti / paham ('terang benderang')" }
+      ],
+      "accent": "#059669"
+    },
+    {
+      "char": "百",
+      "pinyin": "bǎi",
+      "meaning": "Seratus (100)",
+      "key_feature": "Atap Garis Datar 一 di Atas 白",
+      "stroke_diff": "6 goresan: huruf 白 lengkap yang ditutup 1 garis mendatar panjang (一) di bagian paling atas.",
+      "mnemonic": "Angka satu (一) bertengger di atas putih (白) = 1 ratusan penuh = SERATUS!",
+      "examples": [
+        { "word": "一百", "pinyin": "yībǎi", "meaning": "seratus (100)" },
+        { "word": "百分之百", "pinyin": "bǎifēnzhībǎi", "meaning": "seratus persen (100%)" }
+      ],
+      "accent": "#7c3aed"
+    }
+  ],
+  "deep_dive": {
+    "etymology": [
+      "• *日 (rì)* di tulisan tulang ramalan kuno (*Jiaguwen*) awalnya digambar sebagai *lingkaran dengan satu titik di tengah* (☉)—melambangkan bola matahari penuh. Karena sulit memahat lengkungan mulus di tulang atau bambu, lingkaran itu berubah menjadi kotak berpalang satu!",
+      "• *目 (mù)* dulunya digambar mendatar persis *bentuk mata manusia lengkap dengan pupil di tengah* (👁️). Saat kaligrafi Tiongkok distandardisasi ke kotak vertikal, mata itu diputar 90° berdiri tegak—sehingga kelopak dan irisnya berubah menjadi kotak ramping dengan *dua garis tengah*.",
+      "• *白 (bái)* di aksara kuno melukiskan *nyala api lilin atau bulir padi putih* dengan ujung meruncing di atas (itulah asal garis miring 丿!). Karena cahaya dan isi padi berwarna terang bersih, maknanya menjadi 'putih' sekaligus 'jernih/paham' (*明白*).",
+      "• *百 (bǎi)* adalah huruf *形声字 (xíngshēngzì)*: gabungan *一 (yī = satu)* sebagai penanda angka dan *白 (bái)* sebagai pinjaman bunyi kuno. Dahulu pelafalan *白* dan *百* sangat berdekatan, sehingga nenek moyang Tiongkok menaruh garis *一* di atas *白* untuk menandai angka 100."
+    ],
+    "real_life_trap": "Jangan pernah mengira *白* selalu berarti warna putih! Dalam obrolan sehari-hari dan drama China, *白* sering berarti *'sia-sia / percuma / gratis'*—contohnya *白跑一趟 (bái pǎo yī tàng)* bukan 'lari putih', melainkan *'datang jauh-jauh tapi zonk/sia-sia'*! Hati-hati juga soal angka: untuk menyebut 100, wajib bilang *一百 (yībǎi)*, bukan *百* sendirian; dan hati-hati bedakan *一百零五 (105)* dengan *一百五 (150)*! Selain itu, di percakapan santai untuk bagian tubuh mata orang pakai *眼睛 (yǎnjing)*, sedangkan *目* muncul di kata formal seperti *目前* (saat ini) dan *目录* (daftar isi).",
+    "radical_unlock": "Menguasai empat kotak ini membuka puluhan huruf Mandarin lain! *日* (waktu/cahaya) melahirkan *明* (terang = matahari 日 + bulan 月), *早* (pagi), *时* (waktu), dan *晴* (cerah). *目* (penglihatan) melahirkan *眼* (mata), *看* (melihat = tangan 手 di atas mata 目!), *睡* (tidur), dan *相* (saling menatap). Sedangkan *白* bersembunyi di dalam *的* (kata paling sering dipakai!), *怕* (takut — hati pucat pasi), dan *拍* (tepuk / memotret)!"
+  },
+  "golden_rule": "Kotak 1 sekat = 日 (matahari), 2 sekat ramping = 目 (mata), tambah topi miring 丿 = 白 (putih/terang), tambah atap datar 一 di atas 白 = 百 (seratus).",
+  "usage_quiz": [
+    {
+      "id": 1,
+      "sentence_prefix": "今天是妈妈的生",
+      "sentence_suffix": "，我们一起买个蛋糕吧！",
+      "pinyin": "Jīntiān shì māma de shēng___, wǒmen yīqǐ mǎi gè dàngāo ba!",
+      "translation": "Hari ini adalah hari ulang tahun mama, yuk kita beli kue bersama!",
+      "choices": ["日", "目", "白", "百"],
+      "answer": "日",
+      "explanation": "生日 (shēngrì) berarti hari ulang tahun ('hari kelahiran'). Pakai kotak 1 garis tengah 日 (matahari/hari), bukan 目!"
+    },
+    {
+      "id": 2,
+      "sentence_prefix": "我们",
+      "sentence_suffix": "前还在等老师的回复。",
+      "pinyin": "Wǒmen ___qián hái zài děng lǎoshī de huífù.",
+      "translation": "Saat ini kami masih menunggu balasan dari guru.",
+      "choices": ["日", "目", "白", "百"],
+      "answer": "目",
+      "explanation": "目前 (mùqián) secara harfiah berarti 'di depan mata', artinya 'saat ini / untuk sekarang'. Pakai kotak ramping 2 garis tengah 目!"
+    },
+    {
+      "id": 3,
+      "sentence_prefix": "这双鞋子打折后只要一",
+      "sentence_suffix": "块钱！",
+      "pinyin": "Zhè shuāng xiézi dǎzhé hòu zhǐ yào yī___ kuài qián!",
+      "translation": "Sepatu ini setelah diskon harganya cuma seratus yuan!",
+      "choices": ["日", "目", "白", "百"],
+      "answer": "百",
+      "explanation": "一百 (yībǎi) = seratus (100). Ada atap garis mendatar 一 di atas 白 yang menandakan angka seratus!"
+    }
+  ]
+}

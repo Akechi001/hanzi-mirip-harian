@@ -1,5 +1,5 @@
 {
-  "latest_day": 2,
+  "latest_day": 3,
   "lessons": [
     {
       "day": 1,
@@ -14,6 +14,13 @@
       "subtitle": "Dari Kaisar, Matahari, sampai Shiba Inu — Gara-Gara Satu Titik",
       "level": "HSK 1",
       "file": "lessons/day-02.json"
+    },
+    {
+      "day": 3,
+      "title": "日 vs 目 vs 白 vs 百",
+      "subtitle": "Kotak Matahari, Mata Manusia, Seberkas Cahaya, dan Seratus",
+      "level": "HSK 1",
+      "file": "lessons/day-03.json"
     }
   ]
 }
