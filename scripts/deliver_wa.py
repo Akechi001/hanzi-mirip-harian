@@ -66,38 +66,48 @@ def build_short_image_caption(lesson: dict) -> str:
     level = lesson.get("level", "HSK")
     title = lesson["title"]
     subtitle = lesson.get("subtitle", "")
-    hook = lesson.get("hook", "")
     return (
         f"🏮 *BEDAH HANZI MIRIP • HARI #{padded}* ({level})\n"
         f"*{title}* — _{subtitle}_\n\n"
-        f"{hook}\n"
-        f"👇 _Baca cerita asal-usul, jebakan nyata, & tantangannya di pesan bawah!_"
+        f"👇 _Malas download gambar? Langsung baca daftar Hanzi + Pinyin, contoh kata, & tes kalimat di pesan bawah!_"
     )
 
 
 def build_deep_dive_text(lesson: dict, widget_base_url: str) -> str:
     day = int(lesson["day"])
     padded = f"{day:02d}"
+    level = lesson.get("level", "HSK")
     title = lesson["title"]
     deep = lesson.get("deep_dive", {})
 
-    lines = [f"📖 *DI BALIK BENTUK {title} (HARI #{padded})*"]
+    lines = [f"📖 *HANZI MIRIP HARI #{padded}: {title}* ({level})"]
 
-    etym = deep.get("etymology", [])
-    if etym:
-        lines.extend(["", "📜 *Asal-Usul & Logika Aslinya (Bukan Sekadar Hafal Bentuk!):*"])
-        if isinstance(etym, list):
-            lines.extend(etym)
-        else:
-            lines.append(str(etym))
+    for c in lesson.get("characters", []):
+        ch = c["char"]
+        pinyin = c["pinyin"]
+        meaning = c["meaning"]
+        feat = c.get("key_feature", "")
+        exs = " | ".join(
+            [f"*{e['word']}* ({e['pinyin']}: {e['meaning']})" for e in c.get("examples", [])[:2]]
+        )
+        lines.append("")
+        lines.append(f"🔹 *{ch}* ({pinyin}) — *{meaning}*")
+        if feat:
+            lines.append(f"   • Beda: {feat}")
+        if exs:
+            lines.append(f"   • Contoh: {exs}")
+
+    golden = lesson.get("golden_rule", "")
+    if golden:
+        lines.extend(["", f"🎯 *Kunci Cepat:* {golden}"])
 
     trap = deep.get("real_life_trap", "")
     if trap:
-        lines.extend(["", "⚠️ *Jebakan Pemakaian Nyata & Fakta Unik:*", trap])
+        lines.extend(["", "⚠️ *Jebakan Pemakaian Nyata:*", trap])
 
     rad = deep.get("radical_unlock", "")
     if rad:
-        lines.extend(["", "🔓 *Bonus Buka Keluarga Huruf Lain:*", rad])
+        lines.extend(["", "🔓 *Bonus Keluarga Huruf Lain:*", rad])
 
     lines.extend(["", "━━━━━━━━━━━━━━━━━━━━", "✍️ *TES PEMAKAIAN KALIMAT:*"])
     for idx, q in enumerate(lesson["usage_quiz"], start=1):
