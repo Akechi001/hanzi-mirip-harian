@@ -1,0 +1,109 @@
+{
+  "day": 4,
+  "date": "2026-12-07",
+  "level": "HSK 1-2",
+  "title": "未 vs 末",
+  "subtitle": "Tunas yang Belum Mekar vs Pucuk Paling Akhir — Bedanya Cuma Panjang Garis Atas",
+  "hook": "Keduanya persis pohon 木 yang diberi dua garis horizontal, cuma beda mana yang lebih panjang! Tapi tahu nggak kenapa garis atas pendek berarti 'belum' dan garis atas panjang berarti 'akhir'? Rahasia aksara pohon 3.000 tahun lalu ini bakal bikin kamu langsung hafal selamanya!",
+  "review": {
+    "is_warmup": false,
+    "context_note": "Review Hari #03 (日 vs 目 vs 白 vs 百): Jangan sampai tertukar jumlah sekat dan topinya!",
+    "question": "Dalam rapat atau berita Mandarin, kamu sering mendengar kata '___前' (mùqián: saat ini / untuk sekarang). Huruf mana yang tepat mengisi bagian kosong?",
+    "options": [
+      {
+        "char": "日",
+        "hint": "Kotak 1 garis tengah",
+        "is_correct": false,
+        "feedback": "Kurang tepat! 日 (rì) berarti matahari/hari dan hanya punya 1 garis tengah."
+      },
+      {
+        "char": "百",
+        "hint": "Atap garis datar di atas 白",
+        "is_correct": false,
+        "feedback": "Kurang tepat! 百 (bǎi) artinya seratus (100), bukan mù dalam mùqián."
+      },
+      {
+        "char": "目",
+        "hint": "Kotak ramping 2 garis tengah",
+        "is_correct": true,
+        "feedback": "Tepat sekali! 目前 (mùqián) secara harfiah berarti 'di depan mata', artinya 'saat ini / untuk sekarang'."
+      },
+      {
+        "char": "白",
+        "hint": "Topi miring 丿 + kotak 日",
+        "is_correct": false,
+        "feedback": "Hampir! 白 (bái) berarti putih/terang dan memiliki topi miring 丿 di atas kotak 1 sekat."
+      }
+    ]
+  },
+  "characters": [
+    {
+      "char": "未",
+      "pinyin": "wèi",
+      "meaning": "Belum / Masa Depan",
+      "key_feature": "Garis Atas PENDEK • Tunas Masih Tumbuh",
+      "stroke_diff": "5 goresan: garis mendatar paling atas LEBIH PENDEK daripada garis mendatar di bawahnya (上短下长).",
+      "mnemonic": "Garis atasnya masih pendek dan belum penuh—ibarat sesuatu yang BELUM selesai atau masih bertumbuh ke masa depan!",
+      "examples": [
+        { "word": "未来", "pinyin": "wèilái", "meaning": "masa depan ('yang belum datang')" },
+        { "word": "未婚", "pinyin": "wèihūn", "meaning": "belum menikah (di formulir resmi)" }
+      ],
+      "accent": "#2563eb"
+    },
+    {
+      "char": "末",
+      "pinyin": "mò",
+      "meaning": "Akhir / Ujung / Pucuk",
+      "key_feature": "Garis Atas PANJANG • Penunjuk Puncak Pohon",
+      "stroke_diff": "5 goresan: garis mendatar paling atas LEBIH PANJANG daripada garis mendatar di bawahnya (上长下短).",
+      "mnemonic": "Garis paling atas membentang lebar tepat di pucuk pohon 木—menunjuk titik UJUNG / AKHIR paling tinggi!",
+      "examples": [
+        { "word": "周末", "pinyin": "zhōumò", "meaning": "akhir pekan" },
+        { "word": "末班车", "pinyin": "mòbānchē", "meaning": "bus / kereta terakhir" }
+      ],
+      "accent": "#d97706"
+    }
+  ],
+  "deep_dive": {
+    "etymology": [
+      "• Baik *未* maupun *末* berakar dari huruf dasar *木 (mù = pohon)*. Di aksara kuno, menambahkan satu garis penanda pada bagian tertentu dari pohon 木 dipakai untuk menunjuk makna abstrak (*指事字 / zhǐshìzì*).",
+      "• *末 (mò)* menaruh satu garis panjang melintang di *pucuk paling atas pohon 木* untuk menunjuk *ujung ranting / titik paling akhir*. Itu sebabnya garis atasnya selalu lebih panjang (*上长下短*), berlawanan dengan *本 (běn = akar/asal)* yang menaruh garis penandanya di bagian bawah pohon.",
+      "• *未 (wèi)* pada tulisan tulang ramalan kuno (*Jiaguwen*) awalnya menggambar *pohon yang dahan dan daun mudanya tumbuh bertumpuk-tumpuk* di bagian atas. Karena pohonnya masih muda dan terus memanjang ke atas, maknanya dipinjam untuk menyatakan *'belum terjadi'* dan *'masa depan'*—dan dalam bentuk modernnya garis atasnya dibuat lebih pendek (*上短下长*)."
+    ],
+    "real_life_trap": "Jangan kaget kalau orang Tiongkok jarang bilang '我未吃饭' saat mengobrol santai! Untuk bilang 'belum' di percakapan harian, mereka hampir selalu pakai *还没 (hái méi)*, misalnya *还没吃 (hái méi chī)*. Kata *未 (wèi)* terasa lebih ringkas & resmi, sehingga sangat sering muncul di *layar ponsel & formulir*: *未接来电* (panggilan tak terjawab), *未读消息* (pesan belum dibaca), *未支付* (belum dibayar), dan *未婚* (belum menikah). Hati-hati tertukar *末* dan *未* saat membaca jadwal seperti *周末 (zhōumò = akhir pekan)*, *月末 (yuèmò = akhir bulan)*, atau *末班车 (mòbānchē = bus/kereta terakhir)*—salah baca bisa bikin ketinggalan kereta terakhir! Ada juga peribahasa populer *本末倒置 (běnmò dàozhì)* = 'akar dan pucuk terbalik', artinya salah prioritas.",
+    "radical_unlock": "Mengenal trio pohon *木* (*本*, *未*, *末*) langsung membuka pemahaman banyak huruf populer lain! *未 (wèi)* menjadi komponen bunyi (*声旁*) bagi huruf yang sering kamu temui: *味 (wèi)* = rasa/aroma (*味道*, mulut 口 + 未), *妹 (mèi)* = adik perempuan (*妹妹*, perempuan 女 + 未), dan *魅 (mèi)* = pesona (*魅力*). Sementara *末 (mò)* memberi bunyi & nuansa 'ujung/halus/buih' pada *沫 (mò)* = busa/gelembung (*泡沫*, air 氵 + 末) dan *抹 (mǒ/mā)* = mengoles/mengelap (*抹布* = kain lap)!"
+  },
+  "golden_rule": "Garis atas PENDEK (上短下长) = 未 (wèi: belum/tunas masa depan); garis atas PANJANG di pucuk (上长下短) = 末 (mò: ujung/akhir), sedangkan tanda di bawah = 本 (běn: akar).",
+  "usage_quiz": [
+    {
+      "id": 1,
+      "sentence_prefix": "这个周",
+      "sentence_suffix": "，我们一起去喝奶茶吧！",
+      "pinyin": "Zhège zhōu___, wǒmen yīqǐ qù hē nǎichá ba!",
+      "translation": "Akhir pekan ini, yuk kita pergi minum milk tea bersama!",
+      "choices": ["未", "末"],
+      "answer": "末",
+      "explanation": "周末 (zhōumò) berarti akhir pekan—pakai 末 yang garis atasnya lebih panjang sebagai penunjuk 'ujung/akhir' minggu!"
+    },
+    {
+      "id": 2,
+      "sentence_prefix": "我希望在",
+      "sentence_suffix": "来能去中国旅游。",
+      "pinyin": "Wǒ xīwàng zài ___lái néng qù Zhōngguó lǚyóu.",
+      "translation": "Aku berharap di masa depan bisa berwisata ke Tiongkok.",
+      "choices": ["未", "末"],
+      "answer": "未",
+      "explanation": "未来 (wèilái) artinya masa depan ('waktu yang belum datang'). Pakai 未 dengan garis atas lebih pendek!"
+    },
+    {
+      "id": 3,
+      "sentence_prefix": "快点跑，",
+      "sentence_suffix": "班车十分钟后就开了！",
+      "pinyin": "Kuài diǎn pǎo, ___bānchē shí fēnzhōng hòu jiù kāi le!",
+      "translation": "Cepat lari, bus terakhir sepuluh menit lagi berangkat!",
+      "choices": ["未", "末"],
+      "answer": "末",
+      "explanation": "末班车 (mòbānchē) berarti bus atau kereta terakhir di hari itu—pakai 末 (garis atas panjang = akhir)."
+    }
+  ]
+}

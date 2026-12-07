@@ -1,5 +1,5 @@
 {
-  "latest_day": 3,
+  "latest_day": 4,
   "lessons": [
     {
       "day": 1,
@@ -21,6 +21,13 @@
       "subtitle": "Kotak Matahari, Mata Manusia, Seberkas Cahaya, dan Seratus",
       "level": "HSK 1",
       "file": "lessons/day-03.json"
+    },
+    {
+      "day": 4,
+      "title": "未 vs 末",
+      "subtitle": "Tunas yang Belum Mekar vs Pucuk Paling Akhir — Bedanya Cuma Panjang Garis Atas",
+      "level": "HSK 1-2",
+      "file": "lessons/day-04.json"
     }
   ]
 }
