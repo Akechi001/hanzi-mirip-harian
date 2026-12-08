@@ -1,5 +1,5 @@
 {
-  "latest_day": 4,
+  "latest_day": 5,
   "lessons": [
     {
       "day": 1,
@@ -28,6 +28,13 @@
       "subtitle": "Tunas yang Belum Mekar vs Pucuk Paling Akhir — Bedanya Cuma Panjang Garis Atas",
       "level": "HSK 1-2",
       "file": "lessons/day-04.json"
+    },
+    {
+      "day": 5,
+      "title": "土 vs 士",
+      "subtitle": "Dasar Tanah yang Lebar vs Bahu Kesatria yang Tegap",
+      "level": "HSK 1-2",
+      "file": "lessons/day-05.json"
     }
   ]
 }

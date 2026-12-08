@@ -1,0 +1,98 @@
+{
+  "day": 5,
+  "date": "2026-12-08",
+  "level": "HSK 1-2",
+  "title": "土 vs 士",
+  "subtitle": "Dasar Tanah yang Lebar vs Bahu Kesatria yang Tegap",
+  "hook": "Sama-sama punya 3 goresan: dua garis mendatar dan satu garis vertikal di tengah! Bedanya cuma di mana garis paling panjangnya—apakah melebar di bawah seperti tanah yang dipijak, atau melebar di atas seperti bahu kesatria?",
+  "review": {
+    "is_warmup": false,
+    "context_note": "Review Hari #04 (未 vs 末): Ingat panjang garis atasnya!",
+    "question": "Saat memesan tiket pulang, kamu membaca pengumuman '___班车' (bus terakhir berangkat). Huruf mana yang tepat untuk mengisi bagian kosong?",
+    "options": [
+      {
+        "char": "未",
+        "hint": "Garis atas lebih pendek",
+        "is_correct": false,
+        "feedback": "Kurang tepat! 未 (wèi) garis atasnya lebih pendek dan berarti 'belum / masa depan'."
+      },
+      {
+        "char": "本",
+        "hint": "Garis penanda di bawah",
+        "is_correct": false,
+        "feedback": "Hampir! 本 (běn) garis penandanya berada di bawah pohon dan berarti 'akar / asal'."
+      },
+      {
+        "char": "末",
+        "hint": "Garis atas lebih panjang",
+        "is_correct": true,
+        "feedback": "Tepat sekali! 末班车 (mòbānchē) artinya bus atau kereta terakhir—pakai 末 dengan garis atas lebih panjang."
+      }
+    ]
+  },
+  "characters": [
+    {
+      "char": "土",
+      "pinyin": "tǔ",
+      "meaning": "Tanah / Bumi / Lokal",
+      "key_feature": "Garis Bawah PANJANG • Alas Tanah Melebar",
+      "stroke_diff": "3 goresan: garis mendatar atas PENDEK, garis mendatar paling bawah PANJANG (上短下长).",
+      "mnemonic": "Bayangkan gundukan tanah yang bertumpu di atas permukaan bumi yang luas—alas bawahnya paling lebar untuk menopang!",
+      "examples": [
+        { "word": "土地", "pinyin": "tǔdì", "meaning": "tanah / lahan" },
+        { "word": "土豆", "pinyin": "tǔdòu", "meaning": "kentang" }
+      ],
+      "accent": "#d97706"
+    },
+    {
+      "char": "士",
+      "pinyin": "shì",
+      "meaning": "Cendekiawan / Prajurit / Gelar",
+      "key_feature": "Garis Atas PANJANG • Bahu Tegap Kesatria",
+      "stroke_diff": "3 goresan: garis mendatar atas PANJANG, garis mendatar paling bawah PENDEK (上长下短).",
+      "mnemonic": "Bayangkan seorang kesatria atau sarjana berdiri tegap: bahunya lebar (garis atas panjang) dengan kaki merapat di bawah!",
+      "examples": [
+        { "word": "护士", "pinyin": "hùshi", "meaning": "perawat" },
+        { "word": "博士", "pinyin": "bóshì", "meaning": "doktor (gelar S3)" }
+      ],
+      "accent": "#2563eb"
+    }
+  ],
+  "deep_dive": {
+    "real_life_trap": "Di menu restoran Tiongkok, *土豆 (tǔdòu)* berarti *kentang* (seperti *土豆丝 tǔdòusī* = tumis irisan kentang), bukan kacang tanah (kacang tanah itu *花生 huāshēng*)! Dalam bahasa gaul sehari-hari, *土 (tǔ)* juga sering dipakai untuk menyebut selera yang *jadul / norak / kampungan*, misalnya *'这件衣服好土'* ('baju ini norak banget'). Sementara *士 (shì)* muncul pada profesi dan sapaan resmi seperti *护士 (hùshi = perawat)*, *博士 (bóshì = doktor)*, *硕士 (shuòshì = magister)*, dan *女士 (nǚshì = Ibu/Nyonya di email & acara formal)*. Jangan sampai tertukar menulis *女土* saat menyapa rekan kerja wanita, atau tertukar nama negara *土耳其 (Tǔ'ěrqí = Turki)* dengan *瑞士 (Ruìshì = Swiss)*!",
+    "radical_unlock": "Peka terhadap panjang garis bawah langsung membuka puluhan huruf lain! Komponen *土 (tanah)* muncul pada huruf bertema tempat, bangunan, dan material bumi: *地 (dì = tanah/bumi)*, *城 (chéng = kota)*, *场 (chǎng = lapangan/tempat)*, *坐 (zuò = duduk — dua orang 人 di atas tanah 土)*, dan *块 (kuài = bongkah/potong/satuan yuan)*. Sebaliknya, komponen *士* hadir pada huruf bernuansa keahlian, keberuntungan, dan kegembiraan seperti *吉 (jí = mujur/beruntung)*, *喜 (xǐ = gembira/suka)*, *志 (zhì = tekad/kehendak)*, dan *壮 (zhuàng = kuat/gagah)*!"
+  },
+  "golden_rule": "Garis BAWAH panjang = 土 (tǔ: tanah lebar jadi alas); garis ATAS panjang = 士 (shì: bahu kesatria tegap).",
+  "usage_quiz": [
+    {
+      "id": 1,
+      "sentence_prefix": "我在医院工作，是一名护",
+      "sentence_suffix": "。",
+      "pinyin": "Wǒ zài yīyuàn gōngzuò, shì yī míng hù___.",
+      "translation": "Aku bekerja di rumah sakit sebagai seorang perawat.",
+      "choices": ["土", "士"],
+      "answer": "士",
+      "explanation": "护士 (hùshi) berarti perawat—profesi keahlian memakai 士 dengan garis atas yang lebih panjang."
+    },
+    {
+      "id": 2,
+      "sentence_prefix": "这家餐厅的炒",
+      "sentence_suffix": "豆丝特别好吃！",
+      "pinyin": "Zhè jiā cāntīng de chǎo ___dòusī tèbié hǎochī!",
+      "translation": "Tumis irisan kentang di restoran ini enak banget!",
+      "choices": ["土", "士"],
+      "answer": "土",
+      "explanation": "土豆 (tǔdòu) berarti kentang yang tumbuh di dalam tanah—pakai 土 dengan garis bawah lebih panjang."
+    },
+    {
+      "id": 3,
+      "sentence_prefix": "他大学毕业后，继续读了博",
+      "sentence_suffix": "。",
+      "pinyin": "Tā dàxué bìyè hòu, jìxù dú le bó___.",
+      "translation": "Setelah lulus kuliah, dia lanjut mengambil gelar doktor.",
+      "choices": ["土", "士"],
+      "answer": "士",
+      "explanation": "博士 (bóshì) artinya doktor (S3)—gelar akademik memakai 士 (garis atas lebih panjang)."
+    }
+  ]
+}
