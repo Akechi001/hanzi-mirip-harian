@@ -1,0 +1,111 @@
+{
+  "day": 6,
+  "date": "2026-12-09",
+  "level": "HSK 1-2",
+  "title": "千 vs 干 vs 于",
+  "subtitle": "Topi Miring Ribuan vs Datar Kering/Kerja vs Kait Bawah di/pada",
+  "hook": "Ketiganya sama-sama hanya terdiri dari 3 goresan! Bedanya cuma pada bentuk topi paling atas dan ujung tiang di bawah: ada yang miring ke kiri, ada yang datar polos, dan ada yang berkait di bawah. Sekali hafal trik visualnya, angka ribuan, nama camilan, sampai kata sambung harian nggak akan tertukar lagi!",
+  "review": {
+    "is_warmup": false,
+    "context_note": "Review Hari #05 (土 vs 士): Ingat mana garis yang lebih panjang—bawah atau atas!",
+    "question": "Saat melihat menu restoran Tiongkok, kamu menemukan hidangan tumis irisan kentang '炒___豆丝' (chǎo ___dòusī). Huruf mana yang tepat untuk mengisi bagian kosong?",
+    "options": [
+      {
+        "char": "士",
+        "hint": "Garis atas lebih panjang",
+        "is_correct": false,
+        "feedback": "Kurang tepat! 士 (shì) garis atasnya lebih panjang dan berarti cendekiawan/prajurit/gelar, seperti pada 护士 (perawat) atau 博士 (doktor)."
+      },
+      {
+        "char": "土",
+        "hint": "Garis bawah lebih panjang",
+        "is_correct": true,
+        "feedback": "Tepat sekali! 土豆 (tǔdòu) berarti kentang yang tumbuh di tanah—pakai 土 dengan garis bawah lebih panjang sebagai alas."
+      },
+      {
+        "char": "工",
+        "hint": "Dua garis datar tanpa puncak vertikal menembus atas",
+        "is_correct": false,
+        "feedback": "Kurang tepat! 工 (gōng) berarti kerja atau pekerjaan, bukan bagian dari kata kentang (土豆)."
+      }
+    ]
+  },
+  "characters": [
+    {
+      "char": "千",
+      "pinyin": "qiān",
+      "meaning": "Ribu (1.000)",
+      "key_feature": "Topi MIRING (丿) • Tiang Lurus Polos",
+      "stroke_diff": "3 goresan: goresan pertama miring ke kiri (丿) di puncak, disusul garis mendatar (一) dan tiang vertikal lurus (丨) tanpa kait.",
+      "mnemonic": "Lihat topinya yang miring ke kiri seperti ujung angka '1'—nilainya tembus seribu (千)!",
+      "examples": [
+        { "word": "一千", "pinyin": "yīqiān", "meaning": "seribu (1.000)" },
+        { "word": "千万", "pinyin": "qiānwàn", "meaning": "pastikan / jangan sampai!" }
+      ],
+      "accent": "#2563eb"
+    },
+    {
+      "char": "干",
+      "pinyin": "gān / gàn",
+      "meaning": "Kering / Kerja",
+      "key_feature": "Topi DATAR (一) • Tiang Lurus Polos",
+      "stroke_diff": "3 goresan: dua garis mendatar rata (一, 一) dipotong tiang vertikal lurus (丨) tanpa kait di ujung bawah.",
+      "mnemonic": "Garis atasnya rata seperti tali jemuran yang lurus—tempat menjemur baju sampai KERING (gān), atau meja rata untuk BEKERJA (gàn)!",
+      "examples": [
+        { "word": "饼干", "pinyin": "bǐnggān", "meaning": "biskuit / kue kering" },
+        { "word": "干嘛", "pinyin": "gànmá", "meaning": "lagi ngapain? / mau apa?" }
+      ],
+      "accent": "#d97706"
+    },
+    {
+      "char": "于",
+      "pinyin": "yú",
+      "meaning": "Di / Pada / Tentang",
+      "key_feature": "Topi DATAR (一) • Tiang BERKAIT (亅)",
+      "stroke_diff": "3 goresan: dua garis mendatar rata (一, 一), lalu tiang tengahnya berakhir dengan KAIT ke kiri (亅) di bagian bawah.",
+      "mnemonic": "Mirip dengan 干, tapi di bawahnya ada KAIT pancing (亅) yang 'mengait' topik, tempat, atau tujuan—artinya DI / PADA / TENTANG!",
+      "examples": [
+        { "word": "关于", "pinyin": "guānyú", "meaning": "tentang / mengenai" },
+        { "word": "终于", "pinyin": "zhōngyú", "meaning": "akhirnya" }
+      ],
+      "accent": "#059669"
+    }
+  ],
+  "deep_dive": {
+    "real_life_trap": "Hati-hati dengan dua nada *干* yang maknanya jauh berbeda! Saat dibaca nada 1 *gān*, artinya *kering / bersih / tanpa isi*, seperti *饼干 (bǐnggān = biskuit)*, *干净 (gānjìng = bersih)*, dan *干杯 (gānbēi = bersulang / habiskan gelas)*. Tapi saat dibaca nada 4 *gàn*, artinya berubah jadi *melakukan / bekerja*, misalnya *你在干嘛？(Nǐ zài gànmá? = Kamu lagi ngapain?)* atau *干活 (gànhuó = kerja fisik)*. Jangan sampai tertukar *干* dengan *于* saat menulis kata penghubung seperti *关于 (guānyú = tentang)*, *对于 (duìyú = terhadap)*, atau *终于 (zhōngyú = akhirnya)*—hanya *于* yang punya kait di bawah! Selain itu, saat menawar harga atau membaca label berat, jangan salah baca *千 (qiān = ribu)* jadi *干*: *两千克 (liǎng qiānkè)* itu 2 kilogram (2.000 gram), bukan dua gram kering! Dan ekspresi *千万别... (qiānwàn bié...)* sangat sering dipakai sehari-hari untuk bilang 'pokoknya jangan sampai...' (bukan menghitung angka 10 juta).",
+    "radical_unlock": "Menguasai trio 3-goresan ini langsung membuka pemahaman banyak huruf populer lain! *千 (qiān)* memberi komponen bunyi pada *迁 (qiān = pindah, 搬迁 bānqiān = pindahan)* dan muncul di bagian atas *舌 (shé = lidah)* pada kata *话 (huà = ucapan)*. *干 (gān)* menjadi inti bunyi & bentuk untuk *汗 (hàn = keringat, air 氵 + 干)*, *赶 (gǎn = mengejar, 赶紧 gǎnjǐn = buruan!)*, dan *杆 (gān/gǎn = tiang/batang)*. Sementara *于 (yú)* menjadi petunjuk bunyi untuk *宇 (yǔ = alam semesta, 宇宙 yǔzhòu)* serta *芋 (yù = talas — lihat kata 香芋 xiāngyù di menu minuman rasa taro!)*."
+  },
+  "golden_rule": "Topi MIRING = 千 (qiān: ribuan); topi DATAR tiang polos = 干 (gān/gàn: kering/kerja); topi DATAR ujung BERKAIT = 于 (yú: di/pada/tentang).",
+  "usage_quiz": [
+    {
+      "id": 1,
+      "sentence_prefix": "关",
+      "sentence_suffix": "明天的会议，我们下午再讨论。",
+      "pinyin": "Guān___ míngtiān de huìyì, wǒmen xiàwǔ zài tǎolùn.",
+      "translation": "Mengenai rapat besok, nanti sore saja kita bahas.",
+      "choices": ["千", "干", "于"],
+      "answer": "于",
+      "explanation": "关于 (guānyú) berarti 'mengenai / tentang'. Pakai 于 yang memiliki topi datar dan kait di bagian bawah tiangnya!"
+    },
+    {
+      "id": 2,
+      "sentence_prefix": "我饿了，包里有饼",
+      "sentence_suffix": "吗？",
+      "pinyin": "Wǒ è le, bāo lǐ yǒu bǐng___ ma?",
+      "translation": "Aku lapar nih, di dalam tas ada biskuit nggak?",
+      "choices": ["千", "干", "于"],
+      "answer": "干",
+      "explanation": "饼干 (bǐnggān) artinya biskuit atau kue kering—pakai 干 (gān: kering) yang topinya datar dan tiangnya lurus polos tanpa kait."
+    },
+    {
+      "id": 3,
+      "sentence_prefix": "这台新手机要五",
+      "sentence_suffix": "块钱。",
+      "pinyin": "Zhè tái xīn shǒujī yào wǔ___ kuài qián.",
+      "translation": "Ponsel baru ini harganya lima ribu yuan.",
+      "choices": ["千", "干", "于"],
+      "answer": "千",
+      "explanation": "五千 (wǔqiān) berarti lima ribu (5.000). Pakai 千 dengan topi miring ke kiri di bagian atas!"
+    }
+  ]
+}
