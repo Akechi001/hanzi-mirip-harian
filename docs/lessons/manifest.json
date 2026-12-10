@@ -1,5 +1,5 @@
 {
-  "latest_day": 6,
+  "latest_day": 7,
   "lessons": [
     {
       "day": 1,
@@ -42,6 +42,13 @@
       "subtitle": "Topi Miring Ribuan vs Datar Kering/Kerja vs Kait Bawah di/pada",
       "level": "HSK 1-2",
       "file": "lessons/day-06.json"
+    },
+    {
+      "day": 7,
+      "title": "午 vs 牛",
+      "subtitle": "Atap Rata Tengah Hari vs Tanduk Menembus Atas Sapi",
+      "level": "HSK 1-2",
+      "file": "lessons/day-07.json"
     }
   ]
 }

@@ -1,0 +1,98 @@
+{
+  "day": 7,
+  "date": "2026-12-10",
+  "level": "HSK 1-2",
+  "title": "午 vs 牛",
+  "subtitle": "Atap Rata Tengah Hari vs Tanduk Menembus Atas Sapi",
+  "hook": "Keduanya sama-sama terdiri dari 4 goresan dengan dua garis mendatar! Bedanya cuma di ujung tiang tengah paling atas: ada yang berhenti rapi di bawah atap, dan ada yang menembus naik seperti tanduk. Begitu hafal bedanya, jadwal jam siang dan menu daging sapi di restoran nggak akan pernah tertukar lagi!",
+  "review": {
+    "is_warmup": false,
+    "context_note": "Review Hari #06 (千 vs 干 vs 于): Ingat bentuk topi atas dan ujung tiang di bawah!",
+    "question": "Saat paket yang kamu tunggu-tunggu datang, kamu berkata '终___到了！' (zhōngyú dào le!: akhirnya sampai juga!). Huruf mana yang tepat untuk mengisi bagian kosong?",
+    "options": [
+      {
+        "char": "千",
+        "hint": "Topi miring ke kiri 丿 + tiang polos",
+        "is_correct": false,
+        "feedback": "Kurang tepat! 千 (qiān) bertopi miring dan berarti seribu (1.000), bukan yú pada kata zhōngyú."
+      },
+      {
+        "char": "于",
+        "hint": "Topi datar 一 + tiang berkait 亅 di bawah",
+        "is_correct": true,
+        "feedback": "Tepat sekali! 终于 (zhōngyú) berarti 'akhirnya'. Huruf 于 punya topi datar dan ujung tiang berkait di bawah!"
+      },
+      {
+        "char": "干",
+        "hint": "Topi datar 一 + tiang lurus polos tanpa kait",
+        "is_correct": false,
+        "feedback": "Hampir! 干 (gān/gàn) juga bertopi datar, tapi tiangnya lurus polos tanpa kait dan berarti kering/kerja."
+      }
+    ]
+  },
+  "characters": [
+    {
+      "char": "午",
+      "pinyin": "wǔ",
+      "meaning": "Siang / Tengah Hari",
+      "key_feature": "Tiang Tengah BERHENTI (Tidak Menembus Atas)",
+      "stroke_diff": "4 goresan: goresan miring kiri (丿), dua garis mendatar (一, 一), lalu tiang vertikal (丨) berhenti tepat di garis datar pertama tanpa menembus ke atas.",
+      "mnemonic": "Garis datar atasnya menutup rapat ujung tiang tengah—bayangkan payung yang melindungi kita saat matahari terik di tengah SIANG!",
+      "examples": [
+        { "word": "中午", "pinyin": "zhōngwǔ", "meaning": "tengah hari / siang" },
+        { "word": "午饭", "pinyin": "wǔfàn", "meaning": "makan siang" }
+      ],
+      "accent": "#2563eb"
+    },
+    {
+      "char": "牛",
+      "pinyin": "niú",
+      "meaning": "Sapi / Hebat (Gaul)",
+      "key_feature": "Tiang Tengah MENEMBUS ATAS (Seperti Tanduk)",
+      "stroke_diff": "4 goresan: goresan miring kiri (丿), dua garis mendatar (一, 一), lalu tiang vertikal (丨) menembus naik melewati garis datar paling atas.",
+      "mnemonic": "Ujung tiang vertikalnya mencuat keluar melewati garis atas—persis seperti TANDUK SAPI yang menyembul di atas kepala!",
+      "examples": [
+        { "word": "牛奶", "pinyin": "niúnǎi", "meaning": "susu sapi" },
+        { "word": "牛肉", "pinyin": "niúròu", "meaning": "daging sapi" }
+      ],
+      "accent": "#d97706"
+    }
+  ],
+  "deep_dive": {
+    "real_life_trap": "Hati-hati tertukar *午* dan *牛* saat baca menu atau atur jadwal! Untuk waktu, kita pakai *午*: *上午 (shàngwǔ = pagi menjelang siang)*, *中午 (zhōngwǔ = siang)*, *下午 (xiàwǔ = sore)*, dan *午饭 (wǔfàn = makan siang)*. Jangan sampai salah tulis jadi *牛饭*—pelayan bisa bingung dikira pesan nasi sapi! Sebaliknya, di menu restoran atau supermarket, yang sering muncul adalah *牛*: *牛肉 (niúròu = daging sapi)*, *牛奶 (niúnǎi = susu sapi)*, dan *牛排 (niúpái = steak sapi)*. Di Tiongkok, budaya *午休 (wǔxiū = istirahat/tidur siang)* juga sangat umum—banyak kantor dan sekolah punya jam jeda siang sekitar pukul 12.00–13.30. Selain itu, dalam bahasa gaul sehari-hari, *牛 (niú)* atau *真牛 (zhēn niú)* artinya *keren / jago banget* (pujian positif, bukan ejekan!). Kalau temanmu bilang *你太牛了！(Nǐ tài niú le!)*, itu artinya 'Kamu hebat banget!'",
+    "radical_unlock": "Menguasai *午* dan *牛* langsung membuka pemahaman beberapa huruf populer lain! Saat *牛* berubah jadi radikal *牜* di sisi kiri, hurufnya sering berkaitan dengan hewan ternak atau sesuatu yang bernilai/khusus: *物 (wù = benda/barang, seperti 动物 dòngwù = hewan & 购物 gòuwù = belanja)*, *特 (tè = spesial/khusus, seperti 特别 tèbié = sangat/spesial)*, dan *牧 (mù = menggembala, 牧场 mùchǎng = peternakan)*. Sementara *午* menjadi komponen penting pada *许 (xǔ = mengizinkan / mungkin — 许多 xǔduō = banyak sekali, 也许 yěxǔ = mungkin)*. Bonus jeli: perhatikan juga huruf *半 (bàn = setengah)* yang garis tengahnya ikut menembus ke atas seperti *牛*, tapi punya dua titik di bagian atas!"
+  },
+  "golden_rule": "Tiang tengah BERHENTI di bawah garis atas = 午 (wǔ: siang/tengah hari); tiang tengah MENEMBUS ke atas seperti tanduk = 牛 (niú: sapi/keren).",
+  "usage_quiz": [
+    {
+      "id": 1,
+      "sentence_prefix": "今天中",
+      "sentence_suffix": "我们一起去吃火锅吧！",
+      "pinyin": "Jīntiān zhōng___ wǒmen yīqǐ qù chī huǒguō ba!",
+      "translation": "Siang ini, yuk kita pergi makan hotpot bersama!",
+      "choices": ["午", "牛"],
+      "answer": "午",
+      "explanation": "中午 (zhōngwǔ) berarti tengah hari atau siang hari—pakai 午 yang tiang tengahnya berhenti rapi di bawah garis atas!"
+    },
+    {
+      "id": 2,
+      "sentence_prefix": "这家店的红烧",
+      "sentence_suffix": "肉面特别好吃！",
+      "pinyin": "Zhè jiā diàn de hóngshāo ___ròu miàn tèbié hǎochī!",
+      "translation": "Mi daging sapi semur di kedai ini enak sekali!",
+      "choices": ["午", "牛"],
+      "answer": "牛",
+      "explanation": "牛肉 (niúròu) artinya daging sapi—pakai 牛 yang tiang tengahnya menembus ke atas seperti tanduk sapi."
+    },
+    {
+      "id": 3,
+      "sentence_prefix": "每天早上我都要喝一杯热",
+      "sentence_suffix": "奶。",
+      "pinyin": "Měitiān zǎoshang wǒ dōu yào hē yī bēi rè ___nǎi.",
+      "translation": "Setiap pagi aku selalu minum segelas susu sapi hangat.",
+      "choices": ["午", "牛"],
+      "answer": "牛",
+      "explanation": "牛奶 (niúnǎi) artinya susu sapi—pakai 牛 (niú: sapi) dengan tanduk menembus garis atas!"
+    }
+  ]
+}
