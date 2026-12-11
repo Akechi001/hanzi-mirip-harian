@@ -1,0 +1,111 @@
+{
+  "day": 8,
+  "date": "2026-12-11",
+  "level": "HSK 1-2",
+  "title": "刀 vs 力 vs 九",
+  "subtitle": "Pisau Punggung Rata vs Tenaga Tembus Atas vs Lengkung Sembilan",
+  "hook": "Ketiganya sama-sama hanya terdiri dari 2 goresan! Bedanya cuma pada bagian atas dan arah lengkungannya: ada yang punggungnya rata tertutup, ada yang garis miringnya mencuat menembus atap, dan ada yang melengkung ke luar lalu berkait ke atas. Sekali hafal bedanya, kata pisau, tenaga, dan angka 9 nggak akan tertukar lagi!",
+  "review": {
+    "is_warmup": false,
+    "context_note": "Review Hari #07 (午 vs 牛): Ingat apakah ujung tiang tengah berhenti di bawah garis atas atau menembus seperti tanduk!",
+    "question": "Saat makan siang, temanmu memuji masakanmu dengan berkata '你太___了！' (nǐ tài niú le!: kamu hebat banget!). Huruf mana yang tepat mengisi bagian kosong?",
+    "options": [
+      {
+        "char": "午",
+        "hint": "Tiang tengah berhenti rapi di bawah garis atas",
+        "is_correct": false,
+        "feedback": "Kurang tepat! 午 (wǔ) tiang tengahnya tidak menembus atas dan berarti siang/tengah hari, seperti pada 中午 (zhōngwǔ)."
+      },
+      {
+        "char": "半",
+        "hint": "Tiang tembus atas tapi ada dua titik tambahan di atas",
+        "is_correct": false,
+        "feedback": "Hampir! 半 (bàn) juga menembus atas tapi punya dua titik di bagian atas dan berarti setengah."
+      },
+      {
+        "char": "牛",
+        "hint": "Tiang tengah menembus ke atas seperti tanduk",
+        "is_correct": true,
+        "feedback": "Tepat sekali! 牛 (niú) berarti sapi, dan dalam bahasa gaul sehari-hari dipakai untuk memuji seseorang yang sangat keren atau hebat!"
+      }
+    ]
+  },
+  "characters": [
+    {
+      "char": "刀",
+      "pinyin": "dāo",
+      "meaning": "Pisau / Golok",
+      "key_feature": "Bahu RATA • Garis Miring Tidak Tembus Atas",
+      "stroke_diff": "2 goresan: goresan lipat berkait (𠃌) di luar, lalu garis miring kiri (丿) dimulai tepat dari bawah garis atas tanpa menembus ke atas.",
+      "mnemonic": "Punggung atasnya rata tanpa tonjolan—bayangkan bilah PISAU dapur yang tajam mengarah ke bawah!",
+      "examples": [
+        { "word": "剪刀", "pinyin": "jiǎndāo", "meaning": "gunting" },
+        { "word": "菜刀", "pinyin": "càidāo", "meaning": "pisau dapur" }
+      ],
+      "accent": "#2563eb"
+    },
+    {
+      "char": "力",
+      "pinyin": "lì",
+      "meaning": "Tenaga / Kekuatan",
+      "key_feature": "Garis Miring MENEMBUS KE ATAS Bahu",
+      "stroke_diff": "2 goresan: goresan lipat berkait (𠃌), lalu garis miring panjang (丿) dimulai dari atas garis datar sehingga ujungnya mencuat ke atas.",
+      "mnemonic": "Garis miringnya mencuat keluar menembus bahu atas seperti otot lengan yang mengangkat beban—itulah TENAGA (lì)!",
+      "examples": [
+        { "word": "努力", "pinyin": "nǔlì", "meaning": "berusaha keras / rajin" },
+        { "word": "压力", "pinyin": "yālì", "meaning": "tekanan / stres" }
+      ],
+      "accent": "#d97706"
+    },
+    {
+      "char": "九",
+      "pinyin": "jiǔ",
+      "meaning": "Sembilan (9)",
+      "key_feature": "Miring Kiri Dulu • Ekor Melengkung ke Kanan",
+      "stroke_diff": "2 goresan: dimulai dari garis miring kiri (丿), lalu garis lipat melengkung panjang ke kanan dan berkait ke atas (乙).",
+      "mnemonic": "Bentuknya mirip angka '9' yang miring dengan ekor melengkung lebar ke kanan—itulah angka SEMBILAN (jiǔ)!",
+      "examples": [
+        { "word": "九月", "pinyin": "jiǔyuè", "meaning": "bulan September" },
+        { "word": "九点", "pinyin": "jiǔdiǎn", "meaning": "pukul sembilan (09.00)" }
+      ],
+      "accent": "#059669"
+    }
+  ],
+  "deep_dive": {
+    "real_life_trap": "Jangan sampai tertukar *刀* dan *力* saat membaca tanda peringatan atau ngobrol soal kerjaan! Di bandara atau saat kirim paket, kata *小刀 (xiǎodāo = pisau lipat/cutter)* dan *水果刀 (shuǐguǒdāo = pisau buah)* masuk daftar barang tajam, sedangkan di dunia kerja atau kuliah, kamu bakal super sering bertemu *力*: *努力 (nǔlì = bekerja keras)*, *能力 (nénglì = kemampuan)*, dan *压力 (yālì = tekanan/stres)*. Dalam bahasa gaul internet Tiongkok, ada juga pujian populer *给力 (gěilì)* yang artinya *keren / mantap / sangat membantu*! Sementara itu, *九 (jiǔ = sembilan)* sering dipakai untuk bulan *九月 (jiǔyuè = September)* dan jam *九点 (jiǔdiǎn = pukul 9)*. Ada juga ungkapan sehari-hari yang kebetulan menggabungkan angka ini dengan materi kemarin: *九牛一毛 (jiǔ niú yī máo)* = 'sehelai bulu dari sembilan ekor sapi', artinya jumlah atau hal yang sangat kecil dan sepele!",
+    "radical_unlock": "Menguasai trio 2-goresan ini langsung membuka banyak huruf populer! Saat *刀* menjadi radikal di sisi kanan huruf, bentuknya sering ramping berdiri menjadi *刂* (*立刀旁*) yang menandakan aksi memotong, membagi, atau ketajaman—seperti *分 (fēn = membagi/menit, bagian atas 八 + bawah 刀)*, *切 (qiē = memotong)*, *到 (dào = tiba/sampai)*, dan *别 (bié = jangan / membedakan)*. Sementara *力* sebagai komponen selalu membawa nuansa tenaga atau pergerakan: *男 (nán = laki-laki, sawah 田 + tenaga 力)*, *加 (jiā = menambah, seperti 加油 jiāyóu = semangat!)*, dan *动 (dòng = bergerak, 运动 yùndòng = olahraga)*. Adapun *九* menjadi petunjuk bunyi pada kata *究 (jiū = meneliti, 研究 yánjiū = riset)* dan *轨 (guǐ = rel/jalur)*."
+  },
+  "golden_rule": "Punggung atas RATA tertutup = 刀 (dāo: pisau); garis miring TEMBUS ke atas = 力 (lì: tenaga); garis miring dulu lalu ekor LENGKUNG ke kanan = 九 (jiǔ: sembilan).",
+  "usage_quiz": [
+    {
+      "id": 1,
+      "sentence_prefix": "我在学中文上非常努",
+      "sentence_suffix": "，每天都会练习。",
+      "pinyin": "Wǒ zài xué Zhōngwén shàng fēicháng nǔ___, měitiān dōu huì liànxí.",
+      "translation": "Aku sangat berusaha keras dalam belajar bahasa Mandarin, setiap hari selalu berlatih.",
+      "choices": ["刀", "力", "九"],
+      "answer": "力",
+      "explanation": "努力 (nǔlì) berarti berusaha keras atau rajin—pakai 力 (lì: tenaga) yang garis miringnya mencuat menembus bahu atas!"
+    },
+    {
+      "id": 2,
+      "sentence_prefix": "请帮我把桌上的剪",
+      "sentence_suffix": "拿过来。",
+      "pinyin": "Qǐng bāng wǒ bǎ zhuō shàng de jiǎn___ ná guòlái.",
+      "translation": "Tolong bantu aku ambilkan gunting yang ada di atas meja.",
+      "choices": ["刀", "力", "九"],
+      "answer": "刀",
+      "explanation": "剪刀 (jiǎndāo) artinya gunting—memakai komponen 刀 (dāo: pisau) yang bagian punggung atasnya rata tanpa tonjolan."
+    },
+    {
+      "id": 3,
+      "sentence_prefix": "我们明天上午",
+      "sentence_suffix": "点在咖啡店见面吧。",
+      "pinyin": "Wǒmen míngtiān shàngwǔ ___ diǎn zài kāfēidiàn jiànmiàn ba.",
+      "translation": "Besok pagi kita ketemuan pukul sembilan di kedai kopi ya.",
+      "choices": ["刀", "力", "九"],
+      "answer": "九",
+      "explanation": "九点 (jiǔdiǎn) berarti pukul sembilan—pakai 九 yang punya ekor melengkung ke kanan lalu berkait ke atas."
+    }
+  ]
+}

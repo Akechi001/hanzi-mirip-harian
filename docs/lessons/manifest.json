@@ -1,5 +1,5 @@
 {
-  "latest_day": 7,
+  "latest_day": 8,
   "lessons": [
     {
       "day": 1,
@@ -49,6 +49,13 @@
       "subtitle": "Atap Rata Tengah Hari vs Tanduk Menembus Atas Sapi",
       "level": "HSK 1-2",
       "file": "lessons/day-07.json"
+    },
+    {
+      "day": 8,
+      "title": "刀 vs 力 vs 九",
+      "subtitle": "Pisau Punggung Rata vs Tenaga Tembus Atas vs Lengkung Sembilan",
+      "level": "HSK 1-2",
+      "file": "lessons/day-08.json"
     }
   ]
 }
