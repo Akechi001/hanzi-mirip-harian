@@ -1,0 +1,111 @@
+{
+  "day": 9,
+  "date": "2026-12-12",
+  "level": "HSK 1-2",
+  "title": "王 vs 玉 vs 主",
+  "subtitle": "Raja Polos vs Giok di Pinggang vs Tuan Rumah Bermahkota",
+  "hook": "Ketiganya punya kerangka persis sama, cuma beda ada atau tidaknya satu titik kecil! Yang satu polos tanpa titik sama sekali, yang satu menyelipkan titik di pojok kanan bawah, dan yang satu menaruh titiknya tepat di puncak paling atas. Sekali paham letak titiknya, tiga huruf paling sering muncul di HSK 1-2 ini nggak akan pernah tertukar!",
+  "review": {
+    "is_warmup": false,
+    "context_note": "Review Hari #08 (刀 vs 力 vs 九): Ingat apakah garis miringnya rata di bawah bahu, tembus ke atas, atau melengkung ke kanan!",
+    "question": "Saat tugas menumpuk, kamu mungkin merasakan '压___' (yālì: tekanan / stres). Huruf mana yang tepat mengisi bagian kosong?",
+    "options": [
+      {
+        "char": "刀",
+        "hint": "Punggung atas rata tanpa tonjolan",
+        "is_correct": false,
+        "feedback": "Kurang tepat! 刀 (dāo) berarti pisau dan garis miringnya berhenti rata di bawah bahu atas."
+      },
+      {
+        "char": "力",
+        "hint": "Garis miring menembus ke atas bahu",
+        "is_correct": true,
+        "feedback": "Tepat sekali! 压力 (yālì) berarti tekanan atau stres—memakai 力 (lì: tenaga) yang garis miringnya mencuat ke atas!"
+      },
+      {
+        "char": "九",
+        "hint": "Garis miring kiri lalu ekor melengkung ke kanan",
+        "is_correct": false,
+        "feedback": "Kurang tepat! 九 (jiǔ) adalah angka sembilan (9) yang punya ekor melengkung lebar ke kanan."
+      }
+    ]
+  },
+  "characters": [
+    {
+      "char": "王",
+      "pinyin": "wáng",
+      "meaning": "Raja / Marga Wang",
+      "key_feature": "Polos 4 Goresan • Tanpa Titik Tambahan",
+      "stroke_diff": "4 goresan: tiga garis mendatar (atas sedang, tengah pendek, bawah panjang) dihubungkan satu garis tegak lurus di tengah tanpa titik.",
+      "mnemonic": "Tiga garis sejajar yang disatukan tiang tengah dengan rapi dan polos—ibarat sosok RAJA yang berwibawa tanpa embel-embel titik!",
+      "examples": [
+        { "word": "王子", "pinyin": "wángzǐ", "meaning": "pangeran" },
+        { "word": "国王", "pinyin": "guówáng", "meaning": "raja (pemimpin kerajaan)" }
+      ],
+      "accent": "#2563eb"
+    },
+    {
+      "char": "玉",
+      "pinyin": "yù",
+      "meaning": "Batu Giok / Permata",
+      "key_feature": "Satu Titik di POJOK KANAN BAWAH",
+      "stroke_diff": "5 goresan: kerangkanya persis seperti 王, lalu ditambah satu titik (丶) di ruang kanan bagian bawah.",
+      "mnemonic": "Bayangkan seorang raja (王) menyelipkan sebongkah BATU GIOK berharga di pinggang kanan bawahnya!",
+      "examples": [
+        { "word": "玉米", "pinyin": "yùmǐ", "meaning": "jagung ('beras giok')" },
+        { "word": "玉石", "pinyin": "yùshí", "meaning": "batu giok" }
+      ],
+      "accent": "#d97706"
+    },
+    {
+      "char": "主",
+      "pinyin": "zhǔ",
+      "meaning": "Tuan Rumah / Utama / Pemilik",
+      "key_feature": "Satu Titik di PUNCAK PALING ATAS",
+      "stroke_diff": "5 goresan: dimulai dari satu titik (丶) tepat di puncak atas, kemudian diikuti bentuk huruf 王 di bawahnya.",
+      "mnemonic": "Ada satu titik bertengger tepat di atas seperti mahkota atau lampu utama—menandai posisi TUAN RUMAH atau hal yang paling UTAMA!",
+      "examples": [
+        { "word": "主人", "pinyin": "zhǔrén", "meaning": "tuan rumah / pemilik" },
+        { "word": "主要", "pinyin": "zhǔyào", "meaning": "utama / pokok" }
+      ],
+      "accent": "#059669"
+    }
+  ],
+  "deep_dive": {
+    "real_life_trap": "Jangan kaget melihat *王 (wáng)* muncul di mana-mana meski tidak sedang membicarakan kerajaan! Dalam kehidupan nyata, *王* adalah salah satu marga paling umum di Tiongkok—kamu bakal sering mendengar panggilan akrab *老王 (Lǎo Wáng)* atau *小王 (Xiǎo Wáng)* untuk rekan kerja bermarga Wang. Sementara itu, *玉 (yù)* bukan hanya dipakai untuk perhiasan seperti *玉石 (yùshí = batu giok)*, tapi juga muncul di menu makanan harian: *玉米 (yùmǐ = jagung)*! Jangan sampai salah baca jadi *王米*! Hati-hati juga saat membedakan *王子 (wángzǐ = pangeran)* dengan *公主 (gōngzhǔ = putri)*, serta jangan tertukar *主* pada kata-kata super sering di kantor dan percakapan sehari-hari seperti *主要 (zhǔyào = utama)*, *主人 (zhǔrén = tuan rumah/pemilik)*, dan *主动 (zhǔdòng = berinisiatif)*.",
+    "radical_unlock": "Mengenal trio *王*, *玉*, dan *主* membuka banyak huruf populer sekaligus! Uniknya, saat *玉* menjadi radikal di sisi kiri huruf, titiknya menghilang sehingga terlihat persis seperti *王* (*斜玉旁 / 王字旁*), dan hampir selalu menandakan hal berharga, permainan, atau benda bulat seperti permata: *玩 (wán = bermain)*, *球 (qiú = bola)*, *现 (xiàn = muncul/sekarang, 现在 xiànzài)*, *班 (bān = kelas/shift kerja)*, dan *珍 (zhēn = berharga, 珍珠 zhēnzhū = mutiara)*. Sementara itu, *主* menjadi komponen bunyi *zhù* pada banyak huruf wajib hafal: *住 (zhù = tinggal/menetap, orang 亻 + 主)*, *注 (zhù = memperhatikan/menuang, air 氵 + 主, seperti 注意 zhùyì = hati-hati/perhatikan!)*, dan *柱 (zhù = tiang/pilar, kayu 木 + 主)*."
+  },
+  "golden_rule": "Polos tanpa titik = 王 (wáng: raja/marga Wang); titik di pinggang kanan bawah = 玉 (yù: batu giok); titik di puncak atas = 主 (zhǔ: tuan rumah/utama).",
+  "usage_quiz": [
+    {
+      "id": 1,
+      "sentence_prefix": "这根",
+      "sentence_suffix": "米烤得真香，你想吃吗？",
+      "pinyin": "Zhè gēn ___mǐ kǎo de zhēn xiāng, nǐ xiǎng chī ma?",
+      "translation": "Jagung bakar ini harum sekali, kamu mau makan?",
+      "choices": ["王", "玉", "主"],
+      "answer": "玉",
+      "explanation": "玉米 (yùmǐ) berarti jagung—memakai 玉 (yù: giok) yang punya satu titik di pojok kanan bawah karena butiran jagung kuning keemasan diibaratkan permata giok."
+    },
+    {
+      "id": 2,
+      "sentence_prefix": "明天会议的",
+      "sentence_suffix": "要内容是什么？",
+      "pinyin": "Míngtiān huìyì de ___yào nèiróng shì shénme?",
+      "translation": "Apa isi utama dari rapat besok?",
+      "choices": ["王", "玉", "主"],
+      "answer": "主",
+      "explanation": "主要 (zhǔyào) berarti utama atau pokok—memakai 主 (zhǔ) yang memiliki satu titik tepat di puncak paling atas."
+    },
+    {
+      "id": 3,
+      "sentence_prefix": "故事里的",
+      "sentence_suffix": "子非常勇敢，救出了大家。",
+      "pinyin": "Gùshi lǐ de ___zǐ fēicháng yǒnggǎn, jiùchū le dàjiā.",
+      "translation": "Pangeran di dalam cerita itu sangat berani, dia menyelamatkan semua orang.",
+      "choices": ["王", "玉", "主"],
+      "answer": "王",
+      "explanation": "王子 (wángzǐ) artinya pangeran ('anak raja')—memakai 王 (wáng) yang polos dengan 4 goresan tanpa titik tambahan apa pun."
+    }
+  ]
+}

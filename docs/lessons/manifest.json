@@ -1,5 +1,5 @@
 {
-  "latest_day": 8,
+  "latest_day": 9,
   "lessons": [
     {
       "day": 1,
@@ -56,6 +56,13 @@
       "subtitle": "Pisau Punggung Rata vs Tenaga Tembus Atas vs Lengkung Sembilan",
       "level": "HSK 1-2",
       "file": "lessons/day-08.json"
+    },
+    {
+      "day": 9,
+      "title": "王 vs 玉 vs 主",
+      "subtitle": "Raja Polos vs Giok di Pinggang vs Tuan Rumah Bermahkota",
+      "level": "HSK 1-2",
+      "file": "lessons/day-09.json"
     }
   ]
 }
