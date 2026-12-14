@@ -1,5 +1,5 @@
 {
-  "latest_day": 9,
+  "latest_day": 10,
   "lessons": [
     {
       "day": 1,
@@ -63,6 +63,13 @@
       "subtitle": "Raja Polos vs Giok di Pinggang vs Tuan Rumah Bermahkota",
       "level": "HSK 1-2",
       "file": "lessons/day-09.json"
+    },
+    {
+      "day": 10,
+      "title": "木 vs 本 vs 术",
+      "subtitle": "Pohon Polos vs Akar di Bawah vs Titik Keahlian di Atas",
+      "level": "HSK 1-2",
+      "file": "lessons/day-10.json"
     }
   ]
 }

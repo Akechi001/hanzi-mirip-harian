@@ -1,0 +1,111 @@
+{
+  "day": 10,
+  "date": "2026-12-14",
+  "level": "HSK 1-2",
+  "title": "木 vs 本 vs 术",
+  "subtitle": "Pohon Polos vs Akar di Bawah vs Titik Keahlian di Atas",
+  "hook": "Ketiganya berawal dari bentuk pohon yang sama persis! Satu berdiri polos tanpa tanda, satu diberi garis pendek di bagian bawah sebagai akar, dan satu lagi punya titik kecil di pojok kanan atas untuk menandai keahlian. Tiga huruf super sering di HSK 1-2 ini langsung beres dalam semenit!",
+  "review": {
+    "is_warmup": false,
+    "context_note": "Review Hari #09 (王 vs 玉 vs 主): Ingat apakah hurufnya polos tanpa titik, bertitik di pojok kanan bawah, atau bertitik di puncak atas!",
+    "question": "Di pasar malam atau restoran, menu '___米' (yùmǐ: jagung) sangat populer. Huruf mana yang tepat mengisi bagian kosong?",
+    "options": [
+      {
+        "char": "王",
+        "hint": "Polos 4 goresan tanpa titik tambahan",
+        "is_correct": false,
+        "feedback": "Kurang tepat! 王 (wáng) berarti raja atau marga Wang dan ditulis polos tanpa titik."
+      },
+      {
+        "char": "主",
+        "hint": "Satu titik bertengger di puncak paling atas",
+        "is_correct": false,
+        "feedback": "Kurang tepat! 主 (zhǔ) berarti tuan rumah atau utama dengan satu titik di puncak paling atas."
+      },
+      {
+        "char": "玉",
+        "hint": "Satu titik diselipkan di pojok kanan bawah",
+        "is_correct": true,
+        "feedback": "Tepat sekali! 玉米 (yùmǐ) berarti jagung—memakai 玉 (yù: batu giok) yang punya satu titik di pojok kanan bawah!"
+      }
+    ]
+  },
+  "characters": [
+    {
+      "char": "木",
+      "pinyin": "mù",
+      "meaning": "Pohon / Kayu",
+      "key_feature": "Polos 4 Goresan • Tanpa Garis atau Titik Tambahan",
+      "stroke_diff": "4 goresan: satu garis mendatar, satu garis tegak lurus di tengah, serta goresan miring kiri (丿) dan miring kanan (㇏) tanpa tanda tambahan.",
+      "mnemonic": "Bentuknya polos seperti batang POHON berdiri tegak dengan dahan di atas dan akar mengembang di kiri-kanan—murni 4 goresan tanpa tambahan apa pun!",
+      "examples": [
+        { "word": "木头", "pinyin": "mùtou", "meaning": "kayu / balok kayu" },
+        { "word": "树木", "pinyin": "shùmù", "meaning": "pepohonan" }
+      ],
+      "accent": "#2563eb"
+    },
+    {
+      "char": "本",
+      "pinyin": "běn",
+      "meaning": "Akar / Dasar / Buku (Kata Satuan)",
+      "key_feature": "Satu Garis Pendek di BAGIAN BAWAH Batang",
+      "stroke_diff": "5 goresan: kerangkanya persis seperti 木, lalu ditambah satu garis mendatar pendek (一) memotong bagian bawah batang.",
+      "mnemonic": "Ada garis penunjuk tepat di BAGIAN BAWAH pohon 木—menandai posisi AKAR yang menjadi dasar sesuatu (serta kata satuan buku dan catatan)!",
+      "examples": [
+        { "word": "一本", "pinyin": "yī běn", "meaning": "satu buah (buku/majalah)" },
+        { "word": "本来", "pinyin": "běnlái", "meaning": "awalnya / sebenarnya" }
+      ],
+      "accent": "#d97706"
+    },
+    {
+      "char": "术",
+      "pinyin": "shù",
+      "meaning": "Teknik / Keahlian / Seni",
+      "key_feature": "Satu Titik di POJOK KANAN ATAS",
+      "stroke_diff": "5 goresan: kerangkanya persis seperti 木, lalu ditambah satu titik (丶) tepat di pojok kanan atas bahu pohon.",
+      "mnemonic": "Bayangkan percikan ide atau lampu keahlian (titik 丶) menyala di KANAN ATAS pohon 木—itulah lambang TEKNIK, teknologi, dan SENI keterampilan!",
+      "examples": [
+        { "word": "技术", "pinyin": "jìshù", "meaning": "teknologi / keahlian teknis" },
+        { "word": "美术", "pinyin": "měishù", "meaning": "seni rupa" }
+      ],
+      "accent": "#059669"
+    }
+  ],
+  "deep_dive": {
+    "real_life_trap": "Dalam obrolan sehari-hari, orang Tiongkok hampir tidak pernah menyebut satu huruf *木* sendirian untuk menunjuk pohon hidup—mereka memakai *树 (shù)*, sedangkan *木头 (mùtou)* berarti bahan kayu atau sindiran halus untuk orang yang kaku/tidak peka. Sementara itu, *本 (běn)* muncul di mana-mana di luar kata satuan buku (*一本书 yī běn shū*): misalnya *笔记本 (bǐjìběn)* yang bisa berarti buku catatan sekaligus laptop, serta kata percakapan wajib hafal seperti *本来 (běnlái = awalnya/seharusnya)*, *基本 (jīběn = dasar/pada dasarnya)*, dan *本地 (běndì = lokal)*. Hati-hati juga dengan *术 (shù)* yang selalu berpasangan membentuk kata keahlian atau tindakan khusus—seperti *技术 (jìshù = teknologi/skill)*, *艺术 (yìshù = seni)*, *手术 (shǒushù = operasi medis)*, dan *武术 (wǔshù = seni bela diri)*—jangan tertukar bunyinya dengan *树 (shù = pohon)* atau tertukar visual *本* dengan *体 (tǐ = tubuh)* yang memakai radikal orang *亻* di kiri!",
+    "radical_unlock": "Menguasai *木 (mù)* langsung membuka puluhan huruf bertema kayu, perabot, dan alam yang sering muncul di kehidupan sehari-hari! Lihat saja bagaimana *木* membentuk kata-kata ini: *林 (lín = hutan kecil, dua pohon 木)*, *森 (sēn = hutan lebat, tiga pohon 木)*, *树 (shù = pohon)*, *桌 (zhuō = meja, 桌子 zhuōzi)*, *椅 (yǐ = kursi, 椅子 yǐzi)*, dan *杯 (bēi = gelas/cangkir, 杯子 bēizi)*. Selain itu, komponen *本* juga hadir dalam huruf populer *体 (tǐ = tubuh/badan, 身体 shēntǐ)* dan *笨 (bèn = ceroboh/kurang pintar)*!"
+  },
+  "golden_rule": "Polos tanpa tambahan = 木 (mù: pohon/kayu); garis pendek di bagian bawah = 本 (běn: akar/dasar/buku); titik di pojok kanan atas = 术 (shù: teknik/seni).",
+  "usage_quiz": [
+    {
+      "id": 1,
+      "sentence_prefix": "我想买一",
+      "sentence_suffix": "中文书练习阅读。",
+      "pinyin": "Wǒ xiǎng mǎi yī ___ Zhōngwén shū liànxí yuèdú.",
+      "translation": "Saya ingin membeli sebuah buku bahasa Mandarin untuk berlatih membaca.",
+      "choices": ["木", "本", "术"],
+      "answer": "本",
+      "explanation": "一本 (yī běn) adalah kata satuan untuk buku—pakai 本 (běn) yang memiliki satu garis mendatar pendek di bagian bawah batang."
+    },
+    {
+      "id": 2,
+      "sentence_prefix": "他从小就对电脑技",
+      "sentence_suffix": "非常感兴趣。",
+      "pinyin": "Tā cóngxiǎo jiù duì diànnǎo jì___ fēicháng gǎn xìngqù.",
+      "translation": "Sejak kecil dia sangat tertarik pada teknologi komputer.",
+      "choices": ["木", "本", "术"],
+      "answer": "术",
+      "explanation": "技术 (jìshù) berarti teknologi atau keahlian teknis—pakai 术 (shù) yang memiliki satu titik di pojok kanan atas."
+    },
+    {
+      "id": 3,
+      "sentence_prefix": "这张桌子是用真正的",
+      "sentence_suffix": "头做的。",
+      "pinyin": "Zhè zhāng zhuōzi shì yòng zhēnzhèng de ___tou zuò de.",
+      "translation": "Meja ini dibuat menggunakan kayu asli.",
+      "choices": ["木", "本", "术"],
+      "answer": "木",
+      "explanation": "木头 (mùtou) berarti kayu—memakai 木 (mù) yang polos 4 goresan tanpa garis bawah atau titik tambahan."
+    }
+  ]
+}
