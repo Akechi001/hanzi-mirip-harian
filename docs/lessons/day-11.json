@@ -1,0 +1,111 @@
+{
+  "day": 11,
+  "date": "2026-12-15",
+  "level": "HSK 1-2",
+  "title": "天 vs 夫 vs 失",
+  "subtitle": "Atap Datar Langit vs Garis Tengah Menembus vs Jambul Miring di Kiri Atas",
+  "hook": "Ketiganya berdiri dengan kaki terbuka lebar dan dua garis mendatar—cuma beda di bagian kepalanya! Satu rata tanpa garis tembus, satu ditusuk lurus ke atas oleh garis tengah, dan satu lagi punya jambul miring di pojok kiri atas. Yuk pisahkan ketiganya dalam semenit!",
+  "review": {
+    "is_warmup": false,
+    "context_note": "Review Hari #10 (木 vs 本 vs 术): Ingat apakah bentuknya polos tanpa tambahan, bergaris pendek di bawah, atau bertitik di pojok kanan atas!",
+    "question": "Saat menjelaskan rencana yang berubah, orang sering berkata '___来' (běnlái: awalnya / sebenarnya). Huruf mana yang tepat mengisi bagian kosong?",
+    "options": [
+      {
+        "char": "术",
+        "hint": "Satu titik di pojok kanan atas",
+        "is_correct": false,
+        "feedback": "Kurang tepat! 术 (shù) memiliki titik di pojok kanan atas dan berarti teknik atau seni, bukan běn."
+      },
+      {
+        "char": "本",
+        "hint": "Satu garis pendek di bagian bawah batang",
+        "is_correct": true,
+        "feedback": "Tepat sekali! 本来 (běnlái) berarti awalnya/sebenarnya—memakai 本 (běn) yang bergaris pendek di bagian bawah!"
+      },
+      {
+        "char": "木",
+        "hint": "Polos 4 goresan tanpa garis atau titik tambahan",
+        "is_correct": false,
+        "feedback": "Kurang tepat! 木 (mù) ditulis polos tanpa tambahan dan berarti pohon atau kayu."
+      }
+    ]
+  },
+  "characters": [
+    {
+      "char": "天",
+      "pinyin": "tiān",
+      "meaning": "Langit / Hari / Cuaca",
+      "key_feature": "Kepala Rata • Garis Tengah Tidak Menembus Atas",
+      "stroke_diff": "4 goresan: dua garis mendatar (atas lebih pendek dari bawah), lalu garis miring kiri (丿) dimulai tepat dari garis atas tanpa menembus keluar, ditutup miring kanan (㇏).",
+      "mnemonic": "Garis paling atas rata seperti atap LANGIT yang menutup kepala—tidak ada garis yang menembus ke atas langit!",
+      "examples": [
+        { "word": "今天", "pinyin": "jīntiān", "meaning": "hari ini" },
+        { "word": "天气", "pinyin": "tiānqì", "meaning": "cuaca" }
+      ],
+      "accent": "#2563eb"
+    },
+    {
+      "char": "夫",
+      "pinyin": "fū",
+      "meaning": "Pria / Suami",
+      "key_feature": "Garis Tengah MENEMBUS Lurus di Atas Atap",
+      "stroke_diff": "4 goresan: dua garis mendatar, lalu garis miring kiri (丿) dimulai dari ATAS garis pertama dan menembus lurus ke bawah, ditutup miring kanan (㇏).",
+      "mnemonic": "Bayangkan kepala PRIA atau SUAMI yang tinggi sampai MENEMBUS atap—garis tengahnya mencuat lurus ke atas melewati kedua garis mendatar!",
+      "examples": [
+        { "word": "丈夫", "pinyin": "zhàngfu", "meaning": "suami" },
+        { "word": "夫妻", "pinyin": "fūqī", "meaning": "suami istri" }
+      ],
+      "accent": "#d97706"
+    },
+    {
+      "char": "失",
+      "pinyin": "shī",
+      "meaning": "Hilang / Gagal / Terpeleset",
+      "key_feature": "5 Goresan • Jambul Miring (丿) di Kiri Atas",
+      "stroke_diff": "5 goresan: dimulai dengan satu goresan miring pendek (丿) di pojok KIRI ATAS yang menempel pada garis mendatar pertama, lalu garis mendatar kedua dan sepasang kaki (丿 ㇏).",
+      "mnemonic": "Ada goresan kecil miring di sebelah KIRI ATAS seperti orang yang terpeleset ke samping sampai barangnya HILANG atau GAGAL!",
+      "examples": [
+        { "word": "失去", "pinyin": "shīqù", "meaning": "kehilangan" },
+        { "word": "失败", "pinyin": "shībài", "meaning": "gagal" }
+      ],
+      "accent": "#059669"
+    }
+  ],
+  "deep_dive": {
+    "real_life_trap": "Di percakapan harian, hati-hati soal pemakaian *天 (tiān)* sebagai penunjuk hari: kamu cukup bilang *一天 (yī tiān = satu hari)* atau *三天 (sān tiān = tiga hari)*, jangan tambahkan kata satuan *个* (*一个天* itu salah!). Selain itu, ekspresi spontan *天哪! (Tiān na!)* dipakai persis seperti 'Ya ampun!'. Untuk *夫 (fū)*, jebakan paling terkenal ada pada kata *大夫*: kalau dibaca *dàifu* artinya *dokter* (dipakai luas di Tiongkok Utara dalam obrolan sehari-hari, sama artinya dengan *医生 yīshēng*), bukan *dàfū*! Sementara *丈夫 (zhàngfu = suami)* lebih terasa formal/tertulis, sedangkan dalam obrolan santai pasangan muda lebih sering memakai *老公 (lǎogōng)*. Terakhir, *失 (shī)* sering muncul dalam kata emosi dan masalah harian seperti *失望 (shīwàng = kecewa)*, *失眠 (shīmián = susah tidur/insomnia)*, *迷失 (míshī = tersesat)*, dan *丢失 (diūshī = hilang/tercecer)*—jangan sampai salah lihat sebagai *天* atau *夫* saat membaca cepat!",
+    "radical_unlock": "Menguasai trio *天*, *夫*, dan *失* langsung membantumu mengenali banyak huruf HSK lain yang memakai komponennya! Dari *天* lahir *关 (guān = menutup/mematikan, seperti 关门 guānmén & 没关系 méi guānxi)* dan *吞 (tūn = menelan, 天 + mulut 口)*. Dari *夫* muncul *扶 (fú = menopang/membantu berjalan, tangan 扌 + 夫)*, *肤 (fū = kulit, tubuh 月 + 夫 dalam 皮肤 pífū)*, *规 (guī = aturan, 规则 guīzé)*, dan *替 (tì = menggantikan, 代替 dàitì)*. Sementara *失* membuka kata super sering seperti *铁 (tiě = besi, logam 钅 + 失 dalam 地铁 dìtiě = MRT & 高铁 gāotiě = kereta cepat)* dan *跌 (diē = terjatuh/turun harga, kaki ⻊ + 失 dalam 跌倒 diēdǎo)*!"
+  },
+  "golden_rule": "Kepala rata tak menembus = 天 (tiān: langit/hari); garis tengah menembus atap = 夫 (fū: pria/suami); ada jambul miring di kiri atas = 失 (shī: hilang/gagal).",
+  "usage_quiz": [
+    {
+      "id": 1,
+      "sentence_prefix": "今",
+      "sentence_suffix": "真热，我想喝一杯冰水！",
+      "pinyin": "Jīn___ zhēn rè, wǒ xiǎng hē yī bēi bīngshuǐ!",
+      "translation": "Hari ini panas sekali, aku ingin minum segelas air es!",
+      "choices": ["天", "夫", "失"],
+      "answer": "天",
+      "explanation": "今天 (jīntiān) berarti hari ini—pakai 天 (tiān) yang kepalanya rata tanpa garis menembus ke atas."
+    },
+    {
+      "id": 2,
+      "sentence_prefix": "她的丈",
+      "sentence_suffix": "在一家医院工作。",
+      "pinyin": "Tā de zhàng___ zài yī jiā yīyuàn gōngzuò.",
+      "translation": "Suaminya bekerja di sebuah rumah sakit.",
+      "choices": ["天", "夫", "失"],
+      "answer": "夫",
+      "explanation": "丈夫 (zhàngfu) berarti suami—pakai 夫 (fū) yang garis tengahnya menembus lurus di atas atap."
+    },
+    {
+      "id": 3,
+      "sentence_prefix": "别灰心，这次",
+      "sentence_suffix": "败只是经验，下次一定行！",
+      "pinyin": "Bié huīxīn, zhè cì ___bài zhǐshì jīngyàn, xià cì yīdìng xíng!",
+      "translation": "Jangan berkecil hati, gagal kali ini hanyalah pengalaman, lain kali pasti bisa!",
+      "choices": ["天", "夫", "失"],
+      "answer": "失",
+      "explanation": "失败 (shībài) berarti gagal—pakai 失 (shī) yang punya satu goresan miring kecil di pojok kiri atas (5 goresan)."
+    }
+  ]
+}
