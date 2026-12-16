@@ -1,0 +1,108 @@
+{
+  "day": 12,
+  "date": "2026-12-16",
+  "level": "HSK 2",
+  "title": "买 vs 卖",
+  "subtitle": "Kepala Polos Membeli vs Tanda Tambah (+) di Atas untuk Menjual",
+  "hook": "Dua huruf transaksi paling sering ini cuma beda satu tanda tambah (+) di kepalanya! Yang kepalanya polos berarti membeli, sedangkan yang memanggul tanda tambah (+) di atas kepala berarti menjual.",
+  "review": {
+    "is_warmup": false,
+    "context_note": "Review Hari #11 (天 vs 夫 vs 失): Ingat apakah kepalanya rata tak tembus, ditembus lurus ke atas, atau punya jambul miring di kiri atas!",
+    "question": "Saat rencana tidak berjalan lancar dan berakhir gagal, orang menyebutnya '___败' (shībài). Huruf mana yang tepat mengisi bagian kosong?",
+    "options": [
+      {
+        "char": "夫",
+        "hint": "Garis tengah menembus lurus di atas atap",
+        "is_correct": false,
+        "feedback": "Kurang tepat! 夫 (fū) berarti pria atau suami dengan garis tengah menembus lurus di atas atap."
+      },
+      {
+        "char": "天",
+        "hint": "Kepala rata, garis tengah tidak menembus atas",
+        "is_correct": false,
+        "feedback": "Kurang tepat! 天 (tiān) berarti langit atau hari dengan kepala rata tanpa garis menembus."
+      },
+      {
+        "char": "失",
+        "hint": "5 goresan dengan jambul miring (丿) di kiri atas",
+        "is_correct": true,
+        "feedback": "Tepat sekali! 失败 (shībài) berarti gagal—memakai 失 (shī) yang punya jambul miring (丿) di pojok kiri atas!"
+      }
+    ]
+  },
+  "characters": [
+    {
+      "char": "买",
+      "pinyin": "mǎi",
+      "meaning": "Membeli",
+      "key_feature": "Kepala Polos • Tanpa Tanda Tambah (+) di Atas",
+      "stroke_diff": "6 goresan: dimulai langsung dari kait datar (乛) di paling atas, lalu dua titik, garis mendatar, miring kiri (丿), dan titik bawah.",
+      "mnemonic": "Kepalanya polos tanpa tumpukan barang di atas—datang bertangan kosong ke toko untuk membeli barang!",
+      "examples": [
+        { "word": "买东西", "pinyin": "mǎi dōngxi", "meaning": "berbelanja / membeli barang" },
+        { "word": "买票", "pinyin": "mǎi piào", "meaning": "membeli tiket" }
+      ],
+      "accent": "#2563eb"
+    },
+    {
+      "char": "卖",
+      "pinyin": "mài",
+      "meaning": "Menjual",
+      "key_feature": "Ada Tanda Tambah (+) di Atas Kepala",
+      "stroke_diff": "8 goresan: bagian bawahnya persis seperti 买 (6 goresan), lalu ditambah bentuk salib 十 (2 goresan: mendatar dan tegak) di paling atas.",
+      "mnemonic": "Ada tanda tambah (+) di atas kepala 买—ibarat barang dagangan yang menumpuk untuk dijual ke luar!",
+      "examples": [
+        { "word": "卖菜", "pinyin": "mài cài", "meaning": "menjual sayur" },
+        { "word": "外卖", "pinyin": "wàimài", "meaning": "pesan-antar makanan" }
+      ],
+      "accent": "#d97706"
+    }
+  ],
+  "deep_dive": {
+    "real_life_trap": [
+      "Nada suara menentukan arti: *买* (*mǎi*, nada 3 turun-naik) berarti beli, sedangkan *卖* (*mài*, nada 4 tegas turun) berarti jual.",
+      "Kata pesan-antar makanan *外卖* (wàimài) memakai *卖* (restoran menjual ke luar), jangan tertukar menulis *买*.",
+      "Jika digabung jadi *买卖* (mǎimài), artinya berubah menjadi bisnis atau jual-beli—sering dipakai di frasa *做买卖* (zuò mǎimài = berdagang).",
+      "Hati-hati huruf *读* (dú = membaca) yang sisi kanannya persis *卖*—jangan keliru membacanya sebagai kegiatan berdagang."
+    ],
+    "radical_unlock": [
+      "*读* (dú) — membaca (kata *讠* + *卖*, mis. *读书* dúshū)",
+      "*续* (xù) — melanjutkan (benang *纟* + *卖*, mis. *继续* jìxù)",
+      "*头* (tóu) — kepala (bagian bawah *买*, mis. *头发* tóufa)",
+      "*实* (shí) — nyata/sungguh (atap *宀* + *头*, mis. *其实* qíshí)"
+    ]
+  },
+  "golden_rule": "Kepala polos 6 goresan = 买 (mǎi: membeli); ada tanda tambah (+) di atas kepala = 卖 (mài: menjual).",
+  "usage_quiz": [
+    {
+      "id": 1,
+      "sentence_prefix": "周末我想去超市",
+      "sentence_suffix": "一些水果和牛奶。",
+      "pinyin": "Zhōumò wǒ xiǎng qù chāoshì ___ yīxiē shuǐguǒ hé niúnǎi.",
+      "translation": "Akhir pekan ini saya ingin pergi ke supermarket untuk membeli beberapa buah dan susu.",
+      "choices": ["买", "卖"],
+      "answer": "买",
+      "explanation": "Pergi ke supermarket untuk membeli (mǎi) buah dan susu—pakai 买 yang kepalanya polos tanpa tanda tambah (+)."
+    },
+    {
+      "id": 2,
+      "sentence_prefix": "这家小店主要",
+      "sentence_suffix": "传统手工包子，味道很好。",
+      "pinyin": "Zhè jiā xiǎodiàn zhǔyào ___ chuántǒng shǒugōng bāozi, wèidào hěn hǎo.",
+      "translation": "Toko kecil ini terutama menjual bakpao buatan tangan tradisional, rasanya sangat enak.",
+      "choices": ["买", "卖"],
+      "answer": "卖",
+      "explanation": "Toko kecil ini menjual (mài) bakpao—pakai 卖 yang memiliki tanda tambah (+) di atas kepala."
+    },
+    {
+      "id": 3,
+      "sentence_prefix": "今天下大雨，我们点外",
+      "sentence_suffix": "吧，不用出门了。",
+      "pinyin": "Jīntiān xià dàyǔ, wǒmen diǎn wài___ ba, bùyòng chūmén le.",
+      "translation": "Hari ini hujan deras, yuk kita pesan makanan daring saja, tidak usah keluar rumah.",
+      "choices": ["买", "卖"],
+      "answer": "卖",
+      "explanation": "外卖 (wàimài) berarti pesan-antar makanan—memakai 卖 (mài) yang bertanda tambah (+) di atas kepala."
+    }
+  ]
+}

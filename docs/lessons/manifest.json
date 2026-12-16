@@ -1,5 +1,5 @@
 {
-  "latest_day": 11,
+  "latest_day": 12,
   "lessons": [
     {
       "day": 1,
@@ -77,6 +77,13 @@
       "subtitle": "Atap Datar Langit vs Garis Tengah Menembus vs Jambul Miring di Kiri Atas",
       "level": "HSK 1-2",
       "file": "lessons/day-11.json"
+    },
+    {
+      "day": 12,
+      "title": "买 vs 卖",
+      "subtitle": "Kepala Polos Membeli vs Tanda Tambah (+) di Atas untuk Menjual",
+      "level": "HSK 2",
+      "file": "lessons/day-12.json"
     }
   ]
 }
