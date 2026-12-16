@@ -72,8 +72,19 @@
     }
   ],
   "deep_dive": {
-    "real_life_trap": "Dalam obrolan sehari-hari, orang Tiongkok hampir tidak pernah menyebut satu huruf *木* sendirian untuk menunjuk pohon hidup—mereka memakai *树 (shù)*, sedangkan *木头 (mùtou)* berarti bahan kayu atau sindiran halus untuk orang yang kaku/tidak peka. Sementara itu, *本 (běn)* muncul di mana-mana di luar kata satuan buku (*一本书 yī běn shū*): misalnya *笔记本 (bǐjìběn)* yang bisa berarti buku catatan sekaligus laptop, serta kata percakapan wajib hafal seperti *本来 (běnlái = awalnya/seharusnya)*, *基本 (jīběn = dasar/pada dasarnya)*, dan *本地 (běndì = lokal)*. Hati-hati juga dengan *术 (shù)* yang selalu berpasangan membentuk kata keahlian atau tindakan khusus—seperti *技术 (jìshù = teknologi/skill)*, *艺术 (yìshù = seni)*, *手术 (shǒushù = operasi medis)*, dan *武术 (wǔshù = seni bela diri)*—jangan tertukar bunyinya dengan *树 (shù = pohon)* atau tertukar visual *本* dengan *体 (tǐ = tubuh)* yang memakai radikal orang *亻* di kiri!",
-    "radical_unlock": "Menguasai *木 (mù)* langsung membuka puluhan huruf bertema kayu, perabot, dan alam yang sering muncul di kehidupan sehari-hari! Lihat saja bagaimana *木* membentuk kata-kata ini: *林 (lín = hutan kecil, dua pohon 木)*, *森 (sēn = hutan lebat, tiga pohon 木)*, *树 (shù = pohon)*, *桌 (zhuō = meja, 桌子 zhuōzi)*, *椅 (yǐ = kursi, 椅子 yǐzi)*, dan *杯 (bēi = gelas/cangkir, 杯子 bēizi)*. Selain itu, komponen *本* juga hadir dalam huruf populer *体 (tǐ = tubuh/badan, 身体 shēntǐ)* dan *笨 (bèn = ceroboh/kurang pintar)*!"
+    "real_life_trap": [
+      "*木* jarang dipakai sendirian untuk pohon hidup — obrolan harian pakai *树* (shù). *木头* (mùtou) artinya bahan kayu, atau sindiran halus untuk orang yang kaku/tidak peka.",
+      "*本* (běn) bukan cuma satuan buku (*一本书*): juga dipakai di *笔记本* (bǐjìběn = buku catatan / laptop), *本来* (běnlái = awalnya), *基本* (jīběn = dasar), dan *本地* (běndì = lokal).",
+      "*术* (shù) selalu berpasangan membentuk kata keahlian/tindakan: *技术* (jìshù = teknologi), *艺术* (yìshù = seni), *手术* (shǒushù = operasi medis), dan *武术* (wǔshù = bela diri).",
+      "Hati-hati bunyi & bentuk mirip: *术* (shù = teknik) ≠ *树* (shù = pohon), dan *本* (běn) ≠ *体* (tǐ = tubuh, ada radikal orang *亻* di kiri)."
+    ],
+    "radical_unlock": [
+      "*林* (lín) & *森* (sēn) — 2 pohon = hutan kecil, 3 pohon = hutan lebat",
+      "*树* (shù) — pohon hidup",
+      "*桌* (zhuō = meja) & *椅* (yǐ = kursi) — perabot kayu (*桌子*, *椅子*)",
+      "*杯* (bēi) — gelas/cangkir (*杯子* bēizi)",
+      "Turunan *本*: *体* (tǐ = tubuh, *身体*) & *笨* (bèn = ceroboh/kurang pintar)"
+    ]
   },
   "golden_rule": "Polos tanpa tambahan = 木 (mù: pohon/kayu); garis pendek di bagian bawah = 本 (běn: akar/dasar/buku); titik di pojok kanan atas = 术 (shù: teknik/seni).",
   "usage_quiz": [

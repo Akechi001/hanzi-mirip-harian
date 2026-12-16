@@ -73,6 +73,23 @@ def build_short_image_caption(lesson: dict) -> str:
     )
 
 
+def format_bullet_block(value) -> list[str]:
+    """Merapikan list poin atau teks menjadi daftar bullet yang lega dan mudah dipindai di layar HP."""
+    if not value:
+        return []
+    if isinstance(value, list):
+        out = []
+        for item in value:
+            text = str(item).strip()
+            if not text:
+                continue
+            if not text.startswith(("•", "-", "▪", "▸")):
+                text = f"• {text}"
+            out.append(text)
+        return out
+    return [str(value).strip()]
+
+
 def build_deep_dive_text(lesson: dict, widget_base_url: str) -> str:
     day = int(lesson["day"])
     padded = f"{day:02d}"
@@ -101,13 +118,13 @@ def build_deep_dive_text(lesson: dict, widget_base_url: str) -> str:
     if golden:
         lines.extend(["", f"🎯 *Kunci Cepat:* {golden}"])
 
-    trap = deep.get("real_life_trap", "")
-    if trap:
-        lines.extend(["", "⚠️ *Jebakan Pemakaian Nyata:*", trap])
+    trap_lines = format_bullet_block(deep.get("real_life_trap"))
+    if trap_lines:
+        lines.extend(["", "⚠️ *Jebakan Pemakaian Nyata:*", *trap_lines])
 
-    rad = deep.get("radical_unlock", "")
-    if rad:
-        lines.extend(["", "🔓 *Bonus Keluarga Huruf Lain:*", rad])
+    rad_lines = format_bullet_block(deep.get("radical_unlock"))
+    if rad_lines:
+        lines.extend(["", "🔓 *Bonus Keluarga Huruf Lain:*", *rad_lines])
 
     lines.extend(["", "━━━━━━━━━━━━━━━━━━━━", "✍️ *TES PEMAKAIAN KALIMAT:*"])
     for idx, q in enumerate(lesson["usage_quiz"], start=1):
