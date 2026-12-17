@@ -1,0 +1,122 @@
+{
+  "day": 13,
+  "date": "2026-12-17",
+  "level": "HSK 2",
+  "title": "己 vs 已 vs 巳",
+  "subtitle": "Mulut Kiri Terbuka Penuh vs Setengah Tertutup vs Tertutup Rapat",
+  "hook": "Tiga huruf klasik ini sama-sama punya tepat 3 goresan dan bentuk hampir kembar! Bedanya cuma seberapa tinggi garis tegak di sebelah kiri naik menutup celah: terbuka penuh, setengah tertutup, atau tertutup rapat tanpa celah.",
+  "review": {
+    "is_warmup": false,
+    "context_note": "Review Hari #12 (买 vs 卖): Ingat apakah kepalanya polos tanpa tambahan atau memanggul tanda tambah (+) di atas!",
+    "question": "Saat hujan deras dan malas keluar rumah, kamu memesan makanan lewat aplikasi: '点外___' (diǎn wàimài). Huruf mana yang tepat mengisi bagian kosong?",
+    "options": [
+      {
+        "char": "买",
+        "hint": "Kepala polos tanpa tanda tambah (+) di atas",
+        "is_correct": false,
+        "feedback": "Kurang tepat! 买 (mǎi) berarti membeli dan ditulis dengan kepala polos tanpa tanda tambah (+)."
+      },
+      {
+        "char": "卖",
+        "hint": "Ada tanda tambah (+) bertengger di atas kepala",
+        "is_correct": true,
+        "feedback": "Tepat sekali! 外卖 (wàimài) berarti pesan-antar makanan—memakai 卖 (mài: menjual) yang punya tanda tambah (+) di atas kepala!"
+      },
+      {
+        "char": "头",
+        "hint": "Satu garis mendatar panjang di bawah dua titik",
+        "is_correct": false,
+        "feedback": "Kurang tepat! 头 (tóu) berarti kepala atau bagian depan, bukan huruf untuk transaksi jual-beli."
+      }
+    ]
+  },
+  "characters": [
+    {
+      "char": "己",
+      "pinyin": "jǐ",
+      "meaning": "Diri Sendiri",
+      "key_feature": "Mulut Kiri Terbuka Penuh • Tidak Menyentuh Atas",
+      "stroke_diff": "3 goresan: siku atas (𠃍), garis mendatar (一), dan lengkung kanan bawah (乚); ujung garis tegak kiri berhenti di garis tengah sehingga mulut kiri terbuka lebar.",
+      "mnemonic": "Mulut kirinya terbuka lebar seperti orang yang jujur membuka hati—terbuka penuh = DIRI SENDIRI (jǐ)!",
+      "examples": [
+        { "word": "自己", "pinyin": "zìjǐ", "meaning": "diri sendiri" },
+        { "word": "知己", "pinyin": "zhījǐ", "meaning": "sahabat karib / teman sejati" }
+      ],
+      "accent": "#2563eb"
+    },
+    {
+      "char": "已",
+      "pinyin": "yǐ",
+      "meaning": "Sudah / Telah",
+      "key_feature": "Mulut Kiri Setengah Tertutup • Naik Separuh",
+      "stroke_diff": "3 goresan: siku atas (𠃍), garis mendatar (一), dan lengkung kanan bawah (乚); garis tegak kiri naik sedikit melewati garis tengah, tapi masih menyisakan celah terbuka di atas.",
+      "mnemonic": "Garis kirinya baru naik SETENGAH jalan—ibarat pekerjaan yang SUDAH (yǐ) berjalan separuh dan tinggal sedikit lagi rampung!",
+      "examples": [
+        { "word": "已经", "pinyin": "yǐjīng", "meaning": "sudah / telah" },
+        { "word": "而已", "pinyin": "éryǐ", "meaning": "hanya saja / belaka" }
+      ],
+      "accent": "#d97706"
+    },
+    {
+      "char": "巳",
+      "pinyin": "sì",
+      "meaning": "Jam Ular (09.00–11.00) / Shio Ular",
+      "key_feature": "Mulut Kiri Tertutup Rapat • Menyentuh Atap",
+      "stroke_diff": "3 goresan: siku atas (𠃍), garis mendatar (一), dan lengkung kanan bawah (乚); garis tegak kiri naik penuh menyentuh sudut atap atas sehingga kotak kiri tertutup rapat.",
+      "mnemonic": "Mulut kirinya TERTUTUP rapat tanpa celah seperti ular yang melingkar tidur—lambang shio dan jam ular (sì)!",
+      "examples": [
+        { "word": "巳时", "pinyin": "sìshí", "meaning": "jam ular (pukul 09.00–11.00)" },
+        { "word": "巳蛇", "pinyin": "sìshé", "meaning": "shio ular" }
+      ],
+      "accent": "#059669"
+    }
+  ],
+  "deep_dive": {
+    "real_life_trap": [
+      "Kesalahan tulis paling sering adalah memakai *己* saat mengetik atau menulis *已经* (yǐjīng = sudah), atau keliru memakai *已* pada *自己* (zìjǐ = diri sendiri).",
+      "Pada layar HP berukuran kecil, celah kecil *已* sering terlihat nyaris menempel ke atap seperti *巳*—selalu pastikan lewat konteks kata (*已经* pakai *已*, *自己* pakai *己*).",
+      "*巳* jarang berdiri sendiri dalam obrolan harian kecuali membahas jam tradisional (*巳时*) atau shio ular, tetapi bentuknya sering muncul sebagai komponen huruf lain.",
+      "Patokan cepat 3 tingkat bukaan kiri: *己* terbuka penuh, *已* setengah tertutup, dan *巳* tertutup rapat."
+    ],
+    "radical_unlock": [
+      "*起* (qǐ) — bangun / mulai (*起床* qǐchuáng, memakai komponen *己*)",
+      "*改* (gǎi) — mengubah / memperbaiki (*改变* gǎibiàn, memakai komponen *己*)",
+      "*记* (jì) — mengingat / mencatat (*忘记* wàngjì, kata *讠* + *己*)",
+      "*包* (bāo) — membungkus / tas (*面包* miànbāo, memakai komponen *巳*)",
+      "*导* (dǎo) — membimbing / mengarahkan (*领导* lǐngdǎo, memakai komponen *巳*)"
+    ]
+  },
+  "golden_rule": "Mulut kiri terbuka penuh = 己 (jǐ: diri sendiri); setengah tertutup = 已 (yǐ: sudah); tertutup rapat = 巳 (sì: jam/shio ular).",
+  "usage_quiz": [
+    {
+      "id": 1,
+      "sentence_prefix": "这件事我能自",
+      "sentence_suffix": "做完，不用麻烦你了。",
+      "pinyin": "Zhè jiàn shì wǒ néng zì___ zuòwán, bùyòng máfan nǐ le.",
+      "translation": "Urusan ini bisa saya selesaikan sendiri, tidak perlu merepotkan kamu lagi.",
+      "choices": ["己", "已", "巳"],
+      "answer": "己",
+      "explanation": "自己 (zìjǐ) berarti diri sendiri—pakai 己 (jǐ) yang mulut kirinya terbuka penuh tanpa menyentuh atap."
+    },
+    {
+      "id": 2,
+      "sentence_prefix": "外面",
+      "sentence_suffix": "经开始下雨了，记得带伞。",
+      "pinyin": "Wàimiàn ___jīng kāishǐ xiàyǔ le, jìde dài sǎn.",
+      "translation": "Di luar sudah mulai turun hujan, ingat bawa payung.",
+      "choices": ["己", "已", "巳"],
+      "answer": "已",
+      "explanation": "已经 (yǐjīng) berarti sudah—pakai 已 (yǐ) yang garis kirinya naik setengah menutup mulut."
+    },
+    {
+      "id": 3,
+      "sentence_prefix": "古人把上午九点到十一点称为",
+      "sentence_suffix": "时。",
+      "pinyin": "Gǔrén bǎ shàngwǔ jiǔ diǎn dào shíyī diǎn chēngwéi ___shí.",
+      "translation": "Orang zaman dulu menyebut pukul sembilan hingga sebelas pagi sebagai jam ular.",
+      "choices": ["己", "已", "巳"],
+      "answer": "巳",
+      "explanation": "巳时 (sìshí) adalah sebutan waktu tradisional untuk pukul 09.00–11.00 (jam ular)—pakai 巳 (sì) yang mulut kirinya tertutup rapat."
+    }
+  ]
+}

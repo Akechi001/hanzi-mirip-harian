@@ -1,5 +1,5 @@
 {
-  "latest_day": 12,
+  "latest_day": 13,
   "lessons": [
     {
       "day": 1,
@@ -84,6 +84,13 @@
       "subtitle": "Kepala Polos Membeli vs Tanda Tambah (+) di Atas untuk Menjual",
       "level": "HSK 2",
       "file": "lessons/day-12.json"
+    },
+    {
+      "day": 13,
+      "title": "己 vs 已 vs 巳",
+      "subtitle": "Mulut Kiri Terbuka Penuh vs Setengah Tertutup vs Tertutup Rapat",
+      "level": "HSK 2",
+      "file": "lessons/day-13.json"
     }
   ]
 }
