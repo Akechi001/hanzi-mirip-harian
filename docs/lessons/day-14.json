@@ -1,0 +1,122 @@
+{
+  "day": 14,
+  "date": "2026-12-18",
+  "level": "HSK 2",
+  "title": "左 vs 右 vs 石",
+  "subtitle": "Tangan Kiri Pegang Kerja (工) vs Tangan Kanan Suap Mulut (口) vs Atap Tebing Batu",
+  "hook": "Ketiganya sama-sama terdiri dari 5 goresan dan terlihat hampir kembar! Bedanya ada di dua hal sederhana: apakah isian bawahnya berbentuk 工 atau 口, dan apakah garis miringnya menembus atap atau diam di bawah tebing.",
+  "review": {
+    "is_warmup": false,
+    "context_note": "Review Hari #13 (己 vs 已 vs 巳): Ingat apakah mulut kirinya terbuka penuh, setengah tertutup, atau tertutup rapat!",
+    "question": "Temanmu menawarimu makan, padahal kamu baru saja selesai makan: '我___经吃饱了' (wǒ yǐjīng chībǎo le). Huruf mana yang tepat mengisi bagian kosong?",
+    "options": [
+      {
+        "char": "己",
+        "hint": "Mulut kiri terbuka penuh tanpa menyentuh garis atas",
+        "is_correct": false,
+        "feedback": "Kurang tepat! 己 (jǐ) berarti diri sendiri (seperti dalam 自己) dan mulut kirinya terbuka penuh."
+      },
+      {
+        "char": "巳",
+        "hint": "Mulut kiri tertutup rapat menyentuh atap",
+        "is_correct": false,
+        "feedback": "Kurang tepat! 巳 (sì) berarti jam/shio ular dengan mulut kiri yang tertutup rapat tanpa celah."
+      },
+      {
+        "char": "已",
+        "hint": "Mulut kiri naik separuh hingga setengah tertutup",
+        "is_correct": true,
+        "feedback": "Tepat sekali! 已经 (yǐjīng) berarti sudah—memakai 已 (yǐ) yang garis kirinya naik setengah menutup mulut!"
+      }
+    ]
+  },
+  "characters": [
+    {
+      "char": "左",
+      "pinyin": "zuǒ",
+      "meaning": "Kiri / Sebelah Kiri",
+      "key_feature": "Tembus Atap + Komponen 工 di Bawah",
+      "stroke_diff": "5 goresan: garis miring (丿) menembus garis mendatar atas membentuk rangka 𠂇, lalu di bawahnya diisi huruf 工 (pekerjaan).",
+      "mnemonic": "Tangan KIRI memegang alat KERJA (工)—kalau isiannya 工 seperti huruf I kapital, pasti artinya KIRI (zuǒ)!",
+      "examples": [
+        { "word": "左边", "pinyin": "zuǒbiān", "meaning": "sebelah kiri" },
+        { "word": "左右", "pinyin": "zuǒyòu", "meaning": "sekitar / kiri dan kanan" }
+      ],
+      "accent": "#2563eb"
+    },
+    {
+      "char": "右",
+      "pinyin": "yòu",
+      "meaning": "Kanan / Sebelah Kanan",
+      "key_feature": "Tembus Atap + Kotak 口 di Bawah",
+      "stroke_diff": "5 goresan: garis miring (丿) menembus garis mendatar atas membentuk rangka 𠂇, lalu di bawahnya diisi kotak 口 (mulut).",
+      "mnemonic": "Tangan KANAN menyuap makanan ke MULUT (口)—garis miring menembus atap + kotak 口 di bawah berarti KANAN (yòu)!",
+      "examples": [
+        { "word": "右边", "pinyin": "yòubiān", "meaning": "sebelah kanan" },
+        { "word": "右手", "pinyin": "yòushǒu", "meaning": "tangan kanan" }
+      ],
+      "accent": "#d97706"
+    },
+    {
+      "char": "石",
+      "pinyin": "shí",
+      "meaning": "Batu",
+      "key_feature": "Atap Tebing Rata (Tidak Tembus) + 口 di Bawah",
+      "stroke_diff": "5 goresan: garis mendatar atas menjadi atap rata (一) dan garis miring (丿) menempel di bawahnya tanpa menembus ke atas, lalu ditutup kotak 口.",
+      "mnemonic": "Bongkahan BATU (口) berada tepat di bawah tebing batu rata (厂)—garis miringnya tidak menembus atap atas!",
+      "examples": [
+        { "word": "石头", "pinyin": "shítou", "meaning": "batu" },
+        { "word": "宝石", "pinyin": "bǎoshí", "meaning": "batu permata" }
+      ],
+      "accent": "#059669"
+    }
+  ],
+  "deep_dive": {
+    "real_life_trap": [
+      "Di aplikasi peta atau saat naik taksi, salah baca *左转* (zuǒzhuǎn = belok kiri) dan *右转* (yòuzhuǎn = belok kanan) langsung bikin salah arah—ingat *工* untuk kiri, *口* untuk kanan.",
+      "Dalam frasa perkiraan angka, selalu pakai urutan *左右* (zuǒyòu = sekitar/kurang lebih), misalnya *十点左右* (sekitar jam 10), bukan *右左*.",
+      "*右* dan *石* sama-sama punya kotak *口* di bawah, jadi fokus ke atapnya: pada *右*, garis miring menyembul keluar di atas atap; pada *石*, atapnya rata tanpa ada yang menyembul.",
+      "Hati-hati urutan goresan saat menulis tangan: *左* dimulai dari garis mendatar (一) lalu miring (丿), sedangkan beberapa orang keliru menulis miringnya dulu seperti pada *有*."
+    ],
+    "radical_unlock": [
+      "*在* (zài) — berada di / sedang (*现在* xiànzài, memakai rangka *𠂇*)",
+      "*有* (yǒu) — mempunyai / ada (*没有* méiyǒu, memakai rangka *𠂇*)",
+      "*佑* (yòu) — melindungi / memberkati (*保佑* bǎoyòu, radikal *亻* + *右*)",
+      "*破* (pò) — pecah / rusak (*打破* dǎpò, radikal batu *石*)",
+      "*研* (yán) — meneliti / mengkaji (*研究* yánjiū, radikal batu *石*)"
+    ]
+  },
+  "golden_rule": "Tembus atap + 工 = 左 (zuǒ: kiri); tembus atap + 口 = 右 (yòu: kanan); atap tebing rata tanpa tembus + 口 = 石 (shí: batu).",
+  "usage_quiz": [
+    {
+      "id": 1,
+      "sentence_prefix": "前面那个路口往",
+      "sentence_suffix": "转，就能看到地铁站了。",
+      "pinyin": "Qiánmiàn nàge lùkǒu wǎng ___ zhuǎn, jiù néng kàndào dìtiězhàn le.",
+      "translation": "Di persimpangan depan belok ke kiri, lalu kamu bisa melihat stasiun kereta bawah tanah.",
+      "choices": ["左", "右", "石"],
+      "answer": "左",
+      "explanation": "往左转 (wǎng zuǒ zhuǎn) berarti belok ke kiri—pakai 左 (zuǒ) yang punya komponen 工 di bawahnya."
+    },
+    {
+      "id": 2,
+      "sentence_prefix": "我家在马路",
+      "sentence_suffix": "边，门前有一棵大树。",
+      "pinyin": "Wǒ jiā zài mǎlù ___biān, ménqián yǒu yī kē dàshù.",
+      "translation": "Rumah saya berada di sebelah kanan jalan raya, di depan pintu ada sebatang pohon besar.",
+      "choices": ["左", "右", "石"],
+      "answer": "右",
+      "explanation": "右边 (yòubiān) berarti sebelah kanan—pakai 右 (yòu) yang garis miringnya menembus atap dengan komponen 口 di bawah."
+    },
+    {
+      "id": 3,
+      "sentence_prefix": "这条小路是用圆圆的",
+      "sentence_suffix": "头铺成的。",
+      "pinyin": "Zhè tiáo xiǎolù shì yòng yuányuán de ___tou pūchéng de.",
+      "translation": "Jalan setapak ini disusun menggunakan batu-batu yang bulat.",
+      "choices": ["左", "右", "石"],
+      "answer": "石",
+      "explanation": "石头 (shítou) berarti batu—pakai 石 (shí) yang atap tebingnya rata tanpa garis miring yang menembus ke atas."
+    }
+  ]
+}

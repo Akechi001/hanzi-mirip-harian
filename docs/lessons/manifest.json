@@ -1,5 +1,5 @@
 {
-  "latest_day": 13,
+  "latest_day": 14,
   "lessons": [
     {
       "day": 1,
@@ -91,6 +91,13 @@
       "subtitle": "Mulut Kiri Terbuka Penuh vs Setengah Tertutup vs Tertutup Rapat",
       "level": "HSK 2",
       "file": "lessons/day-13.json"
+    },
+    {
+      "day": 14,
+      "title": "左 vs 右 vs 石",
+      "subtitle": "Tangan Kiri Pegang Kerja (工) vs Tangan Kanan Suap Mulut (口) vs Atap Tebing Batu",
+      "level": "HSK 2",
+      "file": "lessons/day-14.json"
     }
   ]
 }
