@@ -1,0 +1,122 @@
+{
+  "day": 15,
+  "date": "2026-12-19",
+  "level": "HSK 2",
+  "title": "几 vs 儿 vs 九",
+  "subtitle": "Meja Kecil Beberapa vs Dua Kaki Anak vs Garis Tembus Sembilan",
+  "hook": "Ketiganya sama-sama hanya punya 2 goresan dan sering bikin bingung pemula! Bedanya ada di atas dan di persimpangan: ada yang beratap datar seperti meja kecil, ada yang terbuka polos seperti dua kaki melangkah, dan ada yang garis miringnya menembus ke atas untuk angka sembilan.",
+  "review": {
+    "is_warmup": false,
+    "context_note": "Review Hari #14 (左 vs 右 vs 石): Ingat apakah atapnya tembus dan isian bawahnya berbentuk 工 atau 口!",
+    "question": "Saat menanyakan arah di jalan, warga lokal memberi petunjuk: '往___拐' (wǎng zuǒ guǎi: belok ke kiri). Huruf mana yang tepat mengisi bagian kosong?",
+    "options": [
+      {
+        "char": "石",
+        "hint": "Atap tebing rata tanpa tembus + kotak 口 di bawah",
+        "is_correct": false,
+        "feedback": "Kurang tepat! 石 (shí) berarti batu—atapnya rata tanpa garis miring yang menembus ke atas dan memakai komponen 口."
+      },
+      {
+        "char": "左",
+        "hint": "Garis miring menembus atap + komponen 工 di bawah",
+        "is_correct": true,
+        "feedback": "Tepat sekali! 往左拐 (wǎng zuǒ guǎi) berarti belok ke kiri—memakai 左 (zuǒ) yang punya komponen 工 di bawahnya!"
+      },
+      {
+        "char": "右",
+        "hint": "Garis miring menembus atap + kotak 口 di bawah",
+        "is_correct": false,
+        "feedback": "Kurang tepat! 右 (yòu) berarti kanan—garis miringnya menembus atap, tetapi isian bawahnya berbentuk kotak 口, bukan 工."
+      }
+    ]
+  },
+  "characters": [
+    {
+      "char": "几",
+      "pinyin": "jǐ",
+      "meaning": "Berapa / Beberapa / Meja Kecil",
+      "key_feature": "2 Goresan • Beratap Datar Menutup di Atas",
+      "stroke_diff": "2 goresan: garis miring kiri (丿), lalu garis datar-belok-kail (㇈) yang menyambung rapat membentuk atap datar di puncak.",
+      "mnemonic": "Bentuknya persis seperti meja kecil yang kokoh dengan papan datar di atas dan dua kaki—dipakai untuk menanyakan berapa jumlah kecil atau beberapa benda!",
+      "examples": [
+        { "word": "几个", "pinyin": "jǐ gè", "meaning": "berapa buah / beberapa" },
+        { "word": "几点", "pinyin": "jǐ diǎn", "meaning": "jam berapa" }
+      ],
+      "accent": "#2563eb"
+    },
+    {
+      "char": "儿",
+      "pinyin": "ér",
+      "meaning": "Anak / Akhiran Kata Benda",
+      "key_feature": "2 Goresan • Puncak Terbuka Polos Tanpa Atap",
+      "stroke_diff": "2 goresan: garis miring kiri (丿) di kiri dan garis tegak-belok-kail (乚) di kanan yang berdiri terpisah tanpa atap penutup di atas.",
+      "mnemonic": "Seperti dua kaki anak kecil yang melangkah bebas di bawah langit terbuka—bagian atasnya terbuka lebar tanpa atap penutup!",
+      "examples": [
+        { "word": "儿子", "pinyin": "érzi", "meaning": "anak laki-laki" },
+        { "word": "一会儿", "pinyin": "yīhuìr", "meaning": "sebentar" }
+      ],
+      "accent": "#d97706"
+    },
+    {
+      "char": "九",
+      "pinyin": "jiǔ",
+      "meaning": "Sembilan (9)",
+      "key_feature": "2 Goresan • Garis Miring Menembus Atap ke Atas",
+      "stroke_diff": "2 goresan: garis miring panjang (丿) di tengah ditembus ke atas oleh persimpangan garis datar-belok-kail (㇈).",
+      "mnemonic": "Berbeda dari 几 yang atapnya rata, puncak garis miring pada 九 menembus keluar ke atas melewati bahu garis mendatar untuk angka sembilan!",
+      "examples": [
+        { "word": "九月", "pinyin": "jiǔyuè", "meaning": "bulan September" },
+        { "word": "九点", "pinyin": "jiǔ diǎn", "meaning": "jam sembilan" }
+      ],
+      "accent": "#059669"
+    }
+  ],
+  "deep_dive": {
+    "real_life_trap": [
+      "*几* (jǐ) dipakai untuk menanyakan jumlah kecil (umumnya di bawah 10), seperti *几个人* (berapa orang) atau *几天* (berapa hari); untuk jumlah besar pakai *多少* (duōshao).",
+      "Jangan tertukar membaca *几点* (jǐ diǎn = jam berapa) dengan *九点* (jiǔ diǎn = jam sembilan) di chat atau jadwal—cek apakah atapnya datar (*几*) atau tembus ke atas (*九*).",
+      "Dalam percakapan harian, *儿* sering menempel di akhir kata sebagai bunyi 'r' (*erhua*), misalnya *哪儿* (nǎr = di mana), *一点儿* (yīdiǎnr = sedikit), dan *玩儿* (wánr = bermain).",
+      "*几* punya dua cara baca berbeda arti: nada 3 *jǐ* berarti berapa/beberapa, sedangkan nada 1 *jī* dipakai pada *几乎* (jīhū = hampir saja)."
+    ],
+    "radical_unlock": [
+      "*机* (jī) — mesin / pesawat (*手机* shǒujī, *飞机* fēijī)",
+      "*亮* (liàng) — terang / cerah (*漂亮* piàoliang, bagian bawah memakai *几*)",
+      "*见* (jiàn) — melihat / bertemu (*再见* zàijiàn, *看见* kànjiàn)",
+      "*元* (yuán) — yuan / awal (*一元* yī yuán, bagian bawah memakai *儿*)",
+      "*究* (jiū) — meneliti / mengkaji (*研究* yánjiū, bagian bawah memakai *九*)"
+    ]
+  },
+  "golden_rule": "Atap datar tertutup = 几 (jǐ: berapa/beberapa); puncak terbuka tanpa atap = 儿 (ér: anak); garis miring menembus ke atas = 九 (jiǔ: sembilan).",
+  "usage_quiz": [
+    {
+      "id": 1,
+      "sentence_prefix": "请问，现在",
+      "sentence_suffix": "点了？",
+      "pinyin": "Qǐngwèn, xiànzài ___ diǎn le?",
+      "translation": "Permisi, sekarang jam berapa?",
+      "choices": ["几", "儿", "九"],
+      "answer": "几",
+      "explanation": "几点 (jǐ diǎn) berarti jam berapa—pakai 几 (jǐ) yang beratap datar tertutup di atas untuk menanyakan waktu."
+    },
+    {
+      "id": 2,
+      "sentence_prefix": "他有一个很可爱的",
+      "sentence_suffix": "子，今年五岁了。",
+      "pinyin": "Tā yǒu yī gè hěn kě'ài de ___zi, jīnnián wǔ suì le.",
+      "translation": "Dia punya seorang anak laki-laki yang sangat lucu, tahun ini umurnya lima tahun.",
+      "choices": ["几", "儿", "九"],
+      "answer": "儿",
+      "explanation": "儿子 (érzi) berarti anak laki-laki—memakai 儿 (ér) yang bagian atasnya terbuka polos tanpa atap."
+    },
+    {
+      "id": 3,
+      "sentence_prefix": "我们明天上午",
+      "sentence_suffix": "点在公司门口见面。",
+      "pinyin": "Wǒmen míngtiān shàngwǔ ___ diǎn zài gōngsī ménkǒu jiànmiàn.",
+      "translation": "Besok pagi jam sembilan kita bertemu di depan pintu kantor.",
+      "choices": ["几", "儿", "九"],
+      "answer": "九",
+      "explanation": "九点 (jiǔ diǎn) berarti jam sembilan—memakai 九 (jiǔ) yang garis miringnya menembus ke atas melewati bahu garis mendatar."
+    }
+  ]
+}

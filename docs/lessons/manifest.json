@@ -1,5 +1,5 @@
 {
-  "latest_day": 14,
+  "latest_day": 15,
   "lessons": [
     {
       "day": 1,
@@ -98,6 +98,13 @@
       "subtitle": "Tangan Kiri Pegang Kerja (工) vs Tangan Kanan Suap Mulut (口) vs Atap Tebing Batu",
       "level": "HSK 2",
       "file": "lessons/day-14.json"
+    },
+    {
+      "day": 15,
+      "title": "几 vs 儿 vs 九",
+      "subtitle": "Meja Kecil Beberapa vs Dua Kaki Anak vs Garis Tembus Sembilan",
+      "level": "HSK 2",
+      "file": "lessons/day-15.json"
     }
   ]
 }
