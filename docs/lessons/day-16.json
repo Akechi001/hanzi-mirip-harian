@@ -1,0 +1,122 @@
+{
+  "day": 16,
+  "date": "2026-12-20",
+  "level": "HSK 2",
+  "title": "了 vs 子 vs 字",
+  "subtitle": "Selesai Tanpa Tangan vs Anak Merentang Tangan vs Huruf di Bawah Atap",
+  "hook": "Ketiganya dibangun di atas kerangka tubuh yang persis sama! Bedanya gampang banget dilihat: 了 berdiri polos tanpa garis lengan, 子 punya satu garis horizontal seperti anak yang merentangkan kedua tangan, dan 字 menaruh anak itu di bawah atap 宀 untuk melambangkan huruf dan tulisan.",
+  "review": {
+    "is_warmup": false,
+    "context_note": "Review Hari #15 (几 vs 儿 vs 九): Ingat apakah atapnya datar menutup, terbuka polos di atas, atau garis miringnya menembus ke atas!",
+    "question": "Saat bertanya kepada teman di jalan, kalimat '现在___点？' (xiànzài jǐ diǎn: sekarang jam berapa?) sangat sering dipakai. Huruf mana yang tepat mengisi bagian kosong?",
+    "options": [
+      {
+        "char": "儿",
+        "hint": "2 goresan terbuka polos di bagian atas tanpa atap penutup",
+        "is_correct": false,
+        "feedback": "Kurang tepat! 儿 (ér) berarti anak atau akhiran kata benda—bagian atasnya terbuka lebar tanpa atap penutup."
+      },
+      {
+        "char": "九",
+        "hint": "Garis miring menembus atap ke atas untuk angka 9",
+        "is_correct": false,
+        "feedback": "Kurang tepat! 九 (jiǔ) berarti sembilan—garis miringnya menembus ke atas melewati bahu garis datar."
+      },
+      {
+        "char": "几",
+        "hint": "2 goresan dengan atap datar menutup di atas seperti meja kecil",
+        "is_correct": true,
+        "feedback": "Tepat sekali! 几点 (jǐ diǎn) berarti jam berapa—memakai 几 (jǐ) yang beratap datar tertutup di atas!"
+      }
+    ]
+  },
+  "characters": [
+    {
+      "char": "了",
+      "pinyin": "le",
+      "meaning": "Sudah / Partikel Perubahan",
+      "key_feature": "2 Goresan • Polos Tanpa Garis Tangan Melintang",
+      "stroke_diff": "2 goresan: garis datar-tekuk (乛) di kepala, lalu garis tegak melengkung berkait (亅) ke bawah—polos tanpa garis melintang.",
+      "mnemonic": "Bayangkan bayi yang dibedong rapi tanpa tangan terentang—tanda sesuatu sudah BERES atau SELESAI! Karena polos tanpa lengan, goresannya paling sedikit.",
+      "examples": [
+        { "word": "好了", "pinyin": "hǎole", "meaning": "sudah selesai / baiklah" },
+        { "word": "来了", "pinyin": "láile", "meaning": "sudah datang" }
+      ],
+      "accent": "#2563eb"
+    },
+    {
+      "char": "子",
+      "pinyin": "zǐ",
+      "meaning": "Anak / Akhiran Kata Benda",
+      "key_feature": "3 Goresan • Ditambah Satu Garis Lengan Melintang",
+      "stroke_diff": "3 goresan: kerangkanya persis seperti 了, lalu dipotong satu garis mendatar panjang (一) di tengah sebagai dua lengan.",
+      "mnemonic": "Dari bentuk 了, tambahkan satu garis mendatar di tengah seperti ANAK kecil yang merentangkan kedua tangannya lebar-lebar minta digendong!",
+      "examples": [
+        { "word": "孩子", "pinyin": "háizi", "meaning": "anak-anak" },
+        { "word": "儿子", "pinyin": "érzi", "meaning": "anak laki-laki" }
+      ],
+      "accent": "#d97706"
+    },
+    {
+      "char": "字",
+      "pinyin": "zì",
+      "meaning": "Huruf / Aksara / Karakter Hanzi",
+      "key_feature": "6 Goresan • Atap 宀 Menaungi 子 di Dalamnya",
+      "stroke_diff": "6 goresan: tiga goresan membentuk atap rumah (宀) di bagian atas, lalu di bawahnya tertulis huruf 子 yang lengkap dengan garis lengan.",
+      "mnemonic": "Taruh seorang anak (子) belajar dengan tenang di bawah atap rumah (宀)—di sanalah ia berlatih menulis HURUF dan aksara!",
+      "examples": [
+        { "word": "汉字", "pinyin": "Hànzì", "meaning": "karakter Hanzi" },
+        { "word": "名字", "pinyin": "míngzi", "meaning": "nama" }
+      ],
+      "accent": "#059669"
+    }
+  ],
+  "deep_dive": {
+    "real_life_trap": [
+      "*了* punya dua bacaan penting: nada netral *le* untuk menyatakan sudah/perubahan (*吃了* chīle = sudah makan), dan nada 3 *liǎo* pada kata seperti *了解* (liǎojiě = memahami) atau *受不了* (shòubuliǎo = tidak tahan).",
+      "*子* juga sering berubah menjadi nada netral *zi* ketika menjadi akhiran kata benda sehari-hari, seperti *桌子* (zhuōzi = meja), *杯子* (bēizi = gelas), dan *包子* (bāozi = bakpao).",
+      "Hati-hati jangan tertukar menulis *孩子* (háizi = anak) atau *名字* (míngzi = nama) hanya karena bunyi akhirnya sama-sama *zi*—nama memakai *字* (huruf/aksara), sedangkan anak dan benda memakai *子*.",
+      "Jangan lupa garis mendatar pada *子* saat menulis cepat; jika garis tengahnya hilang, *子* langsung berubah menjadi *了* yang artinya berbeda jauh."
+    ],
+    "radical_unlock": [
+      "*好* (hǎo) — baik / bagus (gabungan *女* + *子*)",
+      "*学* (xué) — belajar (komponen *子* di bagian bawah)",
+      "*孙* (sūn) — cucu (*子* + *小*)",
+      "*写字* (xiězì) — menulis huruf / kaligrafi",
+      "*字典* (zìdiǎn) — kamus karakter"
+    ]
+  },
+  "golden_rule": "Polos tanpa garis lengan = 了 (le: sudah/selesai); ada satu garis lengan melintang = 子 (zǐ: anak/akhiran -zi); ada atap 宀 di atas 子 = 字 (zì: huruf/aksara).",
+  "usage_quiz": [
+    {
+      "id": 1,
+      "sentence_prefix": "我吃完午饭",
+      "sentence_suffix": "，现在去上班。",
+      "pinyin": "Wǒ chī wán wǔfàn ___, xiànzài qù shàngbān.",
+      "translation": "Saya sudah selesai makan siang, sekarang berangkat kerja.",
+      "choices": ["了", "子", "字"],
+      "answer": "了",
+      "explanation": "Partikel 了 (le) diletakkan setelah kata kerja 吃完 (chī wán) untuk menyatakan tindakan makan siang sudah selesai—bentuknya polos tanpa garis lengan."
+    },
+    {
+      "id": 2,
+      "sentence_prefix": "请问，你的名",
+      "sentence_suffix": "怎么写？",
+      "pinyin": "Qǐngwèn, nǐ de míng___ zěnme xiě?",
+      "translation": "Permisi, bagaimana cara menulis namamu?",
+      "choices": ["了", "子", "字"],
+      "answer": "字",
+      "explanation": "名字 (míngzi) berarti nama—memakai 字 (zì) yang memiliki atap 宀 di atas 子 karena nama terdiri dari huruf/aksara."
+    },
+    {
+      "id": 3,
+      "sentence_prefix": "桌",
+      "sentence_suffix": "上面有一杯热茶。",
+      "pinyin": "Zhuō___ shàngmiàn yǒu yī bēi rè chá.",
+      "translation": "Di atas meja ada secangkir teh panas.",
+      "choices": ["了", "子", "字"],
+      "answer": "子",
+      "explanation": "桌子 (zhuōzi) berarti meja—memakai akhiran kata benda 子 (zi) yang punya satu garis mendatar melintang seperti lengan."
+    }
+  ]
+}

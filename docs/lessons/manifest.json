@@ -1,5 +1,5 @@
 {
-  "latest_day": 15,
+  "latest_day": 16,
   "lessons": [
     {
       "day": 1,
@@ -105,6 +105,13 @@
       "subtitle": "Meja Kecil Beberapa vs Dua Kaki Anak vs Garis Tembus Sembilan",
       "level": "HSK 2",
       "file": "lessons/day-15.json"
+    },
+    {
+      "day": 16,
+      "title": "了 vs 子 vs 字",
+      "subtitle": "Selesai Tanpa Tangan vs Anak Merentang Tangan vs Huruf di Bawah Atap",
+      "level": "HSK 2",
+      "file": "lessons/day-16.json"
     }
   ]
 }
