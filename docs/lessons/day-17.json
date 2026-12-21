@@ -1,0 +1,135 @@
+{
+  "day": 17,
+  "date": "2026-12-21",
+  "level": "HSK 2",
+  "title": "田 vs 由 vs 甲 vs 申",
+  "subtitle": "Sawah Rapi vs Tunas Naik vs Akar Turun vs Tembus Atas-Bawah",
+  "hook": "Keempat huruf ini sama-sama berawal dari kotak sawah 5 goresan! Bedanya tinggal melihat ke mana garis tengahnya menonjol keluar: rata tertutup, mencuat ke atas, turun ke bawah, atau tembus keduanya.",
+  "review": {
+    "is_warmup": false,
+    "context_note": "Review Hari #16 (了 vs 子 vs 字): Ingat apakah bentuknya polos tanpa lengan, punya garis lengan melintang, atau berteduh di bawah atap 宀!",
+    "question": "Saat baru mulai belajar bahasa Mandarin, kita berlatih menulis '汉___' (Hànzì: karakter Mandarin). Huruf mana yang tepat untuk mengisi bagian kosong?",
+    "options": [
+      {
+        "char": "了",
+        "hint": "2 goresan polos tanpa garis lengan melintang",
+        "is_correct": false,
+        "feedback": "Kurang tepat! 了 (le) adalah partikel penanda sudah/selesai dan bentuknya polos 2 goresan tanpa garis melintang."
+      },
+      {
+        "char": "字",
+        "hint": "Atap 宀 menaungi 子 di bagian bawah",
+        "is_correct": true,
+        "feedback": "Tepat sekali! 汉字 (Hànzì) berarti karakter Hanzi—memakai 字 (zì) yang memiliki atap 宀 di atas 子!"
+      },
+      {
+        "char": "子",
+        "hint": "3 goresan dengan satu garis lengan melintang tanpa atap",
+        "is_correct": false,
+        "feedback": "Kurang tepat! 子 (zǐ) berarti anak atau akhiran kata benda dan tidak memiliki atap 宀 di atasnya."
+      }
+    ]
+  },
+  "characters": [
+    {
+      "char": "田",
+      "pinyin": "tián",
+      "meaning": "Sawah / Ladang",
+      "key_feature": "5 Goresan • Kotak Tertutup Rapi Tanpa Tangkai Menonjol",
+      "stroke_diff": "5 goresan: kotak luar tertutup rapat berisi tanda silang (+) di dalam—ujung garis tengah tidak menembus keluar.",
+      "mnemonic": "Lihatlah petak SAWAH dari atas: empat petak rapi dibatasi pematang tanpa ada batang yang mencuat keluar.",
+      "examples": [
+        { "word": "田地", "pinyin": "tiándì", "meaning": "lahan pertanian / ladang" },
+        { "word": "农田", "pinyin": "nóngtián", "meaning": "sawah pertanian" }
+      ],
+      "accent": "#2563eb"
+    },
+    {
+      "char": "由",
+      "pinyin": "yóu",
+      "meaning": "Dari / Alasan / Bebas",
+      "key_feature": "5 Goresan • Tangkai Tengah Menonjol KE ATAS Saja",
+      "stroke_diff": "5 goresan: kotak sawah dengan garis tengah vertikal yang mencuat keluar ke atas melewati atap kotak.",
+      "mnemonic": "Seperti tunas yang tumbuh mencuat KE ATAS dari tanah sawah—menjadi ASAL atau alasan sesuatu berkembang.",
+      "examples": [
+        { "word": "理由", "pinyin": "lǐyóu", "meaning": "alasan" },
+        { "word": "自由", "pinyin": "zìyóu", "meaning": "bebas / kebebasan" }
+      ],
+      "accent": "#d97706"
+    },
+    {
+      "char": "甲",
+      "pinyin": "jiǎ",
+      "meaning": "Pertama / Cangkang / Kuku",
+      "key_feature": "5 Goresan • Tangkai Tengah Menonjol KE BAWAH Saja",
+      "stroke_diff": "5 goresan: kotak atas terbelah garis silang, lalu garis vertikalnya memanjang lurus keluar ke bagian bawah kotak.",
+      "mnemonic": "Seperti akar yang menghunjam lurus KE BAWAH, atau ekor cangkang pelindung yang jadi urutan PERTAMA.",
+      "examples": [
+        { "word": "指甲", "pinyin": "zhǐjia", "meaning": "kuku jari" },
+        { "word": "甲方", "pinyin": "jiǎfāng", "meaning": "pihak pertama (kontrak)" }
+      ],
+      "accent": "#059669"
+    },
+    {
+      "char": "申",
+      "pinyin": "shēn",
+      "meaning": "Mengajukan / Menyatakan",
+      "key_feature": "5 Goresan • Garis Tengah Tembus KE ATAS & KE BAWAH",
+      "stroke_diff": "5 goresan: kotak bersekat mendatar di tengah, dengan satu garis tegak lurus menembus atap atas dan dasar bawah sekaligus.",
+      "mnemonic": "Seperti tulang punggung tegak yang memanjang KE ATAS DAN KE BAWAH—lurus dan tegas saat mengajukan permohonan.",
+      "examples": [
+        { "word": "申请", "pinyin": "shēnqǐng", "meaning": "mengajukan / melamar" },
+        { "word": "申诉", "pinyin": "shēnsù", "meaning": "mengajukan banding / keluhan" }
+      ],
+      "accent": "#7c3aed"
+    }
+  ],
+  "deep_dive": {
+    "real_life_trap": [
+      "Jangan tertukar *理由* (lǐyóu = alasan) dan *由于* (yóuyú = dikarenakan)—keduanya memakai *由* yang tangkainya naik ke atas, bukan *申* atau *甲*.",
+      "Saat mendaftar beasiswa, visa, atau lowongan kerja, kata wajibnya adalah *申请* (shēnqǐng = mengajukan/melamar) dengan *申* yang tembus atas-bawah.",
+      "Dalam keseharian maupun dokumen resmi, *指甲* (zhǐjia = kuku) dan *甲方* (jiǎfāng = pihak pertama kontrak) memakai *甲* yang kakinya memanjang ke bawah.",
+      "Keempat huruf ini sama-sama punya 5 goresan—saat membaca cepat di HP, cukup cek ujung garis tengahnya: rata, ke atas, ke bawah, atau tembus dua arah."
+    ],
+    "radical_unlock": [
+      "*油* (yóu) — minyak / bensin (*加油* jiāyóu = semangat!)",
+      "*邮* (yóu) — pos / surat (*邮局* yóujú = kantor pos)",
+      "*男* (nán) — laki-laki (gabungan sawah *田* + tenaga *力*)",
+      "*思* (sī) — berpikir (*意思* yìsi = arti / maksud)",
+      "*神* (shén) — dewa / semangat (*精神* jīngshén = bugar)"
+    ]
+  },
+  "golden_rule": "Tertutup rapat tanpa tangkai = 田 (tián: sawah); tangkai naik ke atas = 由 (yóu: alasan/dari); tangkai turun ke bawah = 甲 (jiǎ: pertama/kuku); tangkai tembus atas-bawah = 申 (shēn: mengajukan).",
+  "usage_quiz": [
+    {
+      "id": 1,
+      "sentence_prefix": "他正在",
+      "sentence_suffix": "请去中国留学的奖学金。",
+      "pinyin": "Tā zhèngzài ___qǐng qù Zhōngguó liúxué de jiǎngxuéjīn.",
+      "translation": "Dia sedang mengajukan beasiswa untuk kuliah di Tiongkok.",
+      "choices": ["田", "由", "甲", "申"],
+      "answer": "申",
+      "explanation": "申请 (shēnqǐng) berarti mengajukan atau mendaftar—memakai 申 (shēn) yang garis tengahnya menembus ke atas dan ke bawah."
+    },
+    {
+      "id": 2,
+      "sentence_prefix": "你不去参加聚会，有什么理",
+      "sentence_suffix": "吗？",
+      "pinyin": "Nǐ bù qù cānjiā jùhuì, yǒu shénme lǐ___ ma?",
+      "translation": "Kamu tidak ikut menghadiri pesta, apakah ada alasannya?",
+      "choices": ["田", "由", "甲", "申"],
+      "answer": "由",
+      "explanation": "理由 (lǐyóu) berarti alasan—memakai 由 (yóu) yang tangkai tengahnya hanya mencuat ke atas."
+    },
+    {
+      "id": 3,
+      "sentence_prefix": "我的指",
+      "sentence_suffix": "太长了，得剪一下。",
+      "pinyin": "Wǒ de zhǐ___ tài cháng le, děi jiǎn yīxià.",
+      "translation": "Kuku jariku sudah terlalu panjang, harus dipotong sebentar.",
+      "choices": ["田", "由", "甲", "申"],
+      "answer": "甲",
+      "explanation": "指甲 (zhǐjia) berarti kuku jari—memakai 甲 (jiǎ) yang garis tengahnya memanjang turun ke bawah."
+    }
+  ]
+}

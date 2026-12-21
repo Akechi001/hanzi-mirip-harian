@@ -1,5 +1,5 @@
 {
-  "latest_day": 16,
+  "latest_day": 17,
   "lessons": [
     {
       "day": 1,
@@ -112,6 +112,13 @@
       "subtitle": "Selesai Tanpa Tangan vs Anak Merentang Tangan vs Huruf di Bawah Atap",
       "level": "HSK 2",
       "file": "lessons/day-16.json"
+    },
+    {
+      "day": 17,
+      "title": "田 vs 由 vs 甲 vs 申",
+      "subtitle": "Sawah Rapi vs Tunas Naik vs Akar Turun vs Tembus Atas-Bawah",
+      "level": "HSK 2",
+      "file": "lessons/day-17.json"
     }
   ]
 }
