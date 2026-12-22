@@ -1,5 +1,5 @@
 {
-  "latest_day": 17,
+  "latest_day": 18,
   "lessons": [
     {
       "day": 1,
@@ -119,6 +119,13 @@
       "subtitle": "Sawah Rapi vs Tunas Naik vs Akar Turun vs Tembus Atas-Bawah",
       "level": "HSK 2",
       "file": "lessons/day-17.json"
+    },
+    {
+      "day": 18,
+      "title": "东 vs 车 vs 乐",
+      "subtitle": "Atap Datar Bertitik vs Poros Mobil Polos vs Topi Miring Gembira",
+      "level": "HSK 2",
+      "file": "lessons/day-18.json"
     }
   ]
 }

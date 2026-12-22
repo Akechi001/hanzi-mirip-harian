@@ -1,0 +1,128 @@
+{
+  "day": 18,
+  "date": "2026-12-22",
+  "level": "HSK 2",
+  "title": "东 vs 车 vs 乐",
+  "subtitle": "Atap Datar Bertitik vs Poros Mobil Polos vs Topi Miring Gembira",
+  "hook": "Sekilas ketiga huruf ini sama-sama punya tekukan khas di bagian tengah! Cukup intip atap dan kakinya: satu beratap datar dengan dua titik kaki (5 goresan), satu berporos lurus tanpa titik (4 goresan), dan satu bertopi miring dengan dua titik kaki (5 goresan).",
+  "review": {
+    "is_warmup": false,
+    "context_note": "Review Hari #17 (田 vs 由 vs 甲 vs 申): Ingat apakah kotak sawahnya tertutup rapi, mencuat ke atas, turun ke bawah, atau tembus atas-bawah!",
+    "question": "Saat ingin mendaftar beasiswa atau visa, kita harus mengisi formulir '___请' (shēnqǐng: mengajukan). Huruf mana yang tepat mengisi bagian kosong?",
+    "options": [
+      {
+        "char": "田",
+        "hint": "5 goresan kotak tertutup rapi tanpa tangkai menonjol",
+        "is_correct": false,
+        "feedback": "Kurang tepat! 田 (tián) berarti sawah atau ladang dengan kotak luar yang tertutup rapat tanpa garis menembus keluar."
+      },
+      {
+        "char": "甲",
+        "hint": "Tangkai tengah memanjang turun ke bawah saja",
+        "is_correct": false,
+        "feedback": "Kurang tepat! 甲 (jiǎ) berarti pertama atau kuku/cangkang dengan tangkai tengah yang hanya turun ke bawah."
+      },
+      {
+        "char": "申",
+        "hint": "Garis tengah tegak tembus ke atas dan ke bawah sekaligus",
+        "is_correct": true,
+        "feedback": "Tepat sekali! 申请 (shēnqǐng) berarti mengajukan atau melamar—memakai 申 (shēn) yang garis tengahnya menembus ke atas dan ke bawah!"
+      },
+      {
+        "char": "由",
+        "hint": "Tangkai tengah mencuat keluar ke atas saja",
+        "is_correct": false,
+        "feedback": "Kurang tepat! 由 (yóu) berarti alasan atau dari dengan tangkai tengah yang hanya mencuat ke atas."
+      }
+    ]
+  },
+  "characters": [
+    {
+      "char": "东",
+      "pinyin": "dōng",
+      "meaning": "Timur / Benda (Barang)",
+      "key_feature": "5 Goresan • Atap Datar + Dua Titik Kaki Kiri-Kanan",
+      "stroke_diff": "5 goresan: diawali garis datar (一) di puncak, tekukan miring (𠃋), kait tegak di tengah (亅), lalu dua titik penyeimbang di kiri dan kanan bawah.",
+      "mnemonic": "Bayangkan matahari terbit di TIMUR: ada garis cakrawala datar di atas dan sepasang titik kaki kiri-kanan menopang beban benda!",
+      "examples": [
+        { "word": "东西", "pinyin": "dōngxi", "meaning": "barang / benda" },
+        { "word": "东边", "pinyin": "dōngbiān", "meaning": "sebelah timur" }
+      ],
+      "accent": "#2563eb"
+    },
+    {
+      "char": "车",
+      "pinyin": "chē",
+      "meaning": "Kendaraan / Mobil / Kereta",
+      "key_feature": "4 Goresan • Dua Garis Datar + Poros Tegak Tanpa Titik",
+      "stroke_diff": "4 goresan: punya DUA garis datar (一) mengapit tekukan (𠃋), ditusuk satu poros tegak lurus (丨) tanpa kait dan tanpa titik samping.",
+      "mnemonic": "Lihat kerangka KENDARAAN dari samping: badan mobil dengan dua garis datar dan satu tiang poros roda tegak lurus di tengah—tanpa kaki titik!",
+      "examples": [
+        { "word": "汽车", "pinyin": "qìchē", "meaning": "mobil" },
+        { "word": "火车", "pinyin": "huǒchē", "meaning": "kereta api" }
+      ],
+      "accent": "#d97706"
+    },
+    {
+      "char": "乐",
+      "pinyin": "lè / yuè",
+      "meaning": "Gembira / Musik",
+      "key_feature": "5 Goresan • Topi Miring (丿) + Dua Titik Kaki",
+      "stroke_diff": "5 goresan: bagian bawah mirip 东 (kait tengah 亅 dan dua titik kaki), tetapi atap paling atasnya MIRING ke kiri (丿), bukan garis datar (一).",
+      "mnemonic": "Seperti orang menari ceria dengan topi miring (丿) di kepala dan dua kaki melompat (titik kiri-kanan)—lambang GEMBIRA sekaligus MUSIK!",
+      "examples": [
+        { "word": "快乐", "pinyin": "kuàilè", "meaning": "bahagia / gembira" },
+        { "word": "音乐", "pinyin": "yīnyuè", "meaning": "musik" }
+      ],
+      "accent": "#059669"
+    }
+  ],
+  "deep_dive": {
+    "real_life_trap": [
+      "*东西* (dōngxi) punya dua makna berbeda tergantung nada: nada netral *dōngxi* berarti *barang/benda*, sedangkan nada penuh *dōngxī* berarti *arah timur dan barat*.",
+      "Jangan tertukar *车* (chē = kendaraan) dengan *东* (dōng = timur): *车* hanya 4 goresan dan memakai dua garis datar tanpa titik di kiri-kanan.",
+      "*乐* adalah huruf multi-baca (*多音字*): dibaca *lè* untuk arti gembira (*快乐* kuàilè, *可乐* kělè = minuman cola), tetapi dibaca *yuè* untuk musik (*音乐* yīnyuè).",
+      "Saat bepergian di Tiongkok, huruf *车* wajib dikenali pada papan petunjuk *出租车* (chūzūchē = taksi) dan *自行车* (zìxíngchē = sepeda)."
+    ],
+    "radical_unlock": [
+      "*冻* (dòng) — beku / membeku (*冷冻* lěngdòng)",
+      "*陈* (chén) — marga Chen / lama",
+      "*库* (kù) — gudang / garasi (*车库* chēkù)",
+      "*连* (lián) — menyambung / bahkan (*连忙* liánmáng)",
+      "*轻* (qīng) — ringan (*年轻* niánqīng = muda)"
+    ]
+  },
+  "golden_rule": "Atap datar + dua titik kaki = 东 (dōng: timur); dua garis datar + poros lurus tanpa titik = 车 (chē: kendaraan); topi miring + dua titik kaki = 乐 (lè/yuè: gembira/musik).",
+  "usage_quiz": [
+    {
+      "id": 1,
+      "sentence_prefix": "我在超市买了很多",
+      "sentence_suffix": "西。",
+      "pinyin": "Wǒ zài chāoshì mǎile hěnduō ___xi.",
+      "translation": "Saya membeli banyak barang di supermarket.",
+      "choices": ["东", "车", "乐"],
+      "answer": "东",
+      "explanation": "东西 (dōngxi) berarti barang atau benda—memakai 东 (dōng) yang memiliki atap datar dan dua titik kaki di kiri-kanan."
+    },
+    {
+      "id": 2,
+      "sentence_prefix": "他每天早上坐火",
+      "sentence_suffix": "去另一个城市上班。",
+      "pinyin": "Tā měitiān zǎoshang zuò huǒ___ qù lìng yīgè chéngshì shàngbān.",
+      "translation": "Setiap pagi dia naik kereta api pergi bekerja ke kota lain.",
+      "choices": ["东", "车", "乐"],
+      "answer": "车",
+      "explanation": "火车 (huǒchē) berarti kereta api—memakai 车 (chē) yang memiliki dua garis datar dan satu poros tegak lurus tanpa titik."
+    },
+    {
+      "id": 3,
+      "sentence_prefix": "祝你生日快",
+      "sentence_suffix": "，天天开心！",
+      "pinyin": "Zhù nǐ shēngrì kuài___, tiāntiān kāixīn!",
+      "translation": "Selamat ulang tahun, semoga bahagia setiap hari!",
+      "choices": ["东", "车", "乐"],
+      "answer": "乐",
+      "explanation": "快乐 (kuàilè) berarti bahagia atau gembira—memakai 乐 (lè) yang bertopi miring ke kiri di bagian atas."
+    }
+  ]
+}
