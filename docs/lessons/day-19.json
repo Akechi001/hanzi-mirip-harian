@@ -1,0 +1,122 @@
+{
+  "day": 19,
+  "date": "2026-12-23",
+  "level": "HSK 2",
+  "title": "住 vs 往 vs 注",
+  "subtitle": "Orang Menetap Tinggal vs Melangkah Menuju vs Air Tertuang Fokus",
+  "hook": "Ketiganya berbagi komponen kanan 主 (zhǔ) yang persis sama! Cukup lirik radikal di sisi kiri: radikal orang (亻) berarti tinggal menetap, radikal langkah ganda (彳) berarti melangkah menuju arah, dan tiga tetes air (氵) berarti tertuang fokus atau memperhatikan.",
+  "review": {
+    "is_warmup": false,
+    "context_note": "Review Hari #18 (东 vs 车 vs 乐): Ingat apakah atapnya datar bertitik, berporos lurus tanpa titik, atau bertopi miring bertitik!",
+    "question": "Saat berulang tahun, kita sering mengucapkan '生日快___' (shēngrì kuàilè: selamat ulang tahun). Huruf mana yang tepat mengisi bagian kosong?",
+    "options": [
+      {
+        "char": "东",
+        "hint": "Atap datar dengan dua titik kaki di kiri-kanan",
+        "is_correct": false,
+        "feedback": "Kurang tepat! 东 (dōng) berarti timur atau barang dan memakai atap garis datar di puncak."
+      },
+      {
+        "char": "乐",
+        "hint": "Topi miring ke kiri (丿) di puncak + dua titik kaki",
+        "is_correct": true,
+        "feedback": "Tepat sekali! 快乐 (kuàilè) berarti gembira—memakai 乐 (lè) yang bertopi miring ke kiri dan dua titik kaki!"
+      },
+      {
+        "char": "车",
+        "hint": "4 goresan dua garis datar + poros lurus tanpa titik",
+        "is_correct": false,
+        "feedback": "Kurang tepat! 车 (chē) berarti kendaraan dan ditulis tanpa titik di kiri-kanan."
+      }
+    ]
+  },
+  "characters": [
+    {
+      "char": "住",
+      "pinyin": "zhù",
+      "meaning": "Tinggal / Menetap / Berhenti",
+      "key_feature": "7 Goresan • Radikal Orang (亻) + 主",
+      "stroke_diff": "7 goresan: sisi kiri memakai radikal orang berdiri (亻, 2 goresan), lalu sisi kanan memakai 主 (5 goresan).",
+      "mnemonic": "Ada ORANG (亻) bersama tuan rumah (主) di satu tempat—artinya TINGGAL atau menetap di rumah maupun kota tertentu!",
+      "examples": [
+        { "word": "住在", "pinyin": "zhù zài", "meaning": "tinggal di" },
+        { "word": "记住", "pinyin": "jìzhù", "meaning": "ingat baik-baik / hafal" }
+      ],
+      "accent": "#2563eb"
+    },
+    {
+      "char": "往",
+      "pinyin": "wǎng",
+      "meaning": "Menuju / Pergi ke / Ke arah",
+      "key_feature": "8 Goresan • Radikal Langkah Kaki (彳) + 主",
+      "stroke_diff": "8 goresan: sisi kiri memakai radikal langkah jalan (彳, 3 goresan: dua miring + satu tegak), lalu sisi kanan memakai 主 (5 goresan).",
+      "mnemonic": "Radikal 彳 melambangkan langkah kaki di jalan—melangkah MENUJU suatu arah atau pergi ke tujuan tertentu!",
+      "examples": [
+        { "word": "往前", "pinyin": "wǎng qián", "meaning": "maju ke depan" },
+        { "word": "往往", "pinyin": "wǎngwǎng", "meaning": "sering kali / biasanya" }
+      ],
+      "accent": "#d97706"
+    },
+    {
+      "char": "注",
+      "pinyin": "zhù",
+      "meaning": "Memperhatikan / Menuang / Fokus",
+      "key_feature": "8 Goresan • Radikal Tiga Tetes Air (氵) + 主",
+      "stroke_diff": "8 goresan: sisi kiri memakai radikal tiga tetes air (氵, 3 goresan), lalu sisi kanan memakai 主 (5 goresan).",
+      "mnemonic": "Tiga tetes AIR (氵) dituangkan ke satu titik fokus—dari menuang air menjadi arti MEMPERHATIKAN atau mencatat dengan fokus!",
+      "examples": [
+        { "word": "注意", "pinyin": "zhùyì", "meaning": "memperhatikan / hati-hati" },
+        { "word": "关注", "pinyin": "guānzhù", "meaning": "mengikuti / menaruh perhatian" }
+      ],
+      "accent": "#059669"
+    }
+  ],
+  "deep_dive": {
+    "real_life_trap": [
+      "*住* (zhù) dan *注* (zhù) punya bunyi dan nada yang persis sama! Cek konteks kalimat: soal tempat tinggal pakai *住* (*住在* zhù zài), soal fokus atau peringatan pakai *注* (*注意* zhùyì).",
+      "Jangan tertukar radikal *亻* (1 goresan miring) pada *住* dengan *彳* (2 goresan miring = langkah jalan) pada *往* (wǎng = menuju arah).",
+      "*住* juga sering menempel di belakang kata kerja sebagai pelengkap hasil yang berarti *menahan/tetap*: misalnya *记住* (jìzhù = ingat baik-baik) dan *停住* (tíngzhù = berhenti).",
+      "*往* (wǎng) dipakai untuk arah (*往左走* wǎng zuǒ zǒu = jalan ke kiri), sedangkan *往往* (wǎngwǎng) berarti *sering kali* untuk kebiasaan berulang."
+    ],
+    "radical_unlock": [
+      "*主* (zhǔ) — tuan rumah / utama (*主要* zhǔyào)",
+      "*柱* (zhù) — tiang / pilar kayu (*柱子* zhùzi)",
+      "*驻* (zhù) — ditempatkan / berjaga (*驻扎* zhùzhā)",
+      "*向* (xiàng) — arah / menghadap (*方向* fāngxiàng)",
+      "*流* (liú) — mengalir (sama-sama beradikal air *氵*)"
+    ]
+  },
+  "golden_rule": "Sisi kiri orang (亻) = 住 (zhù: tinggal/menetap); langkah kaki (彳) = 往 (wǎng: menuju arah); tiga tetes air (氵) = 注 (zhù: memperhatikan/menuang).",
+  "usage_quiz": [
+    {
+      "id": 1,
+      "sentence_prefix": "请大家",
+      "sentence_suffix": "意安全，过马路要看车。",
+      "pinyin": "Qǐng dàjiā ___yì ānquán, guò mǎlù yào kàn chē.",
+      "translation": "Harap semuanya memperhatikan keselamatan, saat menyeberang jalan harus melihat kendaraan.",
+      "choices": ["住", "往", "注"],
+      "answer": "注",
+      "explanation": "注意 (zhùyì) berarti memperhatikan atau berhati-hati—memakai 注 (zhù) yang memiliki radikal tiga tetes air (氵) di kiri."
+    },
+    {
+      "id": 2,
+      "sentence_prefix": "我朋友现在",
+      "sentence_suffix": "在学校附近。",
+      "pinyin": "Wǒ péngyou xiànzài ___ zài xuéxiào fùjìn.",
+      "translation": "Teman saya sekarang tinggal di dekat sekolah.",
+      "choices": ["住", "往", "注"],
+      "answer": "住",
+      "explanation": "住在 (zhù zài) berarti tinggal atau menetap di suatu tempat—memakai 住 (zhù) yang memiliki radikal orang (亻) di sebelah kiri."
+    },
+    {
+      "id": 3,
+      "sentence_prefix": "一直",
+      "sentence_suffix": "前走，前面就是地铁站。",
+      "pinyin": "Yīzhí ___ qián zǒu, qiánmiàn jiùshì dìtiězhàn.",
+      "translation": "Jalan terus ke depan, di depan itulah stasiun kereta bawah tanah.",
+      "choices": ["住", "往", "注"],
+      "answer": "往",
+      "explanation": "往前走 (wǎng qián zǒu) berarti berjalan menuju ke depan—memakai 往 (wǎng) yang memiliki radikal langkah kaki (彳) di kiri."
+    }
+  ]
+}

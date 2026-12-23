@@ -1,5 +1,5 @@
 {
-  "latest_day": 18,
+  "latest_day": 19,
   "lessons": [
     {
       "day": 1,
@@ -126,6 +126,13 @@
       "subtitle": "Atap Datar Bertitik vs Poros Mobil Polos vs Topi Miring Gembira",
       "level": "HSK 2",
       "file": "lessons/day-18.json"
+    },
+    {
+      "day": 19,
+      "title": "住 vs 往 vs 注",
+      "subtitle": "Orang Menetap Tinggal vs Melangkah Menuju vs Air Tertuang Fokus",
+      "level": "HSK 2",
+      "file": "lessons/day-19.json"
     }
   ]
 }
