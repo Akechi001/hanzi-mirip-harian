@@ -1,0 +1,122 @@
+{
+  "day": 20,
+  "date": "2026-12-24",
+  "level": "HSK 2",
+  "title": "找 vs 我 vs 钱",
+  "subtitle": "Tangan Mencari vs Diri Sendiri vs Logam Uang",
+  "hook": "Ketiganya sering muncul di percakapan harian HSK 1–2 dan sama-sama punya komponen miring berujung titik (戈)! Cukup cek bagian kirinya: ada radikal tangan (扌) untuk mencari, topi miring dengan satu garis datar panjang untuk saya, dan radikal logam (钅) untuk uang.",
+  "review": {
+    "is_warmup": false,
+    "context_note": "Review Hari #19 (住 vs 往 vs 注): Ingat radikal sisi kirinya—orang berdiri (亻), langkah kaki (彳), atau tiga tetes air (氵)!",
+    "question": "Di media sosial atau berita, tombol '关___' (guānzhù: ikuti / beri perhatian) sangat sering kita lihat. Huruf mana yang tepat mengisi bagian kosong?",
+    "options": [
+      {
+        "char": "住",
+        "hint": "Radikal orang berdiri (亻) di sisi kiri",
+        "is_correct": false,
+        "feedback": "Kurang tepat! 住 (zhù) berarti tinggal atau menetap dengan radikal orang berdiri (亻) di kiri."
+      },
+      {
+        "char": "往",
+        "hint": "Radikal langkah kaki ganda (彳) di sisi kiri",
+        "is_correct": false,
+        "feedback": "Kurang tepat! 往 (wǎng) berarti menuju arah dengan radikal langkah kaki (彳) di kiri."
+      },
+      {
+        "char": "注",
+        "hint": "Radikal tiga tetes air (氵) di sisi kiri",
+        "is_correct": true,
+        "feedback": "Tepat sekali! 关注 (guānzhù) berarti mengikuti atau menaruh perhatian—memakai 注 (zhù) yang memiliki radikal tiga tetes air (氵)!"
+      }
+    ]
+  },
+  "characters": [
+    {
+      "char": "找",
+      "pinyin": "zhǎo",
+      "meaning": "Mencari / Menemukan / Kembalian",
+      "key_feature": "7 Goresan • Radikal Tangan (扌) + 戈",
+      "stroke_diff": "7 goresan: sisi kiri memakai radikal tangan (扌, 3 goresan) terpisah, lalu sisi kanan memakai komponen tombak 戈 (4 goresan).",
+      "mnemonic": "Pakai TANGAN (扌) untuk meraba dan MENCARI barang yang hilang—termasuk saat kasir menghitung uang kembalian!",
+      "examples": [
+        { "word": "找到", "pinyin": "zhǎodào", "meaning": "berhasil menemukan" },
+        { "word": "找钱", "pinyin": "zhǎoqián", "meaning": "memberi uang kembalian" }
+      ],
+      "accent": "#2563eb"
+    },
+    {
+      "char": "我",
+      "pinyin": "wǒ",
+      "meaning": "Saya / Aku",
+      "key_feature": "7 Goresan • Topi Miring (丿) + Satu Garis Datar Panjang",
+      "stroke_diff": "7 goresan: diawali topi miring kecil (丿) di kiri atas, lalu satu garis datar panjang menyambung penuh dari kiri ke kanan.",
+      "mnemonic": "Satu garis datar utuh yang menyatu dari kiri ke kanan melambangkan DIRI SENDIRI (SAYA) yang berdiri tegak!",
+      "examples": [
+        { "word": "我们", "pinyin": "wǒmen", "meaning": "kami / kita" },
+        { "word": "我的", "pinyin": "wǒ de", "meaning": "milik saya" }
+      ],
+      "accent": "#d97706"
+    },
+    {
+      "char": "钱",
+      "pinyin": "qián",
+      "meaning": "Uang / Biaya / Marga Qian",
+      "key_feature": "10 Goresan • Radikal Logam (钅) + 戋",
+      "stroke_diff": "10 goresan: sisi kiri memakai radikal logam (钅, 5 goresan), lalu sisi kanan memakai 戋 dengan dua garis datar bertumpuk (5 goresan).",
+      "mnemonic": "Koin UANG terbuat dari LOGAM (钅)—ditambah dua garis datar di kanan seperti tumpukan kepingan koin!",
+      "examples": [
+        { "word": "多少钱", "pinyin": "duōshao qián", "meaning": "berapa harganya?" },
+        { "word": "钱包", "pinyin": "qiánbāo", "meaning": "dompet" }
+      ],
+      "accent": "#059669"
+    }
+  ],
+  "deep_dive": {
+    "real_life_trap": [
+      "*找* (zhǎo) dan *我* (wǒ) sama-sama 7 goresan sehingga sering tertukar sekilas: *找* punya radikal tangan *扌* terpisah di kiri, sedangkan *我* menyambung dengan satu garis datar panjang.",
+      "Di kasir atau toko, *找钱* (zhǎoqián) bukan berarti mencari uang yang hilang, melainkan *memberi uang kembalian*.",
+      "*我* (wǒ) merujuk pada diri sendiri dan menjadi *我们* (wǒmen = kami/kita) saat jamak; jangan tertukar *钱* (qián = uang) dengan *浅* (qiǎn = dangkal, beradikal air *氵*).",
+      "Hati-hati komponen kanan *戈* (1 garis datar) pada *找* dengan *戋* (2 garis datar) pada *钱*—selalu hitung garis datarnya jika ragu!"
+    ],
+    "radical_unlock": [
+      "*找* (zhǎo) — mencari / kembalian (*找工作* = cari kerja)",
+      "*打* (dǎ) & *拿* (ná) — memukul / mengambil (sama-sama terkait tangan)",
+      "*钱* (qián) — uang (*花钱* = membelanjakan uang)",
+      "*铁* (tiě) & *银* (yín) — besi / perak (sama-sama beradikal logam *钅*)",
+      "*浅* (qiǎn) & *线* (xiàn) — dangkal (*氵*) / benang (*纟*), keluarga *戋*"
+    ]
+  },
+  "golden_rule": "Radikal tangan terpisah di kiri (扌) = 找 (zhǎo: mencari); topi miring dan satu garis datar menyambung = 我 (wǒ: saya); radikal logam (钅) di kiri = 钱 (qián: uang).",
+  "usage_quiz": [
+    {
+      "id": 1,
+      "sentence_prefix": "请问，这件衣服多少",
+      "sentence_suffix": "？",
+      "pinyin": "Qǐngwèn, zhè jiàn yīfu duōshao ___?",
+      "translation": "Permisi, baju ini harganya berapa?",
+      "choices": ["找", "我", "钱"],
+      "answer": "钱",
+      "explanation": "多少钱 (duōshao qián) adalah ungkapan standar untuk menanyakan harga—memakai 钱 (qián) yang memiliki radikal logam (钅) di sisi kiri."
+    },
+    {
+      "id": 2,
+      "sentence_prefix": "我的手机不见了，你能帮我",
+      "sentence_suffix": "一下吗？",
+      "pinyin": "Wǒ de shǒujī bùjiàn le, nǐ néng bāng wǒ ___ yīxià ma?",
+      "translation": "Ponsel saya hilang, bisakah kamu bantu saya mencarinya sebentar?",
+      "choices": ["找", "我", "钱"],
+      "answer": "找",
+      "explanation": "找 (zhǎo) berarti mencari—memiliki radikal tangan (扌) di sisi kiri karena kita mencari menggunakan tangan."
+    },
+    {
+      "id": 3,
+      "sentence_prefix": "明天周末，",
+      "sentence_suffix": "和朋友一起去爬山。",
+      "pinyin": "Míngtiān zhōumò, ___ hé péngyou yīqǐ qù páshān.",
+      "translation": "Besok akhir pekan, saya dan teman pergi mendaki gunung bersama.",
+      "choices": ["找", "我", "钱"],
+      "answer": "我",
+      "explanation": "我 (wǒ) berarti saya/aku—memiliki topi miring kecil (丿) dan satu garis datar panjang yang menyambung dari kiri ke kanan."
+    }
+  ]
+}

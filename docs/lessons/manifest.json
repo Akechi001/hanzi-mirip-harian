@@ -1,5 +1,5 @@
 {
-  "latest_day": 19,
+  "latest_day": 20,
   "lessons": [
     {
       "day": 1,
@@ -133,6 +133,13 @@
       "subtitle": "Orang Menetap Tinggal vs Melangkah Menuju vs Air Tertuang Fokus",
       "level": "HSK 2",
       "file": "lessons/day-19.json"
+    },
+    {
+      "day": 20,
+      "title": "找 vs 我 vs 钱",
+      "subtitle": "Tangan Mencari vs Diri Sendiri vs Logam Uang",
+      "level": "HSK 2",
+      "file": "lessons/day-20.json"
     }
   ]
 }
