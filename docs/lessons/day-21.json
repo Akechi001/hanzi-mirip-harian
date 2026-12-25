@@ -1,0 +1,109 @@
+{
+  "day": 21,
+  "date": "2026-12-25",
+  "level": "HSK 2",
+  "title": "喝 vs 渴",
+  "subtitle": "Minum Pakai Mulut (口) vs Haus Butuh Air (氵)",
+  "hook": "Dua huruf HSK 2 ini punya sisi kanan yang persis sama dan sama-sama 12 goresan! Rahasia membedakannya ada di radikal sisi kiri: tindakan minum selalu memakai mulut (口), sedangkan rasa haus muncul karena tubuh butuh air (氵).",
+  "review": {
+    "is_warmup": false,
+    "context_note": "Review Hari #20 (找 vs 我 vs 钱): Ingat sisi kirinya—radikal tangan (扌), topi miring dengan satu garis datar panjang, atau radikal logam (钅)!",
+    "question": "Saat teman sedang sibuk '___工作' (zhǎo gōngzuò: mencari pekerjaan), huruf mana yang tepat mengisi bagian kosong?",
+    "options": [
+      {
+        "char": "我",
+        "hint": "Topi miring (丿) + satu garis datar menyambung",
+        "is_correct": false,
+        "feedback": "Kurang tepat! 我 (wǒ) berarti saya atau aku dengan topi miring dan satu garis datar panjang menyambung."
+      },
+      {
+        "char": "找",
+        "hint": "Radikal tangan terpisah (扌) di sisi kiri",
+        "is_correct": true,
+        "feedback": "Tepat sekali! 找工作 (zhǎo gōngzuò) berarti mencari pekerjaan—memakai 找 (zhǎo) yang memiliki radikal tangan (扌) di sisi kiri!"
+      },
+      {
+        "char": "钱",
+        "hint": "Radikal logam (钅) di sisi kiri",
+        "is_correct": false,
+        "feedback": "Kurang tepat! 钱 (qián) berarti uang atau biaya dengan radikal logam (钅) di sisi kiri."
+      }
+    ]
+  },
+  "characters": [
+    {
+      "char": "喝",
+      "pinyin": "hē",
+      "meaning": "Minum",
+      "key_feature": "12 Goresan • Radikal Mulut (口) + 曷",
+      "stroke_diff": "12 goresan: sisi kiri memakai radikal mulut (口, 3 goresan), lalu sisi kanan memakai komponen 曷 (9 goresan).",
+      "mnemonic": "Saat MINUM air, teh, atau kopi, kita pasti memasukkan cairan lewat MULUT (口)!",
+      "examples": [
+        { "word": "喝水", "pinyin": "hē shuǐ", "meaning": "minum air" },
+        { "word": "喝茶", "pinyin": "hē chá", "meaning": "minum teh" }
+      ],
+      "accent": "#2563eb"
+    },
+    {
+      "char": "渴",
+      "pinyin": "kě",
+      "meaning": "Haus / Dahaga",
+      "key_feature": "12 Goresan • Radikal Tiga Tetes Air (氵) + 曷",
+      "stroke_diff": "12 goresan: sisi kiri memakai radikal tiga tetes air (氵, 3 goresan), lalu sisi kanan memakai komponen 曷 (9 goresan).",
+      "mnemonic": "Tenggorokan terasa HAUS karena tubuh kekurangan tiga tetes AIR (氵)!",
+      "examples": [
+        { "word": "口渴", "pinyin": "kǒukě", "meaning": "haus / dahaga" },
+        { "word": "解渴", "pinyin": "jiěkě", "meaning": "melegakan haus" }
+      ],
+      "accent": "#d97706"
+    }
+  ],
+  "deep_dive": {
+    "real_life_trap": [
+      "*喝* (hē) dan *渴* (kě) punya komponen kanan yang identik (*曷*) dan sama-sama 12 goresan, tetapi beda radikal kiri sekaligus beda nada baca dan maknanya.",
+      "Dalam obrolan harian, orang jarang hanya bilang '*我渴*' — bentuk yang alami adalah '*我口渴了*' (wǒ kǒukě le) atau '*我好渴*' (wǒ hǎo kě = aku haus sekali).",
+      "Untuk segala minuman seperti teh, kopi, atau jus selalu pakai kata kerja *喝* (*喝咖啡*, *喝果汁*), jangan tertukar memakai *吃* (makan).",
+      "Waspada juga nada baca alternatif: *喝* dibaca *hè* pada kata *喝彩* (hècǎi = bersorak memberi tepuk tangan), sedangkan *渴* (kě) jangan tertukar dengan *可* (kě = boleh/bisa)."
+    ],
+    "radical_unlock": [
+      "*喝* (hē) — minum (*喝水* = minum air, *喝酒* = minum minuman beralkohol)",
+      "*吃* (chī) & *唱* (chàng) — makan / bernyanyi (sama-sama memakai radikal mulut *口*)",
+      "*渴* (kě) — haus / mendambakan (*口渴* = haus, *渴望* = sangat mendambakan)",
+      "*河* (hé) & *洗* (xǐ) — sungai / mencuci (sama-sama memakai radikal tiga tetes air *氵*)",
+      "*歇* (xiē) & *揭* (jiē) — beristirahat / membuka tabir (keluarga komponen *曷*)"
+    ]
+  },
+  "golden_rule": "Radikal mulut di kiri (口) = 喝 (hē: minum memakai mulut); radikal tiga tetes air di kiri (氵) = 渴 (kě: haus karena butuh air).",
+  "usage_quiz": [
+    {
+      "id": 1,
+      "sentence_prefix": "跑完步以后，我觉得很",
+      "sentence_suffix": "，想马上买一瓶水。",
+      "pinyin": "Pǎowán bù yǐhòu, wǒ juéde hěn ___, xiǎng mǎshàng mǎi yī píng shuǐ.",
+      "translation": "Setelah selesai berlari, saya merasa sangat haus dan ingin segera membeli sebotol air.",
+      "choices": ["喝", "渴"],
+      "answer": "渴",
+      "explanation": "很渴 (hěn kě) berarti sangat haus—pakai 渴 (kě) yang memiliki radikal tiga tetes air (氵) di sisi kiri."
+    },
+    {
+      "id": 2,
+      "sentence_prefix": "天气太冷了，我们一起",
+      "sentence_suffix": "一杯热茶吧！",
+      "pinyin": "Tiānqì tài lěng le, wǒmen yīqǐ ___ yī bēi rèchá ba!",
+      "translation": "Cuacanya dingin sekali, yuk kita minum secangkir teh hangat bersama!",
+      "choices": ["喝", "渴"],
+      "answer": "喝",
+      "explanation": "喝茶 (hē chá) berarti minum teh—memakai 喝 (hē) yang memiliki radikal mulut (口) di sisi kiri."
+    },
+    {
+      "id": 3,
+      "sentence_prefix": "今天太热了，我口",
+      "sentence_suffix": "了，想找点水喝。",
+      "pinyin": "Jīntiān tài rè le, wǒ kǒu___ le, xiǎng zhǎo diǎn shuǐ hē.",
+      "translation": "Hari ini panas sekali, tenggorokan saya haus dan ingin mencari air untuk diminum.",
+      "choices": ["喝", "渴"],
+      "answer": "渴",
+      "explanation": "口渴 (kǒukě) berarti haus/dahaga—pakai 渴 (kě) dengan radikal air (氵) karena tubuh membutuhkan air."
+    }
+  ]
+}

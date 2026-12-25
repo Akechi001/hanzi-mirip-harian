@@ -1,5 +1,5 @@
 {
-  "latest_day": 20,
+  "latest_day": 21,
   "lessons": [
     {
       "day": 1,
@@ -140,6 +140,13 @@
       "subtitle": "Tangan Mencari vs Diri Sendiri vs Logam Uang",
       "level": "HSK 2",
       "file": "lessons/day-20.json"
+    },
+    {
+      "day": 21,
+      "title": "喝 vs 渴",
+      "subtitle": "Minum Pakai Mulut (口) vs Haus Butuh Air (氵)",
+      "level": "HSK 2",
+      "file": "lessons/day-21.json"
     }
   ]
 }
