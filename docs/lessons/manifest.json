@@ -1,5 +1,5 @@
 {
-  "latest_day": 21,
+  "latest_day": 22,
   "lessons": [
     {
       "day": 1,
@@ -147,6 +147,13 @@
       "subtitle": "Minum Pakai Mulut (口) vs Haus Butuh Air (氵)",
       "level": "HSK 2",
       "file": "lessons/day-21.json"
+    },
+    {
+      "day": 22,
+      "title": "睛 vs 晴 vs 请 vs 情",
+      "subtitle": "Mata Berbinar (目) vs Cuaca Cerah (日) vs Kata Sopan (讠) vs Perasaan Hati (忄)",
+      "level": "HSK 2",
+      "file": "lessons/day-22.json"
     }
   ]
 }

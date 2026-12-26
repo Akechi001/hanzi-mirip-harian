@@ -1,0 +1,135 @@
+{
+  "day": 22,
+  "date": "2026-12-26",
+  "level": "HSK 2",
+  "title": "睛 vs 晴 vs 请 vs 情",
+  "subtitle": "Mata Berbinar (目) vs Cuaca Cerah (日) vs Kata Sopan (讠) vs Perasaan Hati (忄)",
+  "hook": "Keempat huruf HSK 2 ini punya sisi kanan yang persis sama (青) dan bunyi hampir seragam! Kuncinya tinggal melihat radikal di sisi kiri: mata (目), matahari (日), ucapan sopan (讠), atau perasaan hati (忄).",
+  "review": {
+    "is_warmup": false,
+    "context_note": "Review Hari #21 (喝 vs 渴): Ingat radikal di sisi kirinya—memakai mulut (口) untuk minum atau membutuhkan tiga tetes air (氵)!",
+    "question": "Setelah berlari di bawah terik matahari, tenggorokan terasa kering sehingga kita mencari air karena '口___' (kǒukě: haus/dahaga). Huruf mana yang tepat mengisi bagian kosong?",
+    "options": [
+      {
+        "char": "喝",
+        "hint": "Radikal mulut (口) di sisi kiri + 曷",
+        "is_correct": false,
+        "feedback": "Kurang tepat! 喝 (hē) berarti minum dan memakai radikal mulut (口) di sisi kiri."
+      },
+      {
+        "char": "歇",
+        "hint": "Komponen 曷 di kiri + 欠 di sisi kanan",
+        "is_correct": false,
+        "feedback": "Kurang tepat! 歇 (xiē) berarti beristirahat (seperti 歇息) dengan komponen 欠 di sisi kanan."
+      },
+      {
+        "char": "渴",
+        "hint": "Radikal tiga tetes air (氵) di sisi kiri + 曷",
+        "is_correct": true,
+        "feedback": "Tepat sekali! 口渴 (kǒukě) berarti haus/dahaga—memakai 渴 (kě) yang memiliki radikal tiga tetes air (氵) di sisi kiri!"
+      }
+    ]
+  },
+  "characters": [
+    {
+      "char": "睛",
+      "pinyin": "jīng",
+      "meaning": "Biji Mata / Mata",
+      "key_feature": "13 Goresan • Radikal Mata (目) di Kiri + 青",
+      "stroke_diff": "13 goresan: sisi kiri memakai radikal mata (目, 5 goresan), dipadukan dengan komponen 青 (8 goresan) di sisi kanan.",
+      "mnemonic": "Ada RADIKAL MATA (目) di sisi kiri—langsung ingat biji MATA yang jernih memandang!",
+      "examples": [
+        { "word": "眼睛", "pinyin": "yǎnjing", "meaning": "mata" },
+        { "word": "目不转睛", "pinyin": "mùbùzhuǎnjīng", "meaning": "menatap tajam tanpa berkedip" }
+      ],
+      "accent": "#2563eb"
+    },
+    {
+      "char": "晴",
+      "pinyin": "qíng",
+      "meaning": "Cerah (Cuaca)",
+      "key_feature": "12 Goresan • Radikal Matahari (日) di Kiri + 青",
+      "stroke_diff": "12 goresan: sisi kiri memakai radikal matahari (日, 4 goresan), dipadukan dengan komponen 青 (8 goresan) di sisi kanan.",
+      "mnemonic": "Ada MATAHARI (日) bersinar di sisi kiri—tandanya langit dan cuaca sedang CERAH tanpa mendung!",
+      "examples": [
+        { "word": "晴天", "pinyin": "qíngtiān", "meaning": "hari cerah" },
+        { "word": "晴朗", "pinyin": "qínglǎng", "meaning": "cerah dan terang" }
+      ],
+      "accent": "#d97706"
+    },
+    {
+      "char": "请",
+      "pinyin": "qǐng",
+      "meaning": "Silakan / Meminta / Mengundang",
+      "key_feature": "10 Goresan • Radikal Bicara (讠) di Kiri + 青",
+      "stroke_diff": "10 goresan: sisi kiri memakai radikal bicara (讠, 2 goresan), dipadukan dengan komponen 青 (8 goresan) di sisi kanan.",
+      "mnemonic": "Ada radikal BICARA (讠) di sisi kiri—mempersilakan, meminta izin, atau mengundang selalu diucapkan dengan KATA-KATA sopan!",
+      "examples": [
+        { "word": "请问", "pinyin": "qǐngwèn", "meaning": "permisi, mau tanya" },
+        { "word": "请客", "pinyin": "qǐngkè", "meaning": "mentraktir / mengundang tamu" }
+      ],
+      "accent": "#059669"
+    },
+    {
+      "char": "情",
+      "pinyin": "qíng",
+      "meaning": "Perasaan / Emosi / Urusan",
+      "key_feature": "11 Goresan • Radikal Hati (忄) di Kiri + 青",
+      "stroke_diff": "11 goresan: sisi kiri memakai radikal hati berdiri (忄, 3 goresan), dipadukan dengan komponen 青 (8 goresan) di sisi kanan.",
+      "mnemonic": "Ada radikal HATI (忄) di sisi kiri—segala PERASAAN cinta, emosi, dan urusan batin selalu muncul dari HATI!",
+      "examples": [
+        { "word": "事情", "pinyin": "shìqing", "meaning": "urusan / hal" },
+        { "word": "心情", "pinyin": "xīnqíng", "meaning": "suasana hati / mood" }
+      ],
+      "accent": "#7c3aed"
+    }
+  ],
+  "deep_dive": {
+    "real_life_trap": [
+      "Keempat huruf ini berbagi sisi kanan *青* (qīng) yang identik, tetapi radikal kirinya menentukan makna dan nada bacanya: *睛* (jīng) dan *请* (qǐng) vs *晴* dan *情* (qíng).",
+      "Hati-hati membedakan kotak kiri pada *眼睛* (yǎnjing = mata) vs *晴天* (qíngtiān = hari cerah): mata memakai *目* (dua garis mendatar di dalam), sedangkan matahari memakai *日* (satu garis di tengah).",
+      "Jangan tertukar *请假* (qǐngjià = meminta izin cuti) dengan *事情* (shìqing = urusan/masalah) — meminta izin diucapkan dengan kata (*讠*), sedangkan urusan/perasaan memakai hati (*忄*).",
+      "Waspadai juga anggota keluarga *青* lain yang sering muncul: *清* (qīng = jernih/jelas seperti *清楚* qīngchu) memakai radikal air *氵*, dan *静* (jìng = tenang seperti *安静* ānjìng) memakai *争* di kanan."
+    ],
+    "radical_unlock": [
+      "*睛* (jīng) — mata / biji mata (*眼睛* = mata, *目不转睛* = menatap tajam)",
+      "*晴* (qíng) — cuaca cerah (*晴天* = hari cerah, *放晴* = langit kembali cerah)",
+      "*请* (qǐng) — silakan / meminta / mengundang (*请问* = permisi tanya, *请坐* = silakan duduk)",
+      "*情* (qíng) — perasaan / urusan (*事情* = urusan, *热情* = ramah, *心情* = mood)",
+      "*清* (qīng) — jernih / jelas (*清楚* = jelas, *清水* = air jernih)"
+    ]
+  },
+  "golden_rule": "Radikal mata (目) = 睛 (jīng: mata); matahari (日) = 晴 (qíng: cuaca cerah); bicara (讠) = 请 (qǐng: kata sopan/meminta); hati (忄) = 情 (qíng: perasaan/urusan).",
+  "usage_quiz": [
+    {
+      "id": 1,
+      "sentence_prefix": "看太久手机了，让眼",
+      "sentence_suffix": "休息五分钟吧。",
+      "pinyin": "Kàn tài jiǔ shǒujī le, ràng yǎn___ xiūxi wǔ fēnzhōng ba.",
+      "translation": "Sudah terlalu lama melihat ponsel, istirahatkan mata selama lima menit ya.",
+      "choices": ["睛", "晴", "请", "情"],
+      "answer": "睛",
+      "explanation": "眼睛 (yǎnjing) berarti mata—memakai 睛 (jīng) yang memiliki radikal mata (目) di sisi kiri."
+    },
+    {
+      "id": 2,
+      "sentence_prefix": "预报说明天是",
+      "sentence_suffix": "天，我们去公园散步吧！",
+      "pinyin": "Yùbào shuō míngtiān shì ___tiān, wǒmen qù gōngyuán sànbù ba!",
+      "translation": "Prakiraan cuaca bilang besok hari cerah, yuk kita jalan-jalan ke taman!",
+      "choices": ["睛", "晴", "请", "情"],
+      "answer": "晴",
+      "explanation": "晴天 (qíngtiān) berarti hari cerah—memakai 晴 (qíng) yang memiliki radikal matahari (日) di sisi kiri."
+    },
+    {
+      "id": 3,
+      "sentence_prefix": "我今天有一件重要的事",
+      "sentence_suffix": "要处理。",
+      "pinyin": "Wǒ jīntiān yǒu yī jiàn zhòngyào de shì___ yào chǔlǐ.",
+      "translation": "Hari ini saya ada satu urusan penting yang harus diurus.",
+      "choices": ["睛", "晴", "请", "情"],
+      "answer": "情",
+      "explanation": "事情 (shìqing) berarti urusan atau hal—memakai 情 (qíng) yang memiliki radikal hati berdiri (忄) di sisi kiri."
+    }
+  ]
+}
