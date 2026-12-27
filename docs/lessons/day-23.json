@@ -1,0 +1,115 @@
+{
+  "day": 23,
+  "date": "2026-12-27",
+  "level": "HSK 2",
+  "title": "看 vs 着",
+  "subtitle": "Tangan di Atas Mata Melihat vs Tanduk Domba Sedang Berlangsung",
+  "hook": "Sekilas mirip karena sama-sama punya komponen mata (目) di bagian bawah! Bedanya ada di bagian atas: satu memakai tangan (手) yang menaungi mata untuk melihat, sedangkan satunya memakai dua tanduk kecil dan tiga garis mendatar sebagai penanda aksi sedang berlangsung.",
+  "review": {
+    "is_warmup": false,
+    "context_note": "Review Hari #22 (睛 vs 晴 vs 请 vs 情): Ingat radikal di sisi kirinya—mata (目), matahari (日), bicara (讠), atau hati (忄)!",
+    "question": "Saat ingin bertanya dengan sopan kepada orang lain, kita mengawali kalimat dengan '___问' (qǐngwèn: permisi, mau tanya). Huruf mana yang tepat mengisi bagian kosong?",
+    "options": [
+      {
+        "char": "晴",
+        "hint": "Radikal matahari (日) di sisi kiri + 青",
+        "is_correct": false,
+        "feedback": "Kurang tepat! 晴 (qíng) berarti cuaca cerah dan memakai radikal matahari (日) di sisi kiri."
+      },
+      {
+        "char": "请",
+        "hint": "Radikal bicara (讠) di sisi kiri + 青",
+        "is_correct": true,
+        "feedback": "Tepat sekali! 请问 (qǐngwèn) berarti permisi mau tanya—memakai 请 (qǐng) yang memiliki radikal bicara (讠) di sisi kiri!"
+      },
+      {
+        "char": "情",
+        "hint": "Radikal hati (忄) di sisi kiri + 青",
+        "is_correct": false,
+        "feedback": "Kurang tepat! 情 (qíng) berarti perasaan atau urusan dan memakai radikal hati berdiri (忄) di sisi kiri."
+      },
+      {
+        "char": "睛",
+        "hint": "Radikal mata (目) di sisi kiri + 青",
+        "is_correct": false,
+        "feedback": "Kurang tepat! 睛 (jīng) berarti biji mata dan memakai radikal mata (目) di sisi kiri."
+      }
+    ]
+  },
+  "characters": [
+    {
+      "char": "看",
+      "pinyin": "kàn",
+      "meaning": "Melihat / Menonton / Membaca",
+      "key_feature": "9 Goresan • Bentuk Tangan (手) Menaungi Mata (目)",
+      "stroke_diff": "9 goresan: bagian atas berbentuk variasi tangan (手 yang dimiringkan: goresan miring pendek, dua garis mendatar, lalu miring panjang ke kiri bawah) di atas mata (目).",
+      "mnemonic": "Bayangkan TANGAN menaungi bagian atas MATA (目) supaya tidak silau saat MELIHAT jauh ke depan—itulah arti melihat, menonton, dan membaca!",
+      "examples": [
+        { "word": "看书", "pinyin": "kànshū", "meaning": "membaca buku" },
+        { "word": "看见", "pinyin": "kànjiàn", "meaning": "melihat / tampak" }
+      ],
+      "accent": "#2563eb"
+    },
+    {
+      "char": "着",
+      "pinyin": "zhe / zháo",
+      "meaning": "Sedang Berlangsung / Tertidur / Terkena",
+      "key_feature": "11 Goresan • Dua Tanduk Kecil (丷) + Tiga Garis di Atas Mata (目)",
+      "stroke_diff": "11 goresan: bagian atas dimulai dua titik tanduk kecil (丷), diikuti tiga garis mendatar (三) yang ditembus garis miring sebelum mata (目) di bawah.",
+      "mnemonic": "Ada dua TANDUK DOMBA kecil (丷) dan tiga garis bertumpuk di atas mata (目)—lambang aksi yang SEDANG menempel dan berlangsung terus!",
+      "examples": [
+        { "word": "看着", "pinyin": "kànzhe", "meaning": "sedang memandang" },
+        { "word": "睡着", "pinyin": "shuìzháo", "meaning": "tertidur" }
+      ],
+      "accent": "#d97706"
+    }
+  ],
+  "deep_dive": {
+    "real_life_trap": [
+      "*看* (kàn) bukan hanya berarti melihat—dalam Mandarin juga dipakai untuk membaca (*看书* = baca buku), menonton (*看电影* = nonton film), dan memeriksakan diri (*看病* = berobat ke dokter).",
+      "*着* punya dua bunyi penting di HSK 2: dibaca nada ringan *zhe* untuk kondisi sedang berlangsung (*站着* zhànzhe = sedang berdiri), dan *zháo* untuk hasil/terkena (*睡着* shuìzháo = tertidur, *着急* zháojí = panik/cemas).",
+      "Keduanya sering tampil berpasangan sebagai *看着* (kànzhe = sedang melihat/memperhatikan), misalnya dalam ungkapan harian *你看着办吧* (lihat situasinya / atur saja sesuai kondisimu).",
+      "Jangan tertukar puncaknya: *看* dibuka oleh satu goresan miring tunggal di kiri atas, sedangkan *着* punya dua tanduk kecil (*丷*) dan tiga garis mendatar (*三*) di atas *目*."
+    ],
+    "radical_unlock": [
+      "*看* (kàn) — melihat / membaca (*看书* = baca buku, *看电影* = nonton film)",
+      "*着* (zhe / zháo) — sedang berlangsung / tertidur (*拿着* = memegang, *睡着* = tertidur)",
+      "*眼* (yǎn) — mata (*眼睛* yǎnjing = mata, memakai radikal *目* di kiri)",
+      "*睡* (shuì) — tidur (*睡觉* shuìjiào = tidur, memakai radikal *目* di kiri)",
+      "*省* (shěng) — menghemat / provinsi (*省钱* shěngqián = hemat uang, berakhiran *目*)"
+    ]
+  },
+  "golden_rule": "Tangan menaungi di atas mata (目) = 看 (kàn: melihat/membaca); dua tanduk kecil (丷) dan tiga garis di atas mata (目) = 着 (zhe/zháo: sedang berlangsung/tertidur).",
+  "usage_quiz": [
+    {
+      "id": 1,
+      "sentence_prefix": "他每天晚上都喜欢",
+      "sentence_suffix": "书喝茶。",
+      "pinyin": "Tā měitiān wǎnshang dōu xǐhuan ___ shū hē chá.",
+      "translation": "Setiap malam dia suka membaca buku sambil minum teh.",
+      "choices": ["看", "着"],
+      "answer": "看",
+      "explanation": "看书 (kànshū) berarti membaca buku—memakai 看 (kàn) yang bagian atasnya berbentuk tangan menaungi mata."
+    },
+    {
+      "id": 2,
+      "sentence_prefix": "门外站",
+      "sentence_suffix": "一位戴眼镜的老师。",
+      "pinyin": "Ménwài zhàn___ yī wèi dài yǎnjìng de lǎoshī.",
+      "translation": "Di luar pintu ada seorang guru berkacamata yang sedang berdiri.",
+      "choices": ["看", "着"],
+      "answer": "着",
+      "explanation": "站着 (zhànzhe) berarti sedang berdiri—memakai 着 (zhe) sebagai penanda keadaan atau aksi yang sedang berlangsung."
+    },
+    {
+      "id": 3,
+      "sentence_prefix": "太累了，她躺在沙发上很快就睡",
+      "sentence_suffix": "了。",
+      "pinyin": "Tài lèi le, tā tǎng zài shāfā shàng hěn kuài jiù shuì___ le.",
+      "translation": "Karena terlalu lelah, dia berbaring di sofa lalu cepat sekali tertidur.",
+      "choices": ["看", "着"],
+      "answer": "着",
+      "explanation": "睡着 (shuìzháo) berarti tertidur—memakai 着 (zháo) yang memiliki dua tanduk kecil dan tiga garis di atas mata."
+    }
+  ]
+}

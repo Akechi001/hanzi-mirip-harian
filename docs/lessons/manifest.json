@@ -1,5 +1,5 @@
 {
-  "latest_day": 22,
+  "latest_day": 23,
   "lessons": [
     {
       "day": 1,
@@ -154,6 +154,13 @@
       "subtitle": "Mata Berbinar (目) vs Cuaca Cerah (日) vs Kata Sopan (讠) vs Perasaan Hati (忄)",
       "level": "HSK 2",
       "file": "lessons/day-22.json"
+    },
+    {
+      "day": 23,
+      "title": "看 vs 着",
+      "subtitle": "Tangan di Atas Mata Melihat vs Tanduk Domba Sedang Berlangsung",
+      "level": "HSK 2",
+      "file": "lessons/day-23.json"
     }
   ]
 }
