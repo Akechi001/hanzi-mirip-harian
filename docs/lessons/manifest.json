@@ -1,5 +1,5 @@
 {
-  "latest_day": 23,
+  "latest_day": 24,
   "lessons": [
     {
       "day": 1,
@@ -161,6 +161,13 @@
       "subtitle": "Tangan di Atas Mata Melihat vs Tanduk Domba Sedang Berlangsung",
       "level": "HSK 2",
       "file": "lessons/day-23.json"
+    },
+    {
+      "day": 24,
+      "title": "间 vs 问 vs 闻",
+      "subtitle": "Matahari di Pintu (Ruang) vs Mulut di Pintu (Tanya) vs Telinga di Pintu (Dengar/Cium)",
+      "level": "HSK 2",
+      "file": "lessons/day-24.json"
     }
   ]
 }

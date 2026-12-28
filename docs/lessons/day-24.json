@@ -1,0 +1,116 @@
+{
+  "day": 24,
+  "date": "2026-12-28",
+  "level": "HSK 2",
+  "title": "间 vs 问 vs 闻",
+  "subtitle": "Matahari di Pintu (Ruang) vs Mulut di Pintu (Tanya) vs Telinga di Pintu (Dengar/Cium)",
+  "hook": "Ketiganya memakai bingkai pintu yang sama persis: 门 (mén)! Tinggal lihat siapa yang mengintip di dalamnya—apakah matahari (日) untuk ruang/waktu, mulut (口) untuk bertanya, atau telinga (耳) untuk mendengar berita dan mencium bau.",
+  "review": {
+    "is_warmup": false,
+    "context_note": "Review Hari #23 (看 vs 着): Ingat apakah bagian atas mata (目) berupa tangan menaungi (看) atau dua tanduk kecil plus tiga garis (着)!",
+    "question": "Saat kelelahan di malam hari, orang bisa langsung '睡___了' (shuìzháo le: langsung tertidur). Huruf mana yang tepat mengisi bagian kosong?",
+    "options": [
+      {
+        "char": "看",
+        "hint": "Tangan (手) menaungi di atas mata (目)",
+        "is_correct": false,
+        "feedback": "Kurang tepat! 看 (kàn) berarti melihat, menonton, atau membaca—bagian atasnya berbentuk tangan menaungi mata."
+      },
+      {
+        "char": "着",
+        "hint": "Dua tanduk kecil (丷) + tiga garis di atas mata (目)",
+        "is_correct": true,
+        "feedback": "Tepat sekali! 睡着 (shuìzháo) berarti tertidur—memakai 着 (zháo) yang memiliki dua tanduk kecil dan tiga garis di atas mata!"
+      }
+    ]
+  },
+  "characters": [
+    {
+      "char": "间",
+      "pinyin": "jiān",
+      "meaning": "Ruang / Kamar / Waktu",
+      "key_feature": "7 Goresan • Pintu (门) Berisi Matahari (日)",
+      "stroke_diff": "7 goresan: bingkai pintu (门, 3 goresan) mengelilingi komponen matahari/hari (日, 4 goresan) di tengahnya.",
+      "mnemonic": "Cahaya MATAHARI (日) masuk lewat celah PINTU (门)—ruang celah cahaya itu menandai RUANG kamar sekaligus selang WAKTU!",
+      "examples": [
+        { "word": "房间", "pinyin": "fángjiān", "meaning": "kamar / ruangan" },
+        { "word": "时间", "pinyin": "shíjiān", "meaning": "waktu / jam" }
+      ],
+      "accent": "#2563eb"
+    },
+    {
+      "char": "问",
+      "pinyin": "wèn",
+      "meaning": "Bertanya / Menanyakan",
+      "key_feature": "6 Goresan • Pintu (门) Berisi Mulut (口)",
+      "stroke_diff": "6 goresan: bingkai pintu (门, 3 goresan) mengelilingi kotak mulut (口, 3 goresan) di tengahnya.",
+      "mnemonic": "Membuka MULUT (口) tepat di depan PINTU (门) seseorang—persis seperti saat kita mengetuk pintu untuk BERTANYA!",
+      "examples": [
+        { "word": "请问", "pinyin": "qǐngwèn", "meaning": "permisi, mau tanya" },
+        { "word": "问题", "pinyin": "wèntí", "meaning": "pertanyaan / masalah" }
+      ],
+      "accent": "#d97706"
+    },
+    {
+      "char": "闻",
+      "pinyin": "wén",
+      "meaning": "Mendengar / Mencium Bau / Berita",
+      "key_feature": "9 Goresan • Pintu (门) Berisi Telinga (耳)",
+      "stroke_diff": "9 goresan: bingkai pintu (门, 3 goresan) mengelilingi komponen telinga (耳, 6 goresan) di tengahnya.",
+      "mnemonic": "Menempelkan TELINGA (耳) di daun PINTU (门) untuk MENDENGAR kabar dan berita—dalam Mandarin modern juga berarti mencium bau!",
+      "examples": [
+        { "word": "新闻", "pinyin": "xīnwén", "meaning": "berita" },
+        { "word": "好闻", "pinyin": "hǎowén", "meaning": "harum / enak dicium" }
+      ],
+      "accent": "#059669"
+    }
+  ],
+  "deep_dive": {
+    "real_life_trap": [
+      "Dalam percakapan harian, *听* (tīng) dipakai untuk mendengar suara secara aktif, sedangkan *闻* (wén) hampir selalu dipakai untuk mencium bau (*闻一闻* = coba cium) atau di kata benda *新闻* (xīnwén = berita).",
+      "*时间* (shíjiān) berarti waktu umum/durasi (*我没时间* = saya tidak punya waktu), jangan tertukar dengan *点* (diǎn) atau *时候* (shíhou = saat/ketika).",
+      "*问题* (wèntí) punya dua arti penting di kantor dan sekolah: pertanyaan (*请问一个问题* = mau tanya satu pertanyaan) sekaligus masalah (*没问题* = tidak masalah).",
+      "*间* (jiān) juga berfungsi sebagai kata satuan kamar dan ruangan, seperti *一间房间* (yī jiān fángjiān = satu kamar) atau *洗手间* (xǐshǒujiān = toilet)."
+    ],
+    "radical_unlock": [
+      "*门* (mén) — pintu (*门口* ménkǒu = depan pintu, *开门* kāimén = buka pintu)",
+      "*关* (guān) — menutup / mematikan (*关门* guānmén = tutup pintu)",
+      "*闪* (shǎn) — berkilat / menghindar (orang *人* berkelebat di pintu *门*)",
+      "*闹* (nào) — ramai / berisik (*热闹* rènào = ramai meriah)",
+      "*闲* (xián) — senggang / santai (pohon *木* di balik pintu *门*)"
+    ]
+  },
+  "golden_rule": "Matahari (日) di dalam pintu = 间 (jiān: ruang/waktu); mulut (口) di dalam pintu = 问 (wèn: bertanya); telinga (耳) di dalam pintu = 闻 (wén: berita/mencium bau).",
+  "usage_quiz": [
+    {
+      "id": 1,
+      "sentence_prefix": "酒店的房",
+      "sentence_suffix": "又干净又安静。",
+      "pinyin": "Jiǔdiàn de fáng___ yòu gānjìng yòu ānjìng.",
+      "translation": "Kamar hotelnya bersih sekaligus tenang.",
+      "choices": ["间", "问", "闻"],
+      "answer": "间",
+      "explanation": "房间 (fángjiān) berarti kamar atau ruangan—memakai 间 (jiān) yang berisi komponen matahari (日) di dalam pintu."
+    },
+    {
+      "id": 2,
+      "sentence_prefix": "请",
+      "sentence_suffix": "，去地铁站怎么走？",
+      "pinyin": "Qǐng___, qù dìtiězhàn zěnme zǒu?",
+      "translation": "Permisi mau tanya, bagaimana cara jalan ke stasiun kereta bawah tanah?",
+      "choices": ["间", "问", "闻"],
+      "answer": "问",
+      "explanation": "请问 (qǐngwèn) berarti permisi mau tanya—memakai 问 (wèn) yang berisi komponen mulut (口) di dalam pintu."
+    },
+    {
+      "id": 3,
+      "sentence_prefix": "爸爸每天早上边喝咖啡边看新",
+      "sentence_suffix": "。",
+      "pinyin": "Bàba měitiān zǎoshang biān hē kāfēi biān kàn xīn___.",
+      "translation": "Setiap pagi ayah membaca berita sambil minum kopi.",
+      "choices": ["间", "问", "闻"],
+      "answer": "闻",
+      "explanation": "新闻 (xīnwén) berarti berita—memakai 闻 (wén) yang berisi komponen telinga (耳) di dalam pintu."
+    }
+  ]
+}
