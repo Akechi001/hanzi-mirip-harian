@@ -1,0 +1,122 @@
+{
+  "day": 25,
+  "date": "2026-12-29",
+  "level": "HSK 2",
+  "title": "鸟 vs 乌 vs 马",
+  "subtitle": "Burung Bermata Titik vs Gagak Hitam Tanpa Mata vs Kuda Polos",
+  "hook": "Ketiganya punya lengkungan badan dan garis ekor panjang yang nyaris identik! Bedanya cuma di bagian kepala: satu punya jambul dan titik mata (鸟), satu cuma punya jambul tanpa mata karena saking hitamnya (乌), dan satu lagi polos tanpa jambul maupun titik (马).",
+  "review": {
+    "is_warmup": false,
+    "context_note": "Review Hari #24 (间 vs 问 vs 闻): Ingat komponen yang berada di dalam bingkai pintu (门)—matahari (日), mulut (口), atau telinga (耳)!",
+    "question": "Kalau ada hal yang belum dipahami saat rapat, silakan ajukan '___题' (wèntí: pertanyaan). Huruf mana yang tepat mengisi bagian kosong?",
+    "options": [
+      {
+        "char": "间",
+        "hint": "Matahari (日) di dalam bingkai pintu (门)",
+        "is_correct": false,
+        "feedback": "Kurang tepat! 间 (jiān) berarti ruang, kamar, atau waktu—berisi komponen matahari (日) di dalam pintu."
+      },
+      {
+        "char": "问",
+        "hint": "Mulut (口) di dalam bingkai pintu (门)",
+        "is_correct": true,
+        "feedback": "Tepat sekali! 问题 (wèntí) berarti pertanyaan atau masalah—memakai 问 (wèn) yang berisi mulut (口) di dalam pintu!"
+      },
+      {
+        "char": "闻",
+        "hint": "Telinga (耳) di dalam bingkai pintu (门)",
+        "is_correct": false,
+        "feedback": "Kurang tepat! 闻 (wén) berarti mendengar berita atau mencium bau—berisi komponen telinga (耳) di dalam pintu."
+      }
+    ]
+  },
+  "characters": [
+    {
+      "char": "鸟",
+      "pinyin": "niǎo",
+      "meaning": "Burung",
+      "key_feature": "5 Goresan • Ada Jambul (丿) + Titik Mata (丶)",
+      "stroke_diff": "5 goresan: miring kiri (丿) di puncak, bingkai kepala berbelok, lalu satu titik mata (丶) di tengah kepala sebelum lekukan badan dan garis ekor.",
+      "mnemonic": "Lengkungan paruh, jambul di kepala, dan satu TITIK MATA (丶) yang berkilau—itulah sosok BURUNG lengkap yang siap terbang!",
+      "examples": [
+        { "word": "小鸟", "pinyin": "xiǎoniǎo", "meaning": "burung kecil" },
+        { "word": "飞鸟", "pinyin": "fēiniǎo", "meaning": "burung yang terbang" }
+      ],
+      "accent": "#2563eb"
+    },
+    {
+      "char": "乌",
+      "pinyin": "wū",
+      "meaning": "Hitam / Gelap / Burung Gagak",
+      "key_feature": "4 Goresan • Ada Jambul (丿) TANPA Titik Mata",
+      "stroke_diff": "4 goresan: persis seperti kerangka 鸟, tetapi titik mata (丶) di dalam kepala dihilangkan.",
+      "mnemonic": "Burung GAGAK bulunya serba HITAM pekat sampai matanya ikut tak terlihat—tinggal buang titik mata dari 鸟 untuk mendapatkan 乌!",
+      "examples": [
+        { "word": "乌云", "pinyin": "wūyún", "meaning": "awan mendung / awan gelap" },
+        { "word": "乌鸦", "pinyin": "wūyā", "meaning": "burung gagak" }
+      ],
+      "accent": "#d97706"
+    },
+    {
+      "char": "马",
+      "pinyin": "mǎ",
+      "meaning": "Kuda / Segera",
+      "key_feature": "3 Goresan • Kepala Polos Datar Tanpa Jambul & Titik",
+      "stroke_diff": "3 goresan: langsung mulai dari sudut kepala datar (横折), lengkungan badan berlari, dan satu garis kaki/ekor mendatar di bawah.",
+      "mnemonic": "Kepala rata polos tanpa jambul maupun titik mata, meluncur lincah dengan 3 goresan saja—itulah KUDA yang siap lari kencang!",
+      "examples": [
+        { "word": "马上", "pinyin": "mǎshàng", "meaning": "segera / langsung" },
+        { "word": "骑马", "pinyin": "qímǎ", "meaning": "menunggang kuda" }
+      ],
+      "accent": "#059669"
+    }
+  ],
+  "deep_dive": {
+    "real_life_trap": [
+      "Di chat dan percakapan harian, *马* paling sering muncul bukan untuk hewan kuda, melainkan dalam *马上* (mǎshàng = segera/sebentar lagi), misalnya *我马上到* (saya segera tiba).",
+      "*乌* jarang berdiri sendiri sebagai kata sifat 'hitam' biasa (pakai *黑* hēi)—*乌* dipakai di kata spesifik seperti *乌云* (wūyún = awan gelap), *乌龟* (wūguī = kura-kura), dan *乌龙茶* (wūlóngchá = teh oolong).",
+      "Hati-hati saat menulis *鸟* (5 goresan) dan *岛* (dǎo = pulau, 7 goresan): *岛* mengganti garis bawah *鸟* dengan komponen gunung *山* di bawahnya.",
+      "Jangan tertukar pelafalan *马* (mǎ = kuda, nada 3) dengan *妈* (mā = ibu, nada 1) dan *吗* (ma = partikel tanya, nada netral)—ketiganya memakai komponen *马* sebagai penunjuk bunyi."
+    ],
+    "radical_unlock": [
+      "*鸡* (jī) — ayam (ada komponen burung *鸟* di kanan)",
+      "*鸭* (yā) — bebek (*烤鸭* kǎoyā = bebek panggang)",
+      "*岛* (dǎo) — pulau (*小岛* xiǎodǎo = pulau kecil)",
+      "*妈* (mā) & *吗* (ma) — ibu & partikel tanya (memakai fonetik *马*)",
+      "*骑* (qí) — menunggang / mengendarai (*骑车* qíchē = naik sepeda/motor)"
+    ]
+  },
+  "golden_rule": "Ada jambul dan titik mata = 鸟 (niǎo: burung); ada jambul tanpa titik mata = 乌 (wū: hitam/gagak); polos 3 goresan tanpa jambul = 马 (mǎ: kuda/segera).",
+  "usage_quiz": [
+    {
+      "id": 1,
+      "sentence_prefix": "公园的树上有两只可爱的",
+      "sentence_suffix": "在唱歌。",
+      "pinyin": "Gōngyuán de shù shàng yǒu liǎng zhī kě'ài de ___ zài chànggē.",
+      "translation": "Di atas pohon taman ada dua ekor burung yang lucu sedang berkicau.",
+      "choices": ["鸟", "乌", "马"],
+      "answer": "鸟",
+      "explanation": "小鸟 / 鸟 (niǎo) berarti burung—memakai 鸟 yang memiliki jambul di atas dan satu titik mata di kepala."
+    },
+    {
+      "id": 2,
+      "sentence_prefix": "天上飘来很多",
+      "sentence_suffix": "云，看来快要下雨了。",
+      "pinyin": "Tiān shàng piāo lái hěn duō ___yún, kànlái kuài yào xiàyǔ le.",
+      "translation": "Banyak awan mendung berarak di langit, sepertinya sebentar lagi turun hujan.",
+      "choices": ["鸟", "乌", "马"],
+      "answer": "乌",
+      "explanation": "乌云 (wūyún) berarti awan mendung atau gelap—memakai 乌 (wū) yang memiliki jambul tetapi tanpa titik mata."
+    },
+    {
+      "id": 3,
+      "sentence_prefix": "别着急，我",
+      "sentence_suffix": "上就把文件发给你。",
+      "pinyin": "Bié zháojí, wǒ ___shàng jiù bǎ wénjiàn fā gěi nǐ.",
+      "translation": "Jangan terburu-buru, saya segera mengirimkan berkasnya kepadamu.",
+      "choices": ["鸟", "乌", "马"],
+      "answer": "马",
+      "explanation": "马上 (mǎshàng) berarti segera atau langsung—memakai 马 (mǎ) yang polos 3 goresan tanpa jambul dan tanpa titik mata."
+    }
+  ]
+}

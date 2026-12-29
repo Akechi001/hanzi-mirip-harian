@@ -1,5 +1,5 @@
 {
-  "latest_day": 24,
+  "latest_day": 25,
   "lessons": [
     {
       "day": 1,
@@ -168,6 +168,13 @@
       "subtitle": "Matahari di Pintu (Ruang) vs Mulut di Pintu (Tanya) vs Telinga di Pintu (Dengar/Cium)",
       "level": "HSK 2",
       "file": "lessons/day-24.json"
+    },
+    {
+      "day": 25,
+      "title": "鸟 vs 乌 vs 马",
+      "subtitle": "Burung Bermata Titik vs Gagak Hitam Tanpa Mata vs Kuda Polos",
+      "level": "HSK 2",
+      "file": "lessons/day-25.json"
     }
   ]
 }
