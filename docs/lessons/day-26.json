@@ -1,0 +1,122 @@
+{
+  "day": 26,
+  "date": "2026-12-31",
+  "level": "HSK 2",
+  "title": "贝 vs 见 vs 页",
+  "subtitle": "Kerang Berharta Titik vs Kaki Melengkung Melihat vs Atap Halaman",
+  "hook": "Ketiganya sama-sama punya bingkai kotak di atas dan dua kaki di bawah! Bedanya cuma di bentuk kaki kanan bawah dan ada-tidaknya topi di atas: 贝 berkaki titik pendek (丶), 见 berkaki kait melengkung panjang (乚), dan 页 persis seperti 贝 yang diberi garis atap (一 + 丿) di atas kepalanya.",
+  "review": {
+    "is_warmup": false,
+    "context_note": "Review Hari #25 (鸟 vs 乌 vs 马): Ingat ciri kepalanya—punya jambul + titik mata, punya jambul tanpa titik mata, atau polos tanpa jambul!",
+    "question": "Karena jalanan macet, temanmu mengirim pesan singkat: '我___上到' (wǒ mǎshàng dào: saya segera tiba). Huruf mana yang tepat mengisi bagian kosong?",
+    "options": [
+      {
+        "char": "鸟",
+        "hint": "Ada jambul di atas + satu titik mata di kepala",
+        "is_correct": false,
+        "feedback": "Kurang tepat! 鸟 (niǎo) berarti burung dan memiliki jambul serta titik mata."
+      },
+      {
+        "char": "乌",
+        "hint": "Ada jambul di atas TANPA titik mata",
+        "is_correct": false,
+        "feedback": "Kurang tepat! 乌 (wū) berarti hitam pekat atau gagak karena titik matanya dihilangkan."
+      },
+      {
+        "char": "马",
+        "hint": "Kepala polos datar 3 goresan tanpa jambul & titik",
+        "is_correct": true,
+        "feedback": "Tepat sekali! 马上 (mǎshàng) berarti segera—memakai 马 (mǎ) yang kepalanya datar polos 3 goresan!"
+      }
+    ]
+  },
+  "characters": [
+    {
+      "char": "贝",
+      "pinyin": "bèi",
+      "meaning": "Kerang / Harta / Nilai",
+      "key_feature": "4 Goresan • Tanpa Atap, Kaki Kanan Titik Pendek (丶)",
+      "stroke_diff": "4 goresan: bingkai kotak (丨 dan 𠃍), diikuti kaki miring kiri (丿) dan satu titik pendek (丶) di kanan bawah.",
+      "mnemonic": "Bentuknya polos seperti cangkang KERANG berdiri dengan satu titik mutiara (丶) di kanan bawah—lambang HARTA dan uang!",
+      "examples": [
+        { "word": "宝贝", "pinyin": "bǎobèi", "meaning": "harta karun / kesayangan" },
+        { "word": "贝壳", "pinyin": "bèiké", "meaning": "cangkang kerang" }
+      ],
+      "accent": "#2563eb"
+    },
+    {
+      "char": "见",
+      "pinyin": "jiàn",
+      "meaning": "Melihat / Bertemu",
+      "key_feature": "4 Goresan • Tanpa Atap, Kaki Kanan Kait Melengkung (乚)",
+      "stroke_diff": "4 goresan: bingkai kotak (丨 dan 𠃍) sama seperti 贝, tetapi kaki kanannya memanjang menjadi kait melengkung (乚).",
+      "mnemonic": "Ada kaki kait panjang (乚) yang melangkah keluar untuk MELIHAT dunia dan BERTEMU orang baru—ingat kata 再见 (zàijiàn)!",
+      "examples": [
+        { "word": "看见", "pinyin": "kànjiàn", "meaning": "melihat / tampak" },
+        { "word": "再见", "pinyin": "zàijiàn", "meaning": "sampai jumpa" }
+      ],
+      "accent": "#d97706"
+    },
+    {
+      "char": "页",
+      "pinyin": "yè",
+      "meaning": "Halaman (Buku/Web) / Kepala",
+      "key_feature": "6 Goresan • Ada Garis Atap (一 + 丿) di Atas 贝",
+      "stroke_diff": "6 goresan: persis menulis 贝, lalu ditambahkan satu garis mendatar (一) dan sapuan miring pendek (丿) di paling atas.",
+      "mnemonic": "Seperti huruf 贝 yang memakai TOPI datar (一 + 丿) di atas kepala—melambangkan lembaran HALAMAN buku yang rapi!",
+      "examples": [
+        { "word": "一页", "pinyin": "yī yè", "meaning": "satu halaman" },
+        { "word": "网页", "pinyin": "wǎngyè", "meaning": "halaman web" }
+      ],
+      "accent": "#059669"
+    }
+  ],
+  "deep_dive": {
+    "real_life_trap": [
+      "Jangan tertukar *贝* dan *见* saat membaca cepat di layar HP: *贝* punya kaki kanan titik pendek (*丶*), sedangkan *见* punya kaki kait melengkung panjang (*乚*).",
+      "Dalam kosakata modern, *贝* paling sering muncul sebagai radikal pembentuk kata seputar uang dan jual-beli (seperti *买* mǎi, *卖* mài, *贵* guì), atau dalam panggilan akrab *宝贝* (bǎobèi = sayang/buah hati).",
+      "*页* dipakai langsung sebagai kata satuan halaman buku (*第一页* = halaman pertama) dan istilah digital seperti *首页* (shǒuyè = beranda/homepage) serta *网页* (wǎngyè = halaman web).",
+      "Hati-hati dengan pasangan bunyi mirip: *见* (jiàn = melihat) sering muncul di belakang kata kerja indra seperti *看见* (melihat) dan *听见* (mendengar), bukan *贝*."
+    ],
+    "radical_unlock": [
+      "*贵* (guì) — mahal (mengandung radikal harta *贝* di bawah)",
+      "*费* (fèi) — biaya / ongkos (*免费* miǎnfèi = gratis)",
+      "*视* (shì) — memandang / televisi (*电视* diànshì = TV, ada *见* di kanan)",
+      "*现* (xiàn) — tampak / sekarang (*现在* xiànzài = sekarang, ada *见* di kanan)",
+      "*题* (tí) — topik / soal (*问题* wèntí = pertanyaan, ada *页* di kanan)"
+    ]
+  },
+  "golden_rule": "Tanpa atap dengan kaki titik pendek = 贝 (bèi: kerang/harta); tanpa atap dengan kaki kait melengkung = 见 (jiàn: melihat/bertemu); ada garis atap di atas 贝 = 页 (yè: halaman).",
+  "usage_quiz": [
+    {
+      "id": 1,
+      "sentence_prefix": "小女孩在海边捡到了很多漂亮的",
+      "sentence_suffix": "壳。",
+      "pinyin": "Xiǎo nǚhái zài hǎibiān jiǎndào le hěn duō piàoliang de ___ké.",
+      "translation": "Gadis kecil itu memungut banyak cangkang kerang yang cantik di tepi pantai.",
+      "choices": ["贝", "见", "页"],
+      "answer": "贝",
+      "explanation": "贝壳 (bèiké) berarti cangkang kerang—memakai 贝 (bèi) yang polos tanpa atap dengan kaki titik pendek di kanan bawah."
+    },
+    {
+      "id": 2,
+      "sentence_prefix": "我刚才在门口看",
+      "sentence_suffix": "张老师走进教室了。",
+      "pinyin": "Wǒ gāngcái zài ménkǒu kàn___ Zhāng lǎoshī zǒujìn jiàoshì le.",
+      "translation": "Baru saja saya melihat Guru Zhang berjalan masuk ke ruang kelas dari depan pintu.",
+      "choices": ["贝", "见", "页"],
+      "answer": "见",
+      "explanation": "看见 (kànjiàn) berarti melihat—memakai 见 (jiàn) yang memiliki kaki kait melengkung panjang (乚) di kanan bawah."
+    },
+    {
+      "id": 3,
+      "sentence_prefix": "请大家打开课本，翻到第十",
+      "sentence_suffix": "。",
+      "pinyin": "Qǐng dàjiā dǎkāi kèběn, fān dào dì shí ___.",
+      "translation": "Silakan semuanya buka buku pelajaran dan balik ke halaman sepuluh.",
+      "choices": ["贝", "见", "页"],
+      "answer": "页",
+      "explanation": "页 (yè) berarti halaman—memiliki garis atap (一 + 丿) tepat di atas bentuk 贝."
+    }
+  ]
+}
