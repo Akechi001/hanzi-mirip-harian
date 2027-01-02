@@ -1,0 +1,109 @@
+{
+  "day": 27,
+  "date": "2027-01-02",
+  "level": "HSK 2",
+  "title": "休 vs 体",
+  "subtitle": "Bersandar di Pohon (Istirahat) vs Akar Tubuh Manusia",
+  "hook": "Keduanya sama-sama punya radikal orang berdiri (亻) di sebelah kiri! Bedanya cuma satu garis pendek di bagian bawah komponen kanan: 休 memakai pohon polos (木) seperti orang bersandar istirahat, sedangkan 体 memakai akar dasar (本) sebagai fondasi tubuh manusia.",
+  "review": {
+    "is_warmup": false,
+    "context_note": "Review Hari #26 (贝 vs 见 vs 页): Ingat apakah berkaki titik pendek tanpa atap, berkaki kait melengkung tanpa atap, atau bertopi garis atap di atas!",
+    "question": "Saat membuka situs atau membaca informasi daring, kita melihat kata '网___' (wǎngyè: halaman web). Huruf mana yang tepat mengisi bagian kosong?",
+    "options": [
+      {
+        "char": "贝",
+        "hint": "Tanpa atap, kaki kanan titik pendek (丶)",
+        "is_correct": false,
+        "feedback": "Kurang tepat! 贝 (bèi) berarti kerang atau harta dan tidak memiliki garis atap di atasnya."
+      },
+      {
+        "char": "页",
+        "hint": "Ada garis atap (一 + 丿) di atas kerangka 贝",
+        "is_correct": true,
+        "feedback": "Tepat sekali! 网页 (wǎngyè) berarti halaman web—memakai 页 (yè) yang bertopi garis atap di atas!"
+      },
+      {
+        "char": "见",
+        "hint": "Tanpa atap, kaki kanan kait melengkung panjang (乚)",
+        "is_correct": false,
+        "feedback": "Kurang tepat! 见 (jiàn) berarti melihat atau bertemu dengan kaki kait melengkung panjang (乚)."
+      }
+    ]
+  },
+  "characters": [
+    {
+      "char": "休",
+      "pinyin": "xiū",
+      "meaning": "Beristirahat / Libur / Berhenti",
+      "key_feature": "6 Goresan • Radikal Orang (亻) + Pohon Polos (木)",
+      "stroke_diff": "6 goresan: radikal orang berdiri (亻) di sebelah kiri, diikuti huruf 木 (4 goresan polos tanpa garis tambahan) di sebelah kanan.",
+      "mnemonic": "Bayangkan seorang ORANG (亻) sedang bersandar di bawah POHON (木) yang teduh untuk BERISTIRAHAT melepas lelah!",
+      "examples": [
+        { "word": "休息", "pinyin": "xiūxi", "meaning": "beristirahat" },
+        { "word": "退休", "pinyin": "tuìxiū", "meaning": "pensiun" }
+      ],
+      "accent": "#2563eb"
+    },
+    {
+      "char": "体",
+      "pinyin": "tǐ",
+      "meaning": "Tubuh / Badan / Bentuk",
+      "key_feature": "7 Goresan • Radikal Orang (亻) + Akar/Dasar (本)",
+      "stroke_diff": "7 goresan: radikal orang berdiri (亻) di sebelah kiri, diikuti huruf 本 (木 dengan satu garis mendatar pendek di bagian bawah batang) di sebelah kanan.",
+      "mnemonic": "ORANG (亻) berdiri di atas AKAR/DASAR (本) kehidupannya—itulah TUBUH atau raga manusia yang menjadi fondasi kesehatan!",
+      "examples": [
+        { "word": "身体", "pinyin": "shēntǐ", "meaning": "tubuh / kesehatan" },
+        { "word": "体育", "pinyin": "tǐyù", "meaning": "olahraga / pendidikan jasmani" }
+      ],
+      "accent": "#d97706"
+    }
+  ],
+  "deep_dive": {
+    "real_life_trap": [
+      "Jangan sampai tertukar *休* dan *体* saat membaca cepat di layar HP: *休* memakai *木* polos di kanan, sedangkan *体* punya satu garis pendek ekstra di bagian bawah (*本*).",
+      "Untuk mengajak istirahat di obrolan sehari-hari, gunakan kata dua huruf *休息* (xiūxi), sedangkan *休* tunggal muncul di kata seperti *午休* (wǔxiū = istirahat siang), *休假* (xiūjià = cuti), dan *退休* (tuìxiū = pensiun).",
+      "*身体* (shēntǐ) tidak hanya berarti fisik atau tubuh, tetapi juga kesehatan—misalnya *身体好* (shēntǐ hǎo = sehat walafiat).",
+      "Selain di *身体*, *体* juga sering membentuk kata seputar bentuk dan pengalaman, seperti *体育* (tǐyù = olahraga), *字体* (zìtǐ = jenis huruf/font), dan *体验* (tǐyàn = pengalaman langsung)."
+    ],
+    "radical_unlock": [
+      "*木* (mù) — pohon / kayu (komponen kanan *休*)",
+      "*本* (běn) — akar / dasar / buku (komponen kanan *体*)",
+      "*你* (nǐ) — kamu (memakai radikal orang *亻* di kiri)",
+      "*他* (tā) — dia laki-laki (memakai radikal orang *亻* di kiri)",
+      "*住* (zhù) — tinggal / menetap (memakai radikal orang *亻* di kiri)"
+    ]
+  },
+  "golden_rule": "Orang (亻) + pohon polos (木) = 休 (xiū: istirahat); orang (亻) + akar bergaris bawah (本) = 体 (tǐ: tubuh/badan).",
+  "usage_quiz": [
+    {
+      "id": 1,
+      "sentence_prefix": "工作累了，先",
+      "sentence_suffix": "息一会儿再继续吧。",
+      "pinyin": "Gōngzuò lèi le, xiān ___xi yīhuìr zài jìxù ba.",
+      "translation": "Kalau lelah bekerja, istirahatlah sebentar dulu baru lanjut lagi.",
+      "choices": ["休", "体"],
+      "answer": "休",
+      "explanation": "休息 (xiūxi) berarti beristirahat—memakai 休 (xiū) yang terdiri dari radikal orang (亻) dan pohon polos (木)."
+    },
+    {
+      "id": 2,
+      "sentence_prefix": "多喝水、多运动对身",
+      "sentence_suffix": "健康很有帮助。",
+      "pinyin": "Duō hē shuǐ, duō yùndòng duì shēn___ jiànkāng hěn yǒu bāngzhù.",
+      "translation": "Banyak minum air dan berolahraga sangat membantu kesehatan tubuh.",
+      "choices": ["休", "体"],
+      "answer": "体",
+      "explanation": "身体 (shēntǐ) berarti tubuh atau kesehatan—memakai 体 (tǐ) yang memiliki satu garis mendatar pendek tambahan di bagian bawah (亻 + 本)."
+    },
+    {
+      "id": 3,
+      "sentence_prefix": "每天中午我都有半个小时的午",
+      "sentence_suffix": "时间。",
+      "pinyin": "Měitiān zhōngwǔ wǒ dōu yǒu bàn ge xiǎoshí de wǔ___ shíjiān.",
+      "translation": "Setiap siang saya punya waktu istirahat siang selama setengah jam.",
+      "choices": ["休", "体"],
+      "answer": "休",
+      "explanation": "午休 (wǔxiū) berarti istirahat siang—memakai 休 (xiū: orang bersandar di pohon 木 polos tanpa garis bawah)."
+    }
+  ]
+}
